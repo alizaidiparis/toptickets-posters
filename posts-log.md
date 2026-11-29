@@ -63,9 +63,16 @@
 | 2026-11-28 | Z Ocean Tours | story of Benelux & the Rhine poster | stories/2026-11-28-benelux-rhine-story.jpg | yes | - | - |
 | 2026-11-28 | LinkedIn – The Top Tickets | text story post: December holiday hours (24/25/31 Dec, 1 Jan), 3 tips for agents | (text only) | yes | - | - |
 | 2026-11-28 | LinkedIn – Z Ocean Tours | B2B poster: every client is different, one partner plans them all (4 traveller types + 3 steps) | linkedin/2026-11-28-zocean-b2b-every-client.jpg | yes | - | pale sky blue + navy + orange / line-art suitcase & luggage tag / Inter Display Black |
+| 2026-11-29 | The Top Tickets | Edinburgh: Old Town & Royal Mile Guided Walking Tour (Castle Esplanade, St Giles', closes, Victoria Street, Grassmarket, Greyfriars) | toptickets/2026-11-29-edinburgh-royal-mile-walking-tour.jpg | pending approval | K | oatmeal wool + bottle green + tartan red / linocut print / Cardo Bold |
+| 2026-11-29 | Z Ocean Tours | Baltic Christmas Capitals: Tallinn + Riga + Vilnius (Estonia, Latvia, Lithuania), 7 Days / 6 Nights | zocean/2026-11-29-baltic-christmas-capitals.jpg | pending approval | K | honey amber + rye brown + folk red / folk-art medallions + line-art landmarks / Fira Sans Black |
+| 2026-11-29 | The Top Tickets | story of Edinburgh poster | stories/2026-11-29-edinburgh-royal-mile-story.jpg | pending approval | - | - |
+| 2026-11-29 | Z Ocean Tours | story of Baltic Christmas Capitals poster | stories/2026-11-29-baltic-christmas-capitals-story.jpg | pending approval | - | - |
+| 2026-11-29 | LinkedIn – The Top Tickets | quote card: every "wow" your client posts started with a booking someone got right | linkedin/2026-11-29-toptickets-quote-wow.jpg | pending approval | - | full-bleed coral + navy + cream / line-art phone post + ticket stub / Gelasio |
+| 2026-11-29 | LinkedIn – Z Ocean Tours | text story post: Easter 2027 falls early (28 March), lock spring packages now, 3 tips for agents | (text only) | pending approval | - | - |
 
 ## Hook creatives
 
 | Date | Brand | Hook | Word | Posted |
 |---|---|---|---|---|
 | 2026-11-28 | The Top Tickets | what i actually want for christmas | PARIS | waiting for owner's generated image |
+| 2026-11-29 | Z Ocean Tours | my only 2027 resolution | ITALY | waiting for owner's generated image |

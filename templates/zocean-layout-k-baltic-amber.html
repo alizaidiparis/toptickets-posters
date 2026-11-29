@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<!-- Z Ocean Tours · Layout K "Amber folk medallions": honey amber gradient + dark rye brown + folk red + cream, embroidered Baltic folk-pattern bands (sun signs, crosses, diamonds), Fira Sans Black headline, 3 round folk medallions each holding a line-art landmark (city + nights + highlights) linked by coach-time pills, cream day-by-day card beside a rye-brown 8-inclusion grid, perfect-for/best-time note + orange CTA, rye-brown footer. -->
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1080px; height:1350px; overflow:hidden; font-family:'Inter','Noto Color Emoji',sans-serif; }
+  .p { position:relative; width:1080px; height:1350px; background:linear-gradient(170deg,#ffc95a 0%,#f4a63a 48%,#e98a22 100%); color:#3a1f0e; overflow:hidden; }
+  .p:before { content:""; position:absolute; inset:0; background-image:radial-gradient(rgba(255,255,255,.35) 2px, transparent 2.5px); background-size:46px 46px; background-position:10px 20px; }
+  .hd { position:absolute; top:24px; left:44px; right:44px; display:flex; align-items:center; }
+  .tag { background:#fff4df; border:3px solid #3a1f0e; border-radius:14px; padding:6px 16px 6px 8px; display:flex; align-items:center; gap:10px; }
+  .tag img { height:52px; border-radius:8px; }
+  .tag span { font-family:'Fira Sans'; font-weight:900; font-size:22px; letter-spacing:1.5px; color:#0a4fd6; }
+  .pill { margin-left:auto; display:flex; border:3px solid #3a1f0e; border-radius:40px; overflow:hidden; font-family:'Fira Sans'; font-weight:900; font-size:22px; letter-spacing:1px; }
+  .pill b { background:#3a1f0e; color:#ffd23f; padding:10px 18px; }
+  .pill i { font-style:normal; background:#fff4df; padding:10px 18px; }
+  .band { position:absolute; left:0; right:0; height:34px; background:#b3261e; border-top:3px solid #3a1f0e; border-bottom:3px solid #3a1f0e; }
+  .kick { position:absolute; top:150px; left:44px; font-family:'Fira Sans'; font-weight:800; font-size:18px; letter-spacing:6px; color:#7a2a10; }
+  h1 { position:absolute; top:172px; left:40px; font-family:'Fira Sans'; font-weight:900; font-size:132px; line-height:1; letter-spacing:2px; color:#fff4df; text-shadow:6px 6px 0 #3a1f0e; }
+  h2 { position:absolute; top:306px; left:44px; font-family:'Fira Sans'; font-weight:800; font-style:italic; font-size:50px; line-height:1; color:#3a1f0e; }
+  .star { position:absolute; top:150px; right:52px; }
+  .lede { position:absolute; top:212px; left:560px; width:300px; font-size:18px; line-height:1.36; font-weight:500; color:#3a1f0e; }
+  .meds { position:absolute; top:384px; left:28px; right:28px; height:380px; }
+  .med { position:absolute; top:0; width:300px; text-align:center; }
+  .med svg { display:block; margin:0 auto; }
+  .med .c { font-family:'Fira Sans'; font-weight:900; font-size:34px; margin-top:6px; letter-spacing:.5px; }
+  .med .n { display:inline-block; margin-top:4px; background:#3a1f0e; color:#ffd23f; font-family:'Fira Sans'; font-weight:800; font-size:15px; letter-spacing:2px; border-radius:20px; padding:4px 12px; }
+  .med p { margin-top:6px; font-size:15px; line-height:1.3; font-weight:500; padding:0 10px; }
+  .bus { position:absolute; top:118px; background:#fff4df; border:2.5px solid #3a1f0e; border-radius:20px; padding:5px 10px; font-size:14px; font-weight:700; white-space:nowrap; z-index:2; }
+  .cards { position:absolute; top:786px; left:44px; right:44px; display:grid; grid-template-columns:1.12fr 1fr; gap:20px; }
+  .card { height:330px; border:3px solid #3a1f0e; border-radius:18px; padding:20px 22px; }
+  .days { background:#fff4df; }
+  .inc { background:#3a1f0e; color:#fff4df; }
+  .card h3 { font-family:'Fira Sans'; font-weight:900; font-size:16px; letter-spacing:4px; color:#b3261e; margin-bottom:10px; }
+  .inc h3 { color:#ffd23f; }
+  .d { display:flex; gap:10px; font-size:15.5px; line-height:1.25; padding:5px 0; border-bottom:1.5px dotted #d9b98a; }
+  .d:last-child { border-bottom:none; }
+  .d b { flex:none; width:56px; font-family:'Fira Sans'; font-weight:900; color:#b3261e; }
+  .ig { display:grid; grid-template-columns:1fr 1fr; gap:9px; }
+  .ig div { display:flex; align-items:center; gap:8px; background:rgba(255,244,223,.08); border:1.5px solid rgba(255,210,63,.55); border-radius:10px; padding:7px 9px; font-size:14.5px; font-weight:600; line-height:1.18; height:58px; }
+  .ig i { font-style:normal; font-size:21px; }
+  .note { position:absolute; top:1140px; left:44px; width:600px; font-size:16.5px; line-height:1.4; }
+  .note b { font-family:'Fira Sans'; font-weight:800; color:#7a2a10; }
+  .cta { position:absolute; top:1138px; right:44px; width:330px; background:#ff6a1a; color:#fff; border:3px solid #3a1f0e; border-radius:16px; box-shadow:5px 5px 0 #3a1f0e; text-align:center; font-family:'Fira Sans'; font-weight:900; font-size:22px; letter-spacing:1px; line-height:1.2; padding:14px 10px; }
+  .foot { position:absolute; bottom:0; left:0; right:0; height:80px; background:#3a1f0e; color:#fff4df; display:flex; align-items:center; justify-content:center; gap:38px; font-size:21px; font-weight:600; }
+  .foot .w { font-weight:800; color:#ffd23f; font-size:23px; }
+</style></head><body>
+<div class="p">
+  <div class="hd">
+    <div class="tag"><img src="assets/zocean-logo.jpg"><span>Z OCEAN TOURS</span></div>
+    <div class="pill"><b>7 DAYS</b><i>6 NIGHTS</i></div>
+  </div>
+
+  <!-- folk band -->
+  <div class="band" style="top:100px">
+    <svg width="1080" height="28" viewBox="0 0 1080 28">
+      <defs>
+        <g id="m"><polygon points="18,3 28,14 18,25 8,14" fill="none" stroke="#fff4df" stroke-width="2.5"/><rect x="15.5" y="11.5" width="5" height="5" fill="#ffd23f"/><path d="M0 14 h6 M30 14 h6" stroke="#fff4df" stroke-width="2.5"/><path d="M36 6 l6 8 l-6 8 M48 6 l-6 8 l6 8" stroke="#ffd23f" stroke-width="2.5" fill="none"/></g>
+      </defs>
+      <g>
+        <use href="#m" x="0"/><use href="#m" x="54"/><use href="#m" x="108"/><use href="#m" x="162"/><use href="#m" x="216"/><use href="#m" x="270"/><use href="#m" x="324"/><use href="#m" x="378"/><use href="#m" x="432"/><use href="#m" x="486"/><use href="#m" x="540"/><use href="#m" x="594"/><use href="#m" x="648"/><use href="#m" x="702"/><use href="#m" x="756"/><use href="#m" x="810"/><use href="#m" x="864"/><use href="#m" x="918"/><use href="#m" x="972"/><use href="#m" x="1026"/>
+      </g>
+    </svg>
+  </div>
+
+  <div class="kick">ESTONIA · LATVIA · LITHUANIA</div>
+  <h1>BALTIC</h1>
+  <h2>Christmas Capitals</h2>
+  <div class="lede">Three medieval old towns, three Christmas markets and one easy coach route through the Baltics.</div>
+
+  <!-- folk star (Auseklis-style eight-point star) -->
+  <svg class="star" width="150" height="150" viewBox="-75 -75 150 150">
+    <g stroke="#3a1f0e" stroke-width="5" fill="#fff4df" stroke-linejoin="round">
+      <polygon points="0,-68 14,-14 68,0 14,14 0,68 -14,14 -68,0 -14,-14"/>
+      <polygon points="-48,-48 -6,-20 0,0 -20,-6" fill="#b3261e"/><polygon points="48,-48 20,-6 0,0 6,-20" fill="#b3261e"/>
+      <polygon points="48,48 6,20 0,0 20,6" fill="#b3261e"/><polygon points="-48,48 -20,6 0,0 -6,20" fill="#b3261e"/>
+    </g>
+    <circle r="9" fill="#ffd23f" stroke="#3a1f0e" stroke-width="4"/>
+  </svg>
+
+  <div class="meds">
+    <!-- Tallinn -->
+    <div class="med" style="left:20px">
+      <svg width="250" height="250" viewBox="-125 -125 250 250">
+        <circle r="120" fill="#b3261e" stroke="#3a1f0e" stroke-width="4"/>
+        <circle r="108" fill="none" stroke="#fff4df" stroke-width="3" stroke-dasharray="3 7"/>
+        <circle r="98" fill="#fff4df" stroke="#3a1f0e" stroke-width="3"/>
+        <g stroke="#3a1f0e" stroke-width="3.5" fill="none" stroke-linejoin="round" stroke-linecap="round">
+          <!-- town wall towers -->
+          <path d="M-80 50 L-80 -6 L-66 -30 L-52 -6 L-52 50"/>
+          <path d="M-52 20 L-30 20 L-30 50"/>
+          <!-- town hall with spire -->
+          <path d="M-30 50 L-30 -4 L30 -4 L30 50"/>
+          <path d="M-8 -4 L-8 -40 L8 -40 L8 -4"/>
+          <path d="M-12 -40 L0 -78 L12 -40"/>
+          <path d="M0 -78 L0 -88"/>
+          <path d="M-22 14 h10 M12 14 h10 M-22 30 h10 M12 30 h10"/>
+          <!-- church spire right -->
+          <path d="M30 50 L30 6 L54 6 L54 50"/>
+          <path d="M36 6 L42 -60 L48 6"/>
+          <path d="M54 50 L54 20 L80 20 L80 50"/>
+          <path d="M-92 50 L92 50"/>
+        </g>
+        <g fill="#b3261e"><circle cx="0" cy="-90" r="4"/><rect x="-4" y="-30" width="8" height="10"/></g>
+        <!-- market tree -->
+        <polygon points="-104,46 -96,22 -88,46" fill="#2f6b3a"/>
+        <polygon points="88,46 96,22 104,46" fill="#2f6b3a"/>
+      </svg>
+      <div class="c">TALLINN</div>
+      <div class="n">2 NIGHTS</div>
+      <p>Town Hall Square market, Toompea viewpoints, medieval walls</p>
+    </div>
+    <div class="bus" style="left:276px">🚌 ~4½ h</div>
+
+    <!-- Riga -->
+    <div class="med" style="left:362px">
+      <svg width="250" height="250" viewBox="-125 -125 250 250">
+        <circle r="120" fill="#3a1f0e" stroke="#3a1f0e" stroke-width="4"/>
+        <circle r="108" fill="none" stroke="#ffd23f" stroke-width="3" stroke-dasharray="3 7"/>
+        <circle r="98" fill="#fff4df" stroke="#3a1f0e" stroke-width="3"/>
+        <g stroke="#3a1f0e" stroke-width="3.5" fill="none" stroke-linejoin="round" stroke-linecap="round">
+          <!-- House of Blackheads stepped gable -->
+          <path d="M-70 52 L-70 0 L-62 0 L-62 -12 L-54 -12 L-54 -24 L-46 -24 L-46 -36 L-38 -36 L-38 -48 L-22 -48 L-22 -36 L-14 -36 L-14 -24 L-6 -24 L-6 -12 L2 -12 L2 0 L10 0 L10 52"/>
+          <path d="M-30 -48 L-30 -60"/>
+          <path d="M-56 12 h10 M-36 12 h10 M-16 12 h10 M-56 30 h10 M-36 30 h10 M-16 30 h10"/>
+          <circle cx="-30" cy="-20" r="7"/>
+          <!-- St Peter's spire -->
+          <path d="M22 52 L22 -2 L52 -2 L52 52"/>
+          <path d="M26 -2 L26 -22 L48 -22 L48 -2"/>
+          <path d="M30 -22 Q37 -36 30 -44 L37 -84 L44 -44 Q37 -36 44 -22"/>
+          <path d="M37 -84 L37 -96"/>
+          <path d="M52 52 L52 22 L78 22 L78 52"/>
+          <path d="M-90 52 L90 52"/>
+        </g>
+        <path d="M37 -98 l8 4 l-8 4z" fill="#b3261e"/>
+        <rect x="-36" y="40" width="12" height="12" fill="#b3261e"/>
+        <polygon points="-98,48 -90,22 -82,48" fill="#2f6b3a"/>
+        <polygon points="82,48 90,24 98,48" fill="#2f6b3a"/>
+      </svg>
+      <div class="c">RIGA</div>
+      <div class="n">2 NIGHTS</div>
+      <p>House of the Blackheads, Art Nouveau streets, Central Market</p>
+    </div>
+    <div class="bus" style="left:620px">🚌 ~4 h</div>
+
+    <!-- Vilnius -->
+    <div class="med" style="left:704px">
+      <svg width="250" height="250" viewBox="-125 -125 250 250">
+        <circle r="120" fill="#b3261e" stroke="#3a1f0e" stroke-width="4"/>
+        <circle r="108" fill="none" stroke="#fff4df" stroke-width="3" stroke-dasharray="3 7"/>
+        <circle r="98" fill="#fff4df" stroke="#3a1f0e" stroke-width="3"/>
+        <g stroke="#3a1f0e" stroke-width="3.5" fill="none" stroke-linejoin="round" stroke-linecap="round">
+          <!-- hill + Gediminas tower -->
+          <path d="M-96 52 Q-70 -10 -30 -14 Q0 -12 14 52"/>
+          <path d="M-52 -12 L-52 -56 L-24 -56 L-24 -12"/>
+          <path d="M-56 -56 h36 M-56 -56 v-8 h6 v6 M-44 -64 v6 M-38 -64 h6 v6 M-26 -64 h6 v8"/>
+          <path d="M-42 -40 v10"/>
+          <!-- cathedral + bell tower -->
+          <path d="M20 52 L20 4 L70 4 L70 52"/>
+          <path d="M16 4 L45 -18 L74 4"/>
+          <path d="M30 52 v-30 M45 52 v-30 M60 52 v-30"/>
+          <path d="M80 52 L80 -36 L94 -36 L94 52" />
+          <path d="M80 -36 L87 -60 L94 -36"/>
+          <path d="M-100 52 L100 52"/>
+        </g>
+        <path d="M-38 -66 l0 -14 l14 5 l-14 5" fill="#b3261e" stroke="#3a1f0e" stroke-width="2"/>
+        <polygon points="-6,48 4,10 14,48" fill="#2f6b3a"/>
+        <circle cx="4" cy="8" r="4" fill="#ffd23f"/>
+      </svg>
+      <div class="c">VILNIUS</div>
+      <div class="n">2 NIGHTS</div>
+      <p>Old Town &amp; Gediminas Tower, Cathedral Square tree, Trakai Castle</p>
+    </div>
+  </div>
+
+  <div class="cards">
+    <div class="card days">
+      <h3>DAY BY DAY</h3>
+      <div class="d"><b>Day 1</b><span>Arrive Tallinn · Town Hall Square market</span></div>
+      <div class="d"><b>Day 2</b><span>Tallinn Old Town walk · Toompea Hill viewpoints</span></div>
+      <div class="d"><b>Day 3</b><span>Coach to Riga · Old Town by night</span></div>
+      <div class="d"><b>Day 4</b><span>Riga: Blackheads, Art Nouveau district, market halls</span></div>
+      <div class="d"><b>Day 5</b><span>Coach to Vilnius · Cathedral Square lights</span></div>
+      <div class="d"><b>Day 6</b><span>Vilnius Old Town + Trakai Island Castle</span></div>
+      <div class="d"><b>Day 7</b><span>Breakfast &amp; departure transfer</span></div>
+    </div>
+    <div class="card inc">
+      <h3>WHAT'S INCLUDED</h3>
+      <div class="ig">
+        <div><i>🏨</i>6 nights hotel + breakfast</div>
+        <div><i>🚐</i>Arrival &amp; departure transfers</div>
+        <div><i>🚌</i>Intercity coach tickets</div>
+        <div><i>🚶</i>Old Town walks in all 3 cities</div>
+        <div><i>🏰</i>Trakai Island Castle trip</div>
+        <div><i>🎄</i>Christmas market evenings</div>
+        <div><i>🗺️</i>City maps &amp; local tips</div>
+        <div><i>💬</i>24/7 WhatsApp support</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="note"><b>Perfect for:</b> couples, friends &amp; repeat Europe travellers.<br><b>Best time:</b> late Nov–early Jan for the markets,<br>or May–Sep for long summer days.</div>
+  <div class="cta">GET YOUR QUOTE<br>ON WHATSAPP 💬</div>
+
+  <div class="foot"><span class="w">www.z-oceantours.com</span><span>📲 +33 7 51 13 64 73</span><span>✉️ info@zoceantours.com</span></div>
+</div>
+</body></html>

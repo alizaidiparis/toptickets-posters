@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<!-- LinkedIn · The Top Tickets quote card: full-bleed coral + deep navy ink + cream, Gelasio serif quote, line-art phone with a "wow" photo post + ticket stub, logo footer. 1200x1200. -->
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1200px; height:1200px; overflow:hidden; font-family:'Inter','Noto Color Emoji',sans-serif; }
+  .p { position:relative; width:1200px; height:1200px; background:#ff6b52; color:#14213a; overflow:hidden; }
+  .p:before { content:""; position:absolute; inset:0; background:repeating-linear-gradient(135deg, rgba(255,255,255,.07) 0 2px, transparent 2px 22px); }
+  .frame { position:absolute; inset:40px; border:3px solid #14213a; border-radius:28px; }
+  .mark { position:absolute; top:84px; left:96px; font-family:'Gelasio'; font-weight:700; font-size:260px; line-height:1; color:#fff3e6; }
+  .q { position:absolute; top:300px; left:100px; width:620px; font-family:'Gelasio'; font-weight:700; font-size:66px; line-height:1.12; letter-spacing:-.5px; }
+  .q em { font-style:italic; color:#fff3e6; }
+  .rule { position:absolute; top:720px; left:100px; width:120px; height:6px; background:#14213a; border-radius:3px; }
+  .by { position:absolute; top:746px; left:100px; font-size:24px; font-weight:600; letter-spacing:.5px; }
+  .by b { font-weight:800; }
+  .art { position:absolute; top:180px; right:76px; }
+  .foot { position:absolute; left:40px; right:40px; bottom:40px; height:150px; border-top:3px solid #14213a; display:flex; align-items:center; padding:0 60px; gap:20px; background:#14213a; border-radius:0 0 26px 26px; color:#fff3e6; }
+  .foot .lg { background:#fff3e6; border-radius:14px; padding:8px; display:flex; }
+  .foot img { height:66px; }
+  .foot .nm { font-weight:800; font-size:30px; letter-spacing:3px; }
+  .foot .nm span { color:#ff6b52; }
+  .foot .r { margin-left:auto; text-align:right; font-size:21px; line-height:1.5; font-weight:500; }
+  .foot .r b { color:#ffc7b8; font-weight:700; }
+</style></head><body>
+<div class="p">
+  <div class="frame"></div>
+  <div class="mark">“</div>
+  <div class="q">Every <em>“wow”</em> your client posts started with a booking someone got right.</div>
+  <div class="rule"></div>
+  <div class="by"><b>The Top Tickets</b> · for travel agents &amp; tour operators</div>
+
+  <svg class="art" width="380" height="660" viewBox="0 0 380 660">
+    <g stroke="#14213a" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <!-- phone -->
+      <rect x="40" y="20" width="270" height="520" rx="38" fill="#fff3e6"/>
+      <rect x="140" y="38" width="70" height="12" rx="6" fill="#14213a"/>
+      <!-- photo in post -->
+      <rect x="66" y="110" width="218" height="230" rx="10" fill="#ffd9cc"/>
+      <circle cx="232" cy="156" r="22" fill="#fff3e6"/>
+      <path d="M66 300 L120 230 L160 270 L210 200 L284 300" fill="#ff6b52"/>
+      <path d="M66 300 L284 300"/>
+      <!-- post header -->
+      <circle cx="84" cy="84" r="14" fill="#ff6b52"/>
+      <path d="M108 78 h80 M108 92 h50"/>
+      <!-- like row -->
+      <path d="M86 372 c-10 -14 -30 -4 -20 12 l20 18 l20 -18 c10 -16 -10 -26 -20 -12z" fill="#ff6b52"/>
+      <path d="M134 366 h30 l-6 -8 M164 366 l-6 8"/>
+      <path d="M68 420 h190 M68 448 h150 M68 476 h170"/>
+      <rect x="150" y="500" width="50" height="8" rx="4" fill="#14213a"/>
+    </g>
+    <!-- wow bubble -->
+    <g transform="translate(220 0) rotate(8)">
+      <path d="M0 0 h140 a20 20 0 0 1 20 20 v52 a20 20 0 0 1 -20 20 h-90 l-22 22 v-22 h-28 a20 20 0 0 1 -20 -20 v-52 a20 20 0 0 1 20 -20z" fill="#14213a"/>
+      <text x="70" y="62" text-anchor="middle" font-family="Gelasio" font-weight="700" font-style="italic" font-size="44" fill="#fff3e6">wow!</text>
+    </g>
+    <!-- ticket stub -->
+    <g transform="translate(10 560) rotate(-8)">
+      <path d="M0 0 h300 v28 a14 14 0 0 0 0 28 v28 h-300 v-28 a14 14 0 0 0 0 -28z" fill="#fff3e6" stroke="#14213a" stroke-width="5"/>
+      <path d="M220 6 v72" stroke="#14213a" stroke-width="4" stroke-dasharray="6 6"/>
+      <text x="24" y="52" font-family="Inter" font-weight="800" font-size="26" letter-spacing="3" fill="#14213a">ADMIT ONE</text>
+      <text x="236" y="52" font-family="Inter" font-weight="800" font-size="22" fill="#ff6b52">✓</text>
+    </g>
+  </svg>
+
+  <div class="foot">
+    <div class="lg"><img src="assets/toptickets-logo.png"></div>
+    <div class="nm">THE <span>TOP</span> TICKETS</div>
+    <div class="r">Agent rates on request · <b>thetoptickets.com</b><br>📲 +33 7 51 13 64 73 · contact@thetoptickets.com</div>
+  </div>
+</div>
+</body></html>
