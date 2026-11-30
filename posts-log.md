@@ -75,6 +75,8 @@
 | 2026-11-30 | Z Ocean Tours | story of Sicily & Malta poster | stories/2026-11-30-sicily-malta-story.jpg | yes | - | - |
 | 2026-11-30 | LinkedIn – The Top Tickets | B2B poster: your clients' museum days, sorted (6 city chips + 3 steps) | linkedin/2026-11-30-toptickets-b2b-museum-days.jpg | yes | - | warm sand + deep teal + coral / line-art museum facade / DM Sans 800 |
 | 2026-11-30 | LinkedIn – Z Ocean Tours | quote card: a good itinerary leaves room for the moment nobody planned | linkedin/2026-11-30-zocean-quote-unplanned-moment.jpg | yes | - | midnight indigo + apricot / line-art detour route + star / Cardo italic |
+| 2026-11-30 | The Top Tickets | hook creative: my toxic trait (LONDON), owner's AI image + logo strip | hooks/2026-11-30-toptickets-hook-london.jpg | yes | hook | cream / AI 3D object letters / - |
+| 2026-11-30 | The Top Tickets | story of LONDON hook creative | stories/2026-11-30-hook-london-story.jpg | yes | - | - |
 
 ## Hook creatives
 
@@ -82,4 +84,4 @@
 |---|---|---|---|---|
 | 2026-11-28 | The Top Tickets | what i actually want for christmas | PARIS | waiting for owner's generated image |
 | 2026-11-29 | Z Ocean Tours | my only 2027 resolution | ITALY | waiting for owner's generated image |
-| 2026-11-30 | The Top Tickets | my toxic trait is thinking i can see all of it in one weekend | LONDON | waiting for owner's generated image |
+| 2026-11-30 | The Top Tickets | my toxic trait is thinking i can see all of it in one weekend | LONDON | yes (hooks/2026-11-30-toptickets-hook-london.jpg + story) |
