@@ -69,6 +69,12 @@
 | 2026-11-29 | Z Ocean Tours | story of Baltic Christmas Capitals poster | stories/2026-11-29-baltic-christmas-capitals-story.jpg | pending approval | - | - |
 | 2026-11-29 | LinkedIn – The Top Tickets | quote card: every "wow" your client posts started with a booking someone got right | linkedin/2026-11-29-toptickets-quote-wow.jpg | pending approval | - | full-bleed coral + navy + cream / line-art phone post + ticket stub / Gelasio |
 | 2026-11-29 | LinkedIn – Z Ocean Tours | text story post: Easter 2027 falls early (28 March), lock spring packages now, 3 tips for agents | (text only) | pending approval | - | - |
+| 2026-11-30 | The Top Tickets | Madrid: Museo del Prado Entry Ticket (Las Meninas, Garden of Earthly Delights, Third of May 1808, Black Paintings, Descent from the Cross) | toptickets/2026-11-30-prado-museum-ticket.jpg | pending approval | L | dusty blush + oxblood + gilded gold / gallery wall with framed painterly homages / Gelasio |
+| 2026-11-30 | Z Ocean Tours | Sicily & Malta: Palermo + Taormina (Etna) + Valletta, 8 Days / 7 Nights | zocean/2026-11-30-sicily-malta.jpg | pending approval | L | lava charcoal + blood orange + sea cyan + lemon / risograph overprint poster / Anton |
+| 2026-11-30 | The Top Tickets | story of Prado poster | stories/2026-11-30-prado-museum-story.jpg | pending approval | - | - |
+| 2026-11-30 | Z Ocean Tours | story of Sicily & Malta poster | stories/2026-11-30-sicily-malta-story.jpg | pending approval | - | - |
+| 2026-11-30 | LinkedIn – The Top Tickets | B2B poster: your clients' museum days, sorted (6 city chips + 3 steps) | linkedin/2026-11-30-toptickets-b2b-museum-days.jpg | pending approval | - | warm sand + deep teal + coral / line-art museum facade / DM Sans 800 |
+| 2026-11-30 | LinkedIn – Z Ocean Tours | quote card: a good itinerary leaves room for the moment nobody planned | linkedin/2026-11-30-zocean-quote-unplanned-moment.jpg | pending approval | - | midnight indigo + apricot / line-art detour route + star / Cardo italic |
 
 ## Hook creatives
 
@@ -76,3 +82,4 @@
 |---|---|---|---|---|
 | 2026-11-28 | The Top Tickets | what i actually want for christmas | PARIS | waiting for owner's generated image |
 | 2026-11-29 | Z Ocean Tours | my only 2027 resolution | ITALY | waiting for owner's generated image |
+| 2026-11-30 | The Top Tickets | my toxic trait is thinking i can see all of it in one weekend | LONDON | waiting for owner's generated image |

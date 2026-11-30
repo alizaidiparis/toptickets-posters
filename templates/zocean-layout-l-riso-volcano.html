@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<!-- Z Ocean Tours · Layout L "Riso volcano": lava charcoal + blood orange + sea cyan + lemon, risograph-style overprint hero (Etna plume, Greek theatre columns, halftone sea, ferry, Valletta domes) with misregistered outlines, giant Anton title with offset shadow, 3 big-number "nights" blocks linked by transfer pills, cream day-by-day card beside a cyan 8-inclusion grid, note + orange CTA, black footer. -->
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1080px; height:1350px; overflow:hidden; font-family:'Inter','Noto Color Emoji',sans-serif; }
+  .p { position:relative; width:1080px; height:1350px; background:#221c1a; color:#f6ead8; overflow:hidden; }
+  .p:before { content:""; position:absolute; inset:0; background-image:radial-gradient(rgba(255,255,255,.05) 1px, transparent 1.3px); background-size:6px 6px; }
+  .hd { position:absolute; top:22px; left:40px; right:40px; display:flex; align-items:center; }
+  .tag { background:#f6ead8; border-radius:10px; padding:6px 14px; display:flex; align-items:center; }
+  .tag img { height:52px; }
+  .pill { margin-left:auto; display:flex; font-family:'Anton'; font-size:26px; letter-spacing:1px; }
+  .pill span { padding:8px 18px; }
+  .pill span:first-child { background:#ff5a2a; color:#221c1a; border-radius:30px 0 0 30px; }
+  .pill span:last-child { background:#2bb3c0; color:#221c1a; border-radius:0 30px 30px 0; }
+  .hero { position:absolute; top:100px; left:40px; width:1000px; height:440px; border-radius:18px; overflow:hidden; background:#f3e2c8; }
+  .ttl { position:absolute; top:552px; left:40px; right:40px; }
+  h1 { font-family:'Anton'; font-weight:400; font-size:132px; line-height:1; letter-spacing:1px; color:#f6ead8; text-shadow:7px 7px 0 #ff5a2a; }
+  h1 em { font-style:normal; color:#ffd84a; text-shadow:7px 7px 0 #2bb3c0; }
+  .sub { font-size:22px; font-weight:600; letter-spacing:4px; color:#ffcbb6; margin-top:8px; }
+  .nights { position:absolute; top:745px; left:40px; right:40px; display:flex; align-items:center; }
+  .nb { flex:1; display:flex; align-items:center; gap:12px; border:2px solid #f6ead8; border-radius:12px; padding:10px 14px; background:#2d2523; }
+  .nb .big { font-family:'Anton'; font-size:64px; line-height:1; color:#ff5a2a; }
+  .nb .big.c { color:#2bb3c0; }
+  .nb .big.y { color:#ffd84a; }
+  .nb strong { display:block; font-size:21px; font-weight:800; }
+  .nb p { font-size:14px; line-height:1.25; color:#cbbcaa; }
+  .tr { flex:none; width:96px; text-align:center; font-size:13.5px; font-weight:700; color:#221c1a; }
+  .tr span { display:inline-block; background:#ffd84a; border-radius:20px; padding:5px 8px; line-height:1.2; }
+  .days { position:absolute; top:880px; left:40px; width:560px; height:282px; background:#f6ead8; color:#221c1a; border-radius:14px; padding:16px 20px; }
+  h3 { font-size:14px; letter-spacing:4px; font-weight:800; margin-bottom:8px; }
+  .days h3 { color:#d8431a; }
+  .d { display:flex; gap:10px; font-size:16px; line-height:1.25; margin-bottom:7px; }
+  .d b { flex:none; width:56px; font-family:'Anton'; font-weight:400; font-size:17px; color:#d8431a; letter-spacing:.5px; }
+  .inc { position:absolute; top:880px; left:620px; right:40px; height:282px; background:#2bb3c0; color:#221c1a; border-radius:14px; padding:16px 16px; }
+  .grid { display:grid; grid-template-columns:1fr 1fr; gap:7px; }
+  .i { background:#f6ead8; border-radius:8px; padding:7px 8px; font-size:13.4px; font-weight:700; line-height:1.18; display:flex; gap:6px; align-items:center; min-height:50px; }
+  .i .e { font-size:19px; }
+  .row { position:absolute; top:1180px; left:40px; right:40px; display:flex; align-items:center; gap:18px; }
+  .note { font-size:16.5px; line-height:1.38; color:#e8d8c4; }
+  .note b { color:#ffd84a; }
+  .cta { flex:none; margin-left:auto; background:#ff5a2a; color:#221c1a; font-weight:900; font-size:19px; letter-spacing:1.5px; padding:16px 24px; border-radius:40px; box-shadow:5px 5px 0 #2bb3c0; }
+  .foot { position:absolute; bottom:0; left:0; right:0; height:76px; background:#0f0c0b; color:#f6ead8; display:flex; align-items:center; justify-content:center; gap:38px; font-size:21px; font-weight:500; border-top:4px solid #ff5a2a; }
+  .foot .w { font-weight:800; color:#ffd84a; font-size:23px; }
+</style></head><body>
+<div class="p">
+  <div class="hd"><div class="tag"><img src="assets/zocean-logo.jpg"></div><div class="pill"><span>8 DAYS</span><span>7 NIGHTS</span></div></div>
+
+  <div class="hero">
+    <svg width="1000" height="440" viewBox="0 0 1000 440">
+      <defs>
+        <pattern id="dots" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="2.6" fill="#1f8f9c"/></pattern>
+        <pattern id="dots2" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="2" fill="#ff5a2a" opacity=".55"/></pattern>
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd84a"/><stop offset=".55" stop-color="#ffb08a"/><stop offset="1" stop-color="#f3e2c8"/></linearGradient>
+      </defs>
+      <rect width="1000" height="440" fill="url(#sky)"/>
+      <!-- sun -->
+      <circle cx="160" cy="120" r="70" fill="#ff5a2a" style="mix-blend-mode:multiply" opacity=".9"/>
+      <circle cx="166" cy="126" r="70" fill="none" stroke="#221c1a" stroke-width="3"/>
+      <!-- Etna -->
+      <path d="M300 300 L470 140 Q500 118 530 140 L720 300 Z" fill="#6b4a42" style="mix-blend-mode:multiply"/>
+      <path d="M300 300 L470 140 Q500 118 530 140 L720 300 Z" fill="url(#dots2)"/>
+      <path d="M470 140 Q500 118 530 140 L560 170 Q530 160 515 176 Q500 158 480 176 Q462 160 440 170 Z" fill="#f6ead8"/>
+      <path d="M306 306 L476 146 Q506 124 536 146 L726 306" fill="none" stroke="#221c1a" stroke-width="3"/>
+      <!-- smoke plume -->
+      <g fill="#f6ead8" stroke="#221c1a" stroke-width="3">
+        <circle cx="500" cy="104" r="22"/><circle cx="530" cy="78" r="28"/><circle cx="572" cy="58" r="32"/><circle cx="622" cy="48" r="26"/><circle cx="664" cy="40" r="20"/>
+      </g>
+      <circle cx="500" cy="128" r="8" fill="#ff5a2a"/>
+      <!-- Greek theatre columns left (Taormina) -->
+      <g transform="translate(40,170)">
+        <path d="M0 140 h250 v-8 h-250z" fill="#221c1a"/>
+        <path d="M10 40 h230 v14 h-230z" fill="#ff5a2a" style="mix-blend-mode:multiply"/>
+        <g fill="#f6ead8" stroke="#221c1a" stroke-width="3">
+          <rect x="22" y="54" width="22" height="80"/><rect x="72" y="54" width="22" height="80"/><rect x="122" y="54" width="22" height="80"/><rect x="172" y="54" width="22" height="80"/><rect x="214" y="54" width="22" height="80"/>
+        </g>
+        <path d="M44 120 q14 -30 28 0 M94 120 q14 -30 28 0 M144 120 q14 -30 28 0 M194 120 q10 -26 20 0" stroke="#221c1a" stroke-width="3" fill="none"/>
+        <path d="M6 40 h238 l-10 -12 h-218z" fill="#f6ead8" stroke="#221c1a" stroke-width="3"/>
+      </g>
+      <!-- lemons -->
+      <g transform="translate(860,70)"><ellipse cx="0" cy="0" rx="26" ry="19" fill="#ffd84a" stroke="#221c1a" stroke-width="3"/><path d="M-6 -18 q10 -18 30 -14 q-8 14 -24 14z" fill="#2bb3c0" stroke="#221c1a" stroke-width="2.5"/>
+        <ellipse cx="44" cy="30" rx="22" ry="16" fill="#ffd84a" stroke="#221c1a" stroke-width="3"/></g>
+      <!-- Valletta skyline right -->
+      <g transform="translate(720,200)">
+        <rect x="0" y="70" width="280" height="40" fill="#e9c79e" stroke="#221c1a" stroke-width="3"/>
+        <rect x="30" y="30" width="70" height="40" fill="#f6ead8" stroke="#221c1a" stroke-width="3"/>
+        <path d="M120 70 v-30 q40 -50 80 0 v30z" fill="#ff5a2a" style="mix-blend-mode:multiply"/>
+        <path d="M124 74 v-30 q40 -50 80 0 v30" fill="none" stroke="#221c1a" stroke-width="3"/>
+        <rect x="158" y="-6" width="12" height="22" fill="#221c1a"/><circle cx="164" cy="-10" r="5" fill="#221c1a"/>
+        <rect x="226" y="20" width="18" height="50" fill="#f6ead8" stroke="#221c1a" stroke-width="3"/><path d="M222 20 l13 -18 l13 18z" fill="#221c1a"/>
+        <g fill="#221c1a"><rect x="44" y="44" width="10" height="14"/><rect x="72" y="44" width="10" height="14"/><rect x="20" y="82" width="10" height="14"/><rect x="60" y="82" width="10" height="14"/><rect x="250" y="82" width="10" height="14"/></g>
+      </g>
+      <!-- sea -->
+      <rect x="0" y="306" width="1000" height="134" fill="#2bb3c0" style="mix-blend-mode:multiply"/>
+      <rect x="0" y="306" width="1000" height="134" fill="url(#dots)" opacity=".7"/>
+      <path d="M0 312 h1000" stroke="#221c1a" stroke-width="3"/>
+      <g stroke="#f6ead8" stroke-width="4" fill="none" stroke-linecap="round"><path d="M60 360 q20 -10 40 0 t40 0"/><path d="M300 400 q20 -10 40 0 t40 0"/><path d="M840 380 q20 -10 40 0 t40 0"/></g>
+      <!-- ferry -->
+      <g transform="translate(520,330)">
+        <path d="M0 30 h190 l-24 32 h-150z" fill="#f6ead8" stroke="#221c1a" stroke-width="3"/>
+        <rect x="40" y="6" width="110" height="24" fill="#ff5a2a" stroke="#221c1a" stroke-width="3"/>
+        <rect x="74" y="-14" width="44" height="20" fill="#f6ead8" stroke="#221c1a" stroke-width="3"/>
+        <g fill="#221c1a"><circle cx="56" cy="18" r="4"/><circle cx="76" cy="18" r="4"/><circle cx="96" cy="18" r="4"/><circle cx="116" cy="18" r="4"/><circle cx="136" cy="18" r="4"/></g>
+        <path d="M-40 54 q20 -8 40 0" stroke="#f6ead8" stroke-width="4" fill="none"/>
+      </g>
+      <text x="980" y="425" text-anchor="end" font-family="Inter" font-weight="800" font-size="14" letter-spacing="3" fill="#221c1a">SICILY ⟶ MALTA</text>
+    </svg>
+  </div>
+
+  <div class="ttl">
+    <h1>SICILY + <em>MALTA</em></h1>
+    <div class="sub">PALERMO · MONREALE · TAORMINA · ETNA · VALLETTA · MDINA</div>
+  </div>
+
+  <div class="nights">
+    <div class="nb"><div class="big">3</div><div><strong>Palermo</strong><p>nights · markets, mosaics &amp; Cefalù</p></div></div>
+    <div class="tr"><span>🚐 ~3h<br>by road</span></div>
+    <div class="nb"><div class="big y">2</div><div><strong>Taormina</strong><p>nights · Greek theatre &amp; Mt Etna</p></div></div>
+    <div class="tr"><span>⛴️ ~1h45<br>ferry</span></div>
+    <div class="nb"><div class="big c">2</div><div><strong>Valletta</strong><p>nights · baroque capital &amp; Mdina</p></div></div>
+  </div>
+
+  <div class="days">
+    <h3>DAY BY DAY</h3>
+    <div class="d"><b>DAY 1</b><span>Arrive Palermo · evening at Quattro Canti &amp; street food</span></div>
+    <div class="d"><b>DAY 2</b><span>Palermo Cathedral, Palatine Chapel &amp; Ballarò market</span></div>
+    <div class="d"><b>DAY 3</b><span>Monreale's golden mosaics + seaside Cefalù</span></div>
+    <div class="d"><b>DAY 4</b><span>Transfer to Taormina · sunset on Corso Umberto</span></div>
+    <div class="d"><b>DAY 5</b><span>Mount Etna excursion + the ancient Greek Theatre</span></div>
+    <div class="d"><b>DAY 6</b><span>Drive to Pozzallo, ferry to Malta · Valletta evening</span></div>
+    <div class="d"><b>DAY 7</b><span>St John's Co-Cathedral, Upper Barrakka &amp; Mdina</span></div>
+    <div class="d"><b>DAY 8</b><span>Breakfast &amp; departure from Malta</span></div>
+  </div>
+
+  <div class="inc">
+    <h3>WHAT'S INCLUDED</h3>
+    <div class="grid">
+      <div class="i"><span class="e">🏨</span>7 nights hotels + breakfast</div>
+      <div class="i"><span class="e">🚐</span>Airport transfers</div>
+      <div class="i"><span class="e">🛣️</span>Palermo → Taormina transfer</div>
+      <div class="i"><span class="e">⛴️</span>Sicily → Malta ferry</div>
+      <div class="i"><span class="e">🌋</span>Mount Etna excursion</div>
+      <div class="i"><span class="e">🚶</span>Palermo walking tour</div>
+      <div class="i"><span class="e">🏰</span>Valletta &amp; Mdina tour</div>
+      <div class="i"><span class="e">💬</span>24/7 WhatsApp support</div>
+    </div>
+  </div>
+
+  <div class="row">
+    <div class="note"><b>Perfect for:</b> couples, families &amp; food lovers who want sun, history and sea in one trip.<br><b>Best time:</b> Mar–Jun &amp; Sep–Nov · mild winters too.</div>
+    <div class="cta">GET YOUR QUOTE ON WHATSAPP</div>
+  </div>
+  <div class="foot"><span class="w">www.z-oceantours.com</span><span>📲 +33 7 51 13 64 73</span><span>✉️ info@zoceantours.com</span></div>
+</div>
+</body></html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<!-- LinkedIn · Z Ocean Tours · quote card "indigo detour": midnight indigo + apricot + cream, line-art route that loops off-plan to a small star, Cardo italic quote, apricot footer band. 1200x1200. -->
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1200px; height:1200px; overflow:hidden; font-family:'Inter','Noto Color Emoji',sans-serif; }
+  .p { position:relative; width:1200px; height:1200px; background:radial-gradient(circle at 80% 15%, #2c2f6e, #1a1c45 60%); color:#f8ecdc; overflow:hidden; }
+  .p:before { content:""; position:absolute; inset:0; background-image:radial-gradient(rgba(255,255,255,.35) 1px, transparent 1.5px); background-size:90px 90px; background-position:20px 30px; opacity:.5; }
+  .hd { position:absolute; top:64px; left:80px; right:80px; display:flex; align-items:center; }
+  .hd .lg { background:#f8ecdc; border-radius:14px; padding:6px 12px; }
+  .hd img { height:72px; display:block; }
+  .hd .nm { margin-left:18px; font-weight:800; font-size:26px; letter-spacing:4px; }
+  .hd .tg { margin-left:auto; font-weight:700; font-size:15px; letter-spacing:4px; color:#1a1c45; background:#ffb38a; border-radius:30px; padding:10px 20px; }
+  .route { position:absolute; top:190px; left:60px; }
+  blockquote { position:absolute; top:520px; left:90px; width:1020px; font-family:'Cardo',serif; font-style:italic; font-size:84px; line-height:1.12; color:#f8ecdc; }
+  blockquote b { font-style:normal; font-weight:700; color:#ffb38a; }
+  .line { position:absolute; top:860px; left:94px; width:880px; font-size:25px; line-height:1.45; color:#c9c7e6; }
+  .foot { position:absolute; bottom:0; left:0; right:0; height:110px; background:#ffb38a; color:#1a1c45; display:flex; align-items:center; justify-content:center; gap:44px; font-size:22px; font-weight:600; }
+  .foot .w { font-weight:800; }
+</style></head><body>
+<div class="p">
+  <div class="hd"><div class="lg"><img src="assets/zocean-logo.jpg"></div><div class="nm">Z-OCEAN TOURS</div><div class="tg">FOR TRAVEL AGENTS</div></div>
+  <svg class="route" width="1080" height="300" viewBox="0 0 1080 300" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- planned straight route -->
+    <path d="M40 220 H1040" stroke="#5a5d9a" stroke-width="3" stroke-dasharray="2 14"/>
+    <!-- actual route with detour loop -->
+    <path d="M40 220 C200 220 300 220 420 210 C520 200 560 90 650 80 C740 70 760 170 690 180 C630 190 640 120 720 140 C820 165 900 220 1040 220" stroke="#ffb38a" stroke-width="5"/>
+    <g fill="#1a1c45" stroke="#f8ecdc" stroke-width="4"><circle cx="40" cy="220" r="14"/><circle cx="1040" cy="220" r="14"/></g>
+    <!-- star at the unplanned moment -->
+    <path d="M650 30 l10 22 l24 3 l-18 16 l5 24 l-21 -12 l-21 12 l5 -24 l-18 -16 l24 -3z" fill="#ffd9a8" stroke="#ffb38a" stroke-width="2"/>
+    <text x="40" y="270" fill="#c9c7e6" font-family="Inter" font-weight="700" font-size="16" letter-spacing="4">DAY 1</text>
+    <text x="1040" y="270" text-anchor="end" fill="#c9c7e6" font-family="Inter" font-weight="700" font-size="16" letter-spacing="4">LAST DAY</text>
+    <text x="700" y="44" fill="#ffd9a8" font-family="Cardo" font-style="italic" font-size="22">the moment they'll talk about</text>
+  </svg>
+  <blockquote>“A good itinerary leaves room for <b>the moment nobody planned.</b>”</blockquote>
+  <div class="line">We plan the hotels, trains and transfers in detail, so your clients have the time and the headspace for the rest.</div>
+  <div class="foot"><span class="w">www.z-oceantours.com</span><span>📲 +33 7 51 13 64 73</span><span>✉️ info@zoceantours.com</span></div>
+</div>
+</body></html>

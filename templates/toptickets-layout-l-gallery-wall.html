@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<!-- The Top Tickets · Layout L "Gallery wall": dusty blush wallpaper + oxblood + gilded gold, three gilded frames hanging from a picture rail (painterly flat homages, not copies) with white museum wall labels, parquet floor, Gelasio headline with italic line, "5 masterpieces to find" label list beside an oxblood "Plan your visit" card, badges + oxblood CTA, oxblood footer. -->
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1080px; height:1350px; overflow:hidden; font-family:'Inter','Noto Color Emoji',sans-serif; }
+  .p { position:relative; width:1080px; height:1350px; background:#f1d6cb; color:#2a1a1c; overflow:hidden; }
+  .wall { position:absolute; top:0; left:0; right:0; height:548px; background:
+      repeating-linear-gradient(90deg, rgba(110,20,35,.045) 0 2px, transparent 2px 38px),
+      linear-gradient(#f4ddd3, #ecc9bc); }
+  .hd { position:absolute; top:24px; left:44px; right:44px; display:flex; align-items:center; z-index:3; }
+  .hd img { height:58px; }
+  .hd .nm { margin-left:12px; font-weight:800; font-size:25px; letter-spacing:3px; }
+  .hd .nm span { color:#ff6b52; }
+  .hd .pl { margin-left:auto; font-weight:700; font-size:16px; letter-spacing:3px; color:#6e1423; background:#fff8f3; border:2px solid #c9a44c; border-radius:30px; padding:8px 16px; }
+  .rail { position:absolute; top:108px; left:0; right:0; height:8px; background:linear-gradient(#d9b867,#9c7a2c); box-shadow:0 3px 4px rgba(0,0,0,.15); }
+  .art { position:absolute; top:0; left:0; }
+  .lab { position:absolute; background:#fffdf9; border-radius:3px; box-shadow:0 2px 6px rgba(60,20,20,.18); padding:8px 11px; font-size:13.5px; line-height:1.25; color:#3b2a2c; }
+  .lab b { display:block; font-family:'Gelasio'; font-size:16px; color:#2a1a1c; }
+  .floor { position:absolute; top:520px; left:0; right:0; height:28px; background:repeating-linear-gradient(100deg,#9a6a45 0 60px,#8a5c3a 60px 62px,#a8774f 62px 120px,#8a5c3a 120px 122px); border-top:6px solid #6e1423; }
+  .ttl { position:absolute; top:570px; left:44px; right:44px; }
+  .ttl .r2 { display:flex; align-items:flex-start; gap:24px; margin-top:10px; }
+  .kick { font-size:16px; letter-spacing:5px; font-weight:800; color:#6e1423; margin-bottom:8px; }
+  h1 { white-space:nowrap; font-family:'Gelasio'; font-weight:700; font-size:104px; line-height:.92; letter-spacing:-2px; color:#2a1a1c; }
+  h2 { font-family:'Gelasio'; font-style:italic; font-weight:400; font-size:36px; line-height:1.05; margin-top:2px; color:#6e1423; width:520px; }
+  .side { margin-left:auto; width:420px; font-size:17px; line-height:1.36; color:#4a3436; border-left:4px solid #c9a44c; padding-left:16px; padding-bottom:4px; }
+  .list { position:absolute; top:800px; left:44px; width:540px; }
+  h3 { font-size:15px; letter-spacing:4px; font-weight:800; color:#6e1423; margin-bottom:12px; }
+  .m { display:flex; align-items:center; gap:14px; background:#fffaf6; border-radius:6px; padding:9px 14px; margin-bottom:8px; border-left:5px solid #c9a44c; box-shadow:0 2px 0 rgba(110,20,35,.12); }
+  .m .n { flex:none; width:34px; height:34px; border-radius:50%; border:2px solid #6e1423; color:#6e1423; font-family:'Gelasio'; font-weight:700; font-size:18px; display:flex; align-items:center; justify-content:center; }
+  .m strong { display:block; font-family:'Gelasio'; font-size:19px; font-weight:700; }
+  .m p { font-size:14.5px; color:#6a5254; }
+  .plan { position:absolute; top:800px; left:612px; right:44px; height:352px; background:#6e1423; color:#fbe9e2; border-radius:10px; padding:22px 24px; box-shadow:inset 0 0 0 3px #c9a44c, inset 0 0 0 8px #6e1423, inset 0 0 0 9px rgba(201,164,76,.6); }
+  .plan h3 { color:#e8c873; }
+  .t { display:flex; gap:12px; margin-bottom:12px; }
+  .t .e { font-size:23px; line-height:1; }
+  .t strong { display:block; font-size:17px; font-weight:700; color:#fff; }
+  .t p { font-size:14.5px; line-height:1.3; color:#f1cfc6; }
+  .row { position:absolute; top:1182px; left:44px; right:44px; display:flex; align-items:center; gap:10px; }
+  .bd { border:2px solid #6e1423; border-radius:30px; padding:9px 15px; font-size:16px; font-weight:700; color:#6e1423; background:#fff8f3; }
+  .cta { margin-left:auto; background:#6e1423; color:#fff; font-weight:800; font-size:23px; letter-spacing:3px; padding:15px 30px; border-radius:40px; box-shadow:0 0 0 3px #c9a44c; }
+  .foot { position:absolute; bottom:0; left:0; right:0; height:80px; background:#2a1a1c; color:#f4ddd3; display:flex; align-items:center; justify-content:center; gap:38px; font-size:21px; font-weight:500; border-top:4px solid #c9a44c; }
+  .foot .wb { font-weight:800; color:#e8c873; font-size:23px; }
+</style></head><body>
+<div class="p">
+  <div class="wall"></div>
+  <div class="hd"><img src="assets/toptickets-logo.png"><div class="nm">THE <span>TOP</span> TICKETS</div><div class="pl">MADRID · SPAIN</div></div>
+  <div class="rail"></div>
+
+  <svg class="art" width="1080" height="548" viewBox="0 0 1080 548">
+    <defs>
+      <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f0d68a"/><stop offset=".5" stop-color="#b8902f"/><stop offset="1" stop-color="#e3c46d"/></linearGradient>
+      <radialGradient id="lamp" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff3b0"/><stop offset="1" stop-color="#fff3b0" stop-opacity="0"/></radialGradient>
+    </defs>
+    <!-- hanging strings -->
+    <g stroke="#7a5a2a" stroke-width="2"><line x1="170" y1="116" x2="120" y2="150"/><line x1="170" y1="116" x2="220" y2="150"/>
+      <line x1="540" y1="116" x2="440" y2="168"/><line x1="540" y1="116" x2="640" y2="168"/>
+      <line x1="910" y1="116" x2="860" y2="150"/><line x1="910" y1="116" x2="960" y2="150"/></g>
+
+    <!-- LEFT frame: court portrait homage (portrait) -->
+    <rect x="62" y="150" width="216" height="270" fill="url(#gold)" rx="4"/>
+    <rect x="76" y="164" width="188" height="242" fill="#3a2a22"/>
+    <rect x="76" y="164" width="188" height="242" fill="#2b1f1a"/>
+    <rect x="214" y="180" width="30" height="66" fill="#d9b46a" opacity=".85"/><!-- lit doorway -->
+    <rect x="96" y="186" width="22" height="30" fill="#55463a" stroke="#c9a44c" stroke-width="1.5"/><!-- mirror -->
+    <rect x="84" y="200" width="10" height="150" fill="#5a4636"/><!-- easel -->
+    <circle cx="110" cy="262" r="9" fill="#e2c3a4"/><path d="M100 272 h20 v60 h-20z" fill="#1d1612"/><!-- painter -->
+    <circle cx="170" cy="272" r="11" fill="#f0d9bf"/><path d="M162 260 q8 -8 16 0" stroke="#e9cf8a" stroke-width="6" fill="none"/>
+    <path d="M150 288 q20 -6 40 0 l22 92 h-84z" fill="#e8dcc6"/><path d="M150 300 h40" stroke="#c46a5a" stroke-width="3"/><!-- infanta wide skirt -->
+    <circle cx="222" cy="290" r="8" fill="#e2c3a4"/><path d="M212 298 q10 -4 20 0 l12 70 h-44z" fill="#7a8a78"/>
+    <circle cx="124" cy="304" r="8" fill="#e2c3a4"/><path d="M114 312 q10 -4 20 0 l10 60 h-40z" fill="#a8846a"/>
+    <path d="M200 382 q20 -18 44 0z" fill="#6a5a46"/><!-- dog -->
+
+    <!-- CENTER frame: garden triptych homage (landscape) -->
+    <rect x="370" y="168" width="340" height="232" fill="url(#gold)" rx="4"/>
+    <rect x="386" y="184" width="308" height="200" fill="#a9c9a0"/>
+    <rect x="386" y="184" width="76" height="200" fill="#9fc29a"/>
+    <rect x="618" y="184" width="76" height="200" fill="#2a2420"/>
+    <line x1="462" y1="184" x2="462" y2="384" stroke="#b8902f" stroke-width="4"/><line x1="618" y1="184" x2="618" y2="384" stroke="#b8902f" stroke-width="4"/>
+    <!-- left panel: garden + fountain -->
+    <rect x="386" y="184" width="76" height="60" fill="#cfe3e6"/>
+    <path d="M418 300 l6 -60 l6 60z" fill="#f2b8b0"/><circle cx="424" cy="236" r="6" fill="#f2b8b0"/>
+    <circle cx="404" cy="330" r="8" fill="#e8f0e0"/><circle cx="444" cy="344" r="7" fill="#f6efe2"/>
+    <!-- middle panel: pink towers, lake, fruit -->
+    <rect x="462" y="184" width="156" height="52" fill="#d8e6ea"/>
+    <path d="M478 236 q8 -30 14 -40 q6 10 12 40z M598 236 q-6 -28 -12 -40 q-8 12 -12 40z M532 236 q8 -34 8 -46 q2 14 10 46z" fill="#f0a8b4"/>
+    <ellipse cx="540" cy="270" rx="66" ry="14" fill="#8cc0d0"/>
+    <g fill="#f6efe2"><circle cx="490" cy="310" r="6"/><circle cx="512" cy="330" r="6"/><circle cx="560" cy="318" r="6"/><circle cx="590" cy="340" r="6"/><circle cx="530" cy="356" r="6"/><circle cx="476" cy="352" r="6"/></g>
+    <g fill="#d6453d"><circle cx="500" cy="296" r="9"/><circle cx="574" cy="300" r="10"/><circle cx="546" cy="340" r="8"/><circle cx="604" cy="366" r="7"/></g>
+    <g fill="#4f8a4a"><circle cx="520" cy="296" r="5"/><circle cx="584" cy="324" r="5"/></g>
+    <!-- right panel: dark fire -->
+    <path d="M618 230 l18 -20 l16 18 l20 -24 l22 26 v24 h-76z" fill="#e0622a" opacity=".9"/>
+    <path d="M630 300 h20 v40 h-20z M664 290 h18 v60 h-18z" fill="#3c332c"/>
+    <circle cx="640" cy="360" r="5" fill="#e0622a"/><circle cx="676" cy="250" r="4" fill="#ffd27a"/>
+
+    <!-- RIGHT frame: night lantern scene homage (portrait) -->
+    <rect x="802" y="150" width="216" height="270" fill="url(#gold)" rx="4"/>
+    <rect x="816" y="164" width="188" height="242" fill="#1f1a22"/>
+    <path d="M816 164 h188 v70 q-60 -20 -110 10 q-40 20 -78 0z" fill="#2e2a3a"/>
+    <circle cx="868" cy="318" r="70" fill="url(#lamp)"/>
+    <rect x="852" y="338" width="34" height="28" fill="#f2d36b"/><!-- lantern -->
+    <path d="M876 300 l-14 -34 M876 300 l16 -38" stroke="#f4f0e2" stroke-width="9" stroke-linecap="round"/><!-- raised arms -->
+    <path d="M864 300 h26 l6 50 h-38z" fill="#f4f0e2"/><circle cx="877" cy="290" r="9" fill="#c99d78"/>
+    <path d="M858 350 h40 l4 30 h-48z" fill="#e2b64a"/>
+    <g fill="#3d3a38"><path d="M930 300 q8 -12 16 0 v80 h-16z"/><path d="M954 296 q8 -12 16 0 v84 h-16z"/><path d="M978 302 q8 -12 16 0 v78 h-16z"/></g>
+    <g stroke="#5b5856" stroke-width="3"><line x1="936" y1="318" x2="900" y2="314"/><line x1="960" y1="314" x2="922" y2="310"/><line x1="984" y1="320" x2="946" y2="316"/></g>
+    <rect x="816" y="380" width="188" height="26" fill="#3a2f26"/>
+    <!-- spot lights -->
+    <g fill="#c9a44c"><rect x="160" y="116" width="20" height="10" rx="3"/><rect x="530" y="116" width="20" height="10" rx="3"/><rect x="900" y="116" width="20" height="10" rx="3"/></g>
+  </svg>
+
+  <div class="lab" style="top:432px;left:62px;width:216px"><b>Las Meninas</b>Diego Velázquez · 1656</div>
+  <div class="lab" style="top:412px;left:420px;width:240px"><b>The Garden of Earthly Delights</b>Hieronymus Bosch · c.1500</div>
+  <div class="lab" style="top:432px;left:802px;width:216px"><b>The Third of May 1808</b>Francisco de Goya · 1814</div>
+  <div class="floor"></div>
+
+  <div class="ttl">
+    <div>
+      <div class="kick">ENTRY TICKET · MADRID</div>
+      <h1>Museo del Prado</h1>
+      <div class="r2"><h2>Velázquez, Goya &amp; Bosch under one roof</h2>
+    <div class="side">Spain's greatest art museum, open since 1819. Thousands of Old Masters, from Spanish Golden Age portraits to Goya's Black Paintings.</div></div>
+    </div>
+  </div>
+
+  <div class="list">
+    <h3>5 MASTERPIECES TO FIND</h3>
+    <div class="m"><div class="n">1</div><div><strong>Las Meninas</strong><p>Velázquez's puzzle of mirrors, painters and princesses</p></div></div>
+    <div class="m"><div class="n">2</div><div><strong>The Garden of Earthly Delights</strong><p>Bosch's wild three-panel dream world</p></div></div>
+    <div class="m"><div class="n">3</div><div><strong>The Third of May 1808</strong><p>Goya's famous lantern-lit scene of 1808</p></div></div>
+    <div class="m"><div class="n">4</div><div><strong>Goya's Black Paintings</strong><p>The dark murals from his house near Madrid</p></div></div>
+    <div class="m"><div class="n">5</div><div><strong>The Descent from the Cross</strong><p>Rogier van der Weyden's Flemish masterpiece</p></div></div>
+  </div>
+
+  <div class="plan">
+    <h3>PLAN YOUR VISIT</h3>
+    <div class="t"><div class="e">⏱️</div><div><strong>Give it 2–3 hours</strong><p>Pick your must-sees first, the museum is huge.</p></div></div>
+    <div class="t"><div class="e">🎒</div><div><strong>Travel light</strong><p>Large bags go to the cloakroom. No photos in the galleries.</p></div></div>
+    <div class="t"><div class="e">🌳</div><div><strong>Make a day of it</strong><p>Retiro Park is right behind, Reina Sofía and Thyssen a short walk away.</p></div></div>
+    <div class="t"><div class="e">🚇</div><div><strong>Getting there</strong><p>Metro Banco de España or Atocha, both an easy walk.</p></div></div>
+  </div>
+
+  <div class="row">
+    <div class="bd">⚡ Instant confirmation</div><div class="bd">📱 Mobile ticket</div>
+    <div class="cta">BOOK NOW</div>
+  </div>
+  <div class="foot"><span class="wb">thetoptickets.com</span><span>📲 +33 7 51 13 64 73</span><span>✉️ contact@thetoptickets.com</span></div>
+</div>
+</body></html>
