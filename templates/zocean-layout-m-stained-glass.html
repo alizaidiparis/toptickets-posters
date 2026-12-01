@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<!-- Z Ocean Tours · Layout M "Stained glass": misty sea-glass green + moss + heather purple + old gold, three arched leaded stained-glass windows (one landmark per city) with stone sills, transfer pills between them, Bitter 900 headline with italic city line, cream day-by-day card beside a heather 8-inclusion grid, note + orange CTA, slate footer. -->
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1080px; height:1350px; overflow:hidden; font-family:'Inter','Noto Color Emoji',sans-serif; }
+  .p { position:relative; width:1080px; height:1350px; overflow:hidden; color:#22323a;
+       background: linear-gradient(180deg,#e4ede8 0%,#d3e2da 60%,#c6d8ce 100%); }
+  .knot { position:absolute; inset:0; opacity:.18; background-image:
+      repeating-linear-gradient(45deg, #3f6b4a 0 1.5px, transparent 1.5px 46px),
+      repeating-linear-gradient(-45deg, #3f6b4a 0 1.5px, transparent 1.5px 46px); }
+  .hd { position:absolute; top:24px; left:44px; right:44px; display:flex; align-items:center; }
+  .tag { background:#fff; border-radius:14px; padding:6px 14px; box-shadow:0 3px 0 #3f6b4a; }
+  .tag img { height:62px; display:block; }
+  .pill { margin-left:auto; display:flex; border:3px solid #22323a; border-radius:40px; overflow:hidden; font-family:'Bitter'; font-weight:800; font-size:22px; letter-spacing:1px; }
+  .pill span { padding:9px 18px; } .pill span:first-child { background:#6b3f7e; color:#fff; } .pill span:last-child { background:#fff; color:#22323a; }
+  .ttl { position:absolute; top:118px; left:44px; right:44px; text-align:center; }
+  .kick { display:inline-block; font-weight:800; font-size:15px; letter-spacing:4px; color:#3f6b4a; border-top:2px solid #b8902f; border-bottom:2px solid #b8902f; padding:5px 10px; }
+  h1 { font-family:'Bitter'; font-weight:900; font-size:96px; line-height:.95; letter-spacing:-2px; margin-top:8px; color:#22323a; }
+  h1 i { font-weight:400; color:#6b3f7e; }
+  h2 { font-family:'Bitter'; font-style:italic; font-weight:500; font-size:28px; color:#3f6b4a; margin-top:4px; }
+  .win { position:absolute; top:318px; }
+  .lab { position:absolute; top:668px; width:292px; text-align:center; background:#fffdf6; border:2px solid #b8902f; border-radius:10px; padding:8px 8px 9px; }
+  .lab b { display:block; font-family:'Bitter'; font-weight:800; font-size:22px; color:#22323a; }
+  .lab b em { font-style:normal; color:#6b3f7e; }
+  .lab p { font-size:13.5px; line-height:1.28; color:#4b5a5f; margin-top:2px; }
+  .tr { position:absolute; top:470px; background:#22323a; color:#fff; font-weight:700; font-size:14px; border-radius:20px; padding:6px 10px; white-space:nowrap; z-index:3; box-shadow:0 0 0 3px #e4ede8; }
+  .day { position:absolute; top:782px; left:44px; width:536px; height:376px; background:#fffdf6; border-radius:16px; padding:18px 22px; box-shadow:0 6px 0 #3f6b4a; }
+  h3 { font-size:14.5px; letter-spacing:4px; font-weight:800; color:#3f6b4a; margin-bottom:10px; }
+  .d { display:flex; gap:12px; align-items:baseline; padding:5px 0; border-bottom:1px dashed #cfd9d2; font-size:15.5px; line-height:1.25; }
+  .d:last-child { border-bottom:none; }
+  .d b { flex:none; width:58px; font-family:'Bitter'; font-weight:800; color:#6b3f7e; font-size:16px; }
+  .visa { margin-top:8px; background:#e4ede8; border-left:4px solid #b8902f; border-radius:8px; padding:8px 12px; font-size:13.8px; line-height:1.3; color:#22323a; font-weight:600; }
+  .inc { position:absolute; top:782px; left:600px; right:44px; height:376px; background:#6b3f7e; border-radius:16px; padding:18px 18px; color:#fff; box-shadow:0 6px 0 #452651; }
+  .inc h3 { color:#f3d37a; }
+  .ig { display:grid; grid-template-columns:1fr 1fr; gap:9px; }
+  .ig div { background:rgba(255,255,255,.1); border:1.5px solid rgba(243,211,122,.7); border-radius:10px; padding:8px 9px; font-size:13.8px; line-height:1.22; font-weight:600; height:73px; display:flex; gap:7px; align-items:center; }
+  .ig div span { font-size:22px; flex:none; }
+  .row { position:absolute; top:1180px; left:44px; right:44px; display:flex; align-items:center; gap:16px; }
+  .note { font-size:15.5px; line-height:1.35; color:#22323a; }
+  .note b { color:#3f6b4a; }
+  .cta { margin-left:auto; flex:none; background:linear-gradient(#ff8a2a,#ff6a1a); color:#fff; font-weight:800; font-size:20px; letter-spacing:1.5px; padding:16px 24px; border-radius:40px; box-shadow:0 5px 0 #b9440c; }
+  .foot { position:absolute; bottom:0; left:0; right:0; height:76px; background:#22323a; color:#e4ede8; display:flex; align-items:center; justify-content:center; gap:38px; font-size:21px; border-top:4px solid #b8902f; }
+  .foot .w { font-weight:800; color:#f3d37a; font-size:23px; }
+</style></head><body>
+<div class="p">
+  <div class="knot"></div>
+  <div class="hd"><div class="tag"><img src="assets/zocean-logo.jpg"></div><div class="pill"><span>8 DAYS</span><span>7 NIGHTS</span></div></div>
+  <div class="ttl">
+    <div class="kick">IRELAND + SCOTLAND · ONE TRIP, TWO COUNTRIES</div>
+    <h1>Celtic <i>Highlights</i></h1>
+    <h2>Dublin · Edinburgh · Inverness &amp; Loch Ness</h2>
+  </div>
+
+  <!-- three stained glass windows -->
+  <svg class="win" width="1080" height="360" viewBox="0 0 1080 360" style="left:0">
+    <defs>
+      <clipPath id="a1"><path d="M60 340 V120 Q60 20 190 20 Q320 20 320 120 V340 Z" transform="translate(-14 0)"/></clipPath>
+      <clipPath id="a2"><path d="M410 340 V120 Q410 20 540 20 Q670 20 670 120 V340 Z"/></clipPath>
+      <clipPath id="a3"><path d="M760 340 V120 Q760 20 890 20 Q1020 20 1020 120 V340 Z" transform="translate(14 0)"/></clipPath>
+    </defs>
+    <!-- stone frames -->
+    <g fill="#9fb2aa">
+      <path d="M32 350 V118 Q32 6 176 6 Q320 6 320 118 V350 Z" transform="translate(0 0)"/>
+      <path d="M396 350 V118 Q396 6 540 6 Q684 6 684 118 V350 Z"/>
+      <path d="M760 350 V118 Q760 6 904 6 Q1048 6 1048 118 V350 Z"/>
+    </g>
+
+    <!-- WINDOW 1: Dublin – Ha'penny Bridge over the Liffey -->
+    <g clip-path="url(#a1)" stroke="#1f2a2e" stroke-width="4" stroke-linejoin="round">
+      <rect x="40" y="10" width="290" height="340" fill="#4a7fb5"/>
+      <path d="M46 20 L176 150 L306 20 Z" fill="#7fb0d8"/>
+      <path d="M46 20 L46 160 L176 150 Z" fill="#5d93c4"/><path d="M306 20 L306 160 L176 150 Z" fill="#3c6ea3"/>
+      <circle cx="250" cy="80" r="26" fill="#f3d37a"/>
+      <path d="M46 210 L70 150 L100 170 L120 130 L150 160 L190 120 L220 165 L250 140 L280 170 L306 150 L306 230 L46 230 Z" fill="#c98a4b"/>
+      <path d="M110 230 V170 H140 V230 Z M200 230 V160 H236 V230 Z" fill="#e0b070"/>
+      <path d="M46 228 Q176 150 306 228 L306 246 Q176 172 46 246 Z" fill="#f2f2f2"/>
+      <path d="M46 250 L306 250 L306 350 L46 350 Z" fill="#2f6b6b"/>
+      <path d="M46 270 L176 285 L306 268 M46 305 L176 318 L306 300" fill="none"/>
+      <path d="M46 250 L176 285 L306 250" fill="#3f8a7c"/>
+    </g>
+
+    <!-- WINDOW 2: Edinburgh – Castle on the rock -->
+    <g clip-path="url(#a2)" stroke="#1f2a2e" stroke-width="4" stroke-linejoin="round">
+      <rect x="400" y="10" width="280" height="340" fill="#7a4f9a"/>
+      <path d="M410 20 L540 120 L670 20 Z" fill="#9a6fbc"/><path d="M410 20 L410 140 L540 120 Z" fill="#6b3f7e"/><path d="M670 20 L670 140 L540 120 Z" fill="#8a5ea8"/>
+      <circle cx="455" cy="70" r="20" fill="#f3d37a"/>
+      <path d="M440 210 V150 H470 V135 H490 V150 H520 V120 H545 V100 H560 V120 H590 V150 H620 V140 H640 V210 Z" fill="#b9b3a3"/>
+      <path d="M480 210 V180 H500 V210 Z M560 210 V175 H580 V210 Z" fill="#f3d37a"/>
+      <path d="M410 350 V230 L440 205 L640 205 L670 225 V350 Z" fill="#5a4a3a"/>
+      <path d="M410 260 L470 230 L540 250 L610 222 L670 248 V350 H410 Z" fill="#3f6b4a"/>
+      <path d="M410 310 L540 290 L670 310 V350 H410 Z" fill="#2c5034"/>
+    </g>
+
+    <!-- WINDOW 3: Highlands – Loch Ness, Urquhart Castle ruin, hills -->
+    <g clip-path="url(#a3)" stroke="#1f2a2e" stroke-width="4" stroke-linejoin="round">
+      <rect x="770" y="10" width="270" height="340" fill="#e7a95c"/>
+      <path d="M774 20 L904 130 L1034 20 Z" fill="#f3c47a"/><path d="M774 20 L774 150 L904 130 Z" fill="#e39448"/><path d="M1034 20 L1034 150 L904 130 Z" fill="#d97f3a"/>
+      <circle cx="904" cy="140" r="30" fill="#ffe7a8"/>
+      <path d="M774 210 L830 140 L880 190 L940 120 L1000 180 L1034 160 V240 H774 Z" fill="#6b3f7e"/>
+      <path d="M774 230 L850 190 L920 225 L990 195 L1034 215 V250 H774 Z" fill="#3f6b4a"/>
+      <path d="M774 250 H1034 V350 H774 Z" fill="#2a5a7a"/>
+      <path d="M774 280 L904 270 L1034 285 M774 318 L904 305 L1034 322" fill="none"/>
+      <path d="M830 252 V212 H846 V202 H862 V252 Z" fill="#b9b3a3"/>
+      <path d="M862 252 V228 H890 V252 Z" fill="#a59f8f"/>
+      <path d="M960 262 q12 -16 24 0 q12 -16 24 0" fill="#3f8a7c"/>
+    </g>
+    <!-- gold edge lines + sills -->
+    <g fill="none" stroke="#b8902f" stroke-width="3">
+      <path d="M46 340 V120 Q46 20 176 20 Q306 20 306 120 V340"/>
+      <path d="M410 340 V120 Q410 20 540 20 Q670 20 670 120 V340"/>
+      <path d="M774 340 V120 Q774 20 904 20 Q1034 20 1034 120 V340"/>
+    </g>
+    <g fill="#7d918a"><rect x="22" y="338" width="308" height="18" rx="4"/><rect x="386" y="338" width="308" height="18" rx="4"/><rect x="750" y="338" width="308" height="18" rx="4"/></g>
+  </svg>
+
+  <div class="tr" style="left:316px">✈️ 1h15 flight</div>
+  <div class="tr" style="left:680px; top:500px">🚆 ~3h30 train</div>
+
+  <div class="lab" style="left:30px"><b>Dublin · <em>3 nights</em></b><p>Trinity &amp; Book of Kells, Temple Bar, day trip to the Cliffs of Moher</p></div>
+  <div class="lab" style="left:394px"><b>Edinburgh · <em>2 nights</em></b><p>Castle, Royal Mile closes, Calton Hill at sunset</p></div>
+  <div class="lab" style="left:758px"><b>Inverness · <em>2 nights</em></b><p>Loch Ness, Urquhart Castle, Highland glens</p></div>
+
+  <div class="day">
+    <h3>DAY BY DAY</h3>
+    <div class="d"><b>Day 1</b><span>Arrive Dublin, evening in Temple Bar</span></div>
+    <div class="d"><b>Day 2</b><span>Trinity College, Book of Kells, St Stephen's Green</span></div>
+    <div class="d"><b>Day 3</b><span>Cliffs of Moher &amp; the Burren day trip</span></div>
+    <div class="d"><b>Day 4</b><span>Fly to Edinburgh, walk the Royal Mile</span></div>
+    <div class="d"><b>Day 5</b><span>Edinburgh Castle, Calton Hill sunset</span></div>
+    <div class="d"><b>Day 6</b><span>Scenic train north to Inverness</span></div>
+    <div class="d"><b>Day 7</b><span>Loch Ness cruise &amp; Urquhart Castle</span></div>
+    <div class="d"><b>Day 8</b><span>Fly home from Inverness</span></div>
+    <div class="visa">🛂 Ireland &amp; the UK are outside Schengen: many passports need two separate visas. We guide you through both.</div>
+  </div>
+
+  <div class="inc">
+    <h3>WHAT'S INCLUDED</h3>
+    <div class="ig">
+      <div><span>🏨</span>7 nights hotels + breakfast</div>
+      <div><span>✈️</span>Flight Dublin → Edinburgh</div>
+      <div><span>🚆</span>Train Edinburgh → Inverness</div>
+      <div><span>🌊</span>Cliffs of Moher day tour</div>
+      <div><span>🏰</span>Edinburgh Castle ticket</div>
+      <div><span>⛴️</span>Loch Ness cruise + Urquhart</div>
+      <div><span>🚐</span>Airport transfers</div>
+      <div><span>📲</span>24/7 WhatsApp support</div>
+    </div>
+  </div>
+
+  <div class="row">
+    <div class="note"><b>Perfect for:</b> couples, friends, first trip to Ireland &amp; the UK<br><b>Best time:</b> May–Sept (long days) · Hogmanay for New Year</div>
+    <div class="cta">GET YOUR QUOTE ON WHATSAPP</div>
+  </div>
+  <div class="foot"><span class="w">www.z-oceantours.com</span><span>📲 +33 7 51 13 64 73</span><span>✉️ info@zoceantours.com</span></div>
+</div>
+</body></html>

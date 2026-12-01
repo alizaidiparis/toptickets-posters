@@ -77,6 +77,12 @@
 | 2026-11-30 | LinkedIn – Z Ocean Tours | quote card: a good itinerary leaves room for the moment nobody planned | linkedin/2026-11-30-zocean-quote-unplanned-moment.jpg | yes | - | midnight indigo + apricot / line-art detour route + star / Cardo italic |
 | 2026-11-30 | The Top Tickets | hook creative: my toxic trait (LONDON), owner's AI image + logo strip | hooks/2026-11-30-toptickets-hook-london.jpg | yes | hook | cream / AI 3D object letters / - |
 | 2026-11-30 | The Top Tickets | story of LONDON hook creative | stories/2026-11-30-hook-london-story.jpg | yes | - | - |
+| 2026-12-01 | The Top Tickets | Copenhagen: Tivoli Gardens Entry Ticket, Christmas season (Rutschebanen, Pantomime Theatre, lit lake, Nimb, Christmas stalls, Star Flyer) | toptickets/2026-12-01-tivoli-gardens-christmas.jpg | pending approval | M | Christmas red + pine green + gold / flat vector snow globe / Archivo Black |
+| 2026-12-01 | Z Ocean Tours | Celtic Highlights: Dublin + Edinburgh + Inverness & Loch Ness (Ireland + Scotland), 8 Days / 7 Nights | zocean/2026-12-01-ireland-scotland-celtic-highlights.jpg | pending approval | M | misty sea-glass green + moss + heather + gold / stained-glass windows / Bitter 900 |
+| 2026-12-01 | The Top Tickets | story of Tivoli Gardens poster | stories/2026-12-01-tivoli-gardens-story.jpg | pending approval | - | - |
+| 2026-12-01 | Z Ocean Tours | story of Celtic Highlights poster | stories/2026-12-01-celtic-highlights-story.jpg | pending approval | - | - |
+| 2026-12-01 | LinkedIn – The Top Tickets | text story post: the evening slot (dusk-timed experiences in December), 3 tips for agents | (text only) | pending approval | - | - |
+| 2026-12-01 | LinkedIn – Z Ocean Tours | B2B poster: your group, many countries, one partner (6 we-handle tiles + 3 steps) | linkedin/2026-12-01-zocean-b2b-group-trips.jpg | pending approval | - | full-bleed cobalt + cream + tangerine / line-art travellers + dotted route / Poppins 800 |
 
 ## Hook creatives
 
@@ -85,3 +91,4 @@
 | 2026-11-28 | The Top Tickets | what i actually want for christmas | PARIS | waiting for owner's generated image |
 | 2026-11-29 | Z Ocean Tours | my only 2027 resolution | ITALY | waiting for owner's generated image |
 | 2026-11-30 | The Top Tickets | my toxic trait is thinking i can see all of it in one weekend | LONDON | yes (hooks/2026-11-30-toptickets-hook-london.jpg + story) |
+| 2026-12-01 | Z Ocean Tours | send this to the friend who said "next year" last year | EUROPE | waiting for owner's generated image |

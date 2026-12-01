@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<!-- The Top Tickets · Layout M "Snow globe": Christmas red + snow white + pine green + warm gold bulbs, flat vector scene inside a big glass snow globe on a pine-green base, string-light garland, Archivo Black stacked title on the left, white "6 things to find" tile grid beside a pine "Good to know" card, badges + gold CTA, pine footer. -->
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1080px; height:1350px; overflow:hidden; font-family:'Inter','Noto Color Emoji',sans-serif; }
+  .p { position:relative; width:1080px; height:1350px; overflow:hidden; color:#fff;
+       background: radial-gradient(circle at 75% 28%, #d42a3f 0, #b3122e 45%, #8f0d24 100%); }
+  .snow { position:absolute; inset:0; background-image:
+      radial-gradient(circle, rgba(255,255,255,.55) 1.6px, transparent 2.2px),
+      radial-gradient(circle, rgba(255,255,255,.35) 1.2px, transparent 1.8px);
+      background-size: 54px 54px, 31px 31px; background-position: 0 0, 14px 20px; opacity:.55; }
+  .hd { position:absolute; top:26px; left:44px; right:44px; display:flex; align-items:center; z-index:3; }
+  .tag { display:flex; align-items:center; background:#fff; border-radius:40px; padding:7px 20px 7px 8px; box-shadow:0 4px 0 #6d0a1c; }
+  .tag img { height:50px; }
+  .tag .nm { margin-left:10px; font-weight:800; font-size:22px; letter-spacing:3px; color:#14213a; }
+  .tag .nm span { color:#ff6b52; }
+  .hd .pl { margin-left:auto; font-weight:800; font-size:16px; letter-spacing:3px; color:#ffe7a8; border:2px dashed #ffe7a8; border-radius:30px; padding:9px 16px; }
+  .garland { position:absolute; top:100px; left:0; }
+  .ttl { position:absolute; top:150px; left:44px; width:520px; z-index:2; }
+  .kick { display:inline-block; font-weight:800; font-size:15px; letter-spacing:4px; color:#14532d; background:#ffe7a8; padding:7px 12px; border-radius:6px; }
+  h1 { font-family:'Archivo Black'; font-weight:400; font-size:146px; line-height:.86; letter-spacing:-3px; margin-top:16px; color:#fff; text-shadow:6px 6px 0 #6d0a1c; }
+  h1 .g { display:block; font-size:98px; letter-spacing:-1px; color:#ffe7a8; }
+  .sub { margin-top:18px; font-size:21px; line-height:1.38; color:#ffe4e4; width:470px; }
+  .sub b { color:#fff; }
+  .facts { margin-top:18px; display:flex; gap:10px; }
+  .facts div { background:rgba(255,255,255,.12); border:2px solid rgba(255,255,255,.45); border-radius:12px; padding:9px 12px; font-size:14px; line-height:1.2; color:#ffe4e4; }
+  .facts b { display:block; font-family:'Archivo Black'; font-weight:400; font-size:24px; color:#fff; }
+  .globe { position:absolute; top:128px; left:560px; }
+  .pnl { position:absolute; top:690px; left:44px; width:612px; height:470px; background:#fffaf3; border-radius:20px; padding:22px 22px 18px; color:#2b1d1f; box-shadow:0 8px 0 #6d0a1c; }
+  h3 { font-size:15px; letter-spacing:4px; font-weight:800; color:#b3122e; margin-bottom:14px; }
+  .grid { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+  .it { display:flex; gap:12px; background:#fff; border:2px solid #f0d9d0; border-radius:14px; padding:11px 12px; height:122px; }
+  .it .e { flex:none; width:46px; height:46px; border-radius:50%; background:#14532d; display:flex; align-items:center; justify-content:center; font-size:24px; }
+  .it strong { display:block; font-family:'Archivo Black'; font-weight:400; font-size:17px; line-height:1.12; color:#14213a; margin-bottom:4px; }
+  .it p { font-size:14px; line-height:1.3; color:#5b4a4c; }
+  .tips { position:absolute; top:690px; left:680px; right:44px; height:470px; background:#14532d; border-radius:20px; padding:22px 22px; box-shadow:0 8px 0 #0b3019; }
+  .tips h3 { color:#ffe7a8; }
+  .t { display:flex; gap:11px; margin-bottom:14px; }
+  .t .e { font-size:22px; line-height:1.1; }
+  .t strong { display:block; font-size:16.5px; color:#fff; }
+  .t p { font-size:14px; line-height:1.3; color:#cfe5d4; }
+  .why { position:absolute; left:22px; right:22px; bottom:20px; background:#ffe7a8; color:#0f3d22; border-radius:12px; padding:11px 14px; font-size:14.5px; line-height:1.3; font-weight:600; }
+  .why b { display:block; font-size:13px; letter-spacing:3px; font-weight:800; color:#b3122e; margin-bottom:3px; }
+  .row { position:absolute; top:1190px; left:44px; right:44px; display:flex; align-items:center; gap:10px; }
+  .bd { background:#fff; color:#b3122e; border-radius:30px; padding:10px 16px; font-size:16px; font-weight:800; }
+  .cta { margin-left:auto; background:#ffd25e; color:#14213a; font-family:'Archivo Black'; font-size:24px; letter-spacing:2px; padding:15px 30px; border-radius:40px; box-shadow:0 5px 0 #a6781a; }
+  .foot { position:absolute; bottom:0; left:0; right:0; height:76px; background:#0f3d22; color:#fff; display:flex; align-items:center; justify-content:center; gap:38px; font-size:21px; font-weight:500; border-top:4px solid #ffd25e; }
+  .foot .wb { font-weight:800; color:#ffd25e; font-size:23px; }
+</style></head><body>
+<div class="p">
+  <div class="snow"></div>
+  <div class="hd"><div class="tag"><img src="assets/toptickets-logo.png"><div class="nm">THE <span>TOP</span> TICKETS</div></div><div class="pl">COPENHAGEN · DENMARK</div></div>
+
+  <!-- string-light garland -->
+  <svg class="garland" width="1080" height="60" viewBox="0 0 1080 60">
+    <path d="M0 6 Q135 46 270 10 T540 10 T810 10 T1080 8" fill="none" stroke="#0f3d22" stroke-width="3"/>
+    <g>
+      <circle cx="40" cy="22" r="7" fill="#ffd25e"/><circle cx="100" cy="33" r="7" fill="#7ee0a0"/><circle cx="165" cy="35" r="7" fill="#fff"/><circle cx="230" cy="23" r="7" fill="#ffd25e"/>
+      <circle cx="310" cy="20" r="7" fill="#fff"/><circle cx="375" cy="33" r="7" fill="#ffd25e"/><circle cx="440" cy="34" r="7" fill="#7ee0a0"/><circle cx="505" cy="20" r="7" fill="#fff"/>
+      <circle cx="580" cy="20" r="7" fill="#ffd25e"/><circle cx="645" cy="33" r="7" fill="#fff"/><circle cx="710" cy="34" r="7" fill="#7ee0a0"/><circle cx="775" cy="20" r="7" fill="#ffd25e"/>
+      <circle cx="850" cy="20" r="7" fill="#7ee0a0"/><circle cx="915" cy="33" r="7" fill="#ffd25e"/><circle cx="980" cy="33" r="7" fill="#fff"/><circle cx="1045" cy="18" r="7" fill="#ffd25e"/>
+    </g>
+  </svg>
+
+  <div class="ttl">
+    <div class="kick">ENTRY TICKET · CHRISTMAS SEASON</div>
+    <h1>TIVOLI<span class="g">GARDENS</span></h1>
+    <div class="sub">Copenhagen's 1843 pleasure garden turns into a <b>Christmas town</b>: lights on the lake, wooden rides, market stalls and warm gløgg.</div>
+    <div class="facts">
+      <div><b>1843</b>opened</div>
+      <div><b>1914</b>wooden coaster</div>
+      <div><b>3–4 h</b>to enjoy it</div>
+    </div>
+  </div>
+
+  <!-- snow globe -->
+  <svg class="globe" width="490" height="560" viewBox="0 0 490 560">
+    <defs>
+      <clipPath id="gc"><circle cx="245" cy="235" r="215"/></clipPath>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b2a55"/><stop offset=".75" stop-color="#3a3f7a"/><stop offset="1" stop-color="#5a4b86"/></linearGradient>
+      <radialGradient id="shine" cx=".32" cy=".25" r=".6"><stop offset="0" stop-color="#fff" stop-opacity=".45"/><stop offset=".5" stop-color="#fff" stop-opacity=".05"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+      <linearGradient id="base" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d6b3b"/><stop offset="1" stop-color="#0f3d22"/></linearGradient>
+    </defs>
+    <g clip-path="url(#gc)">
+      <rect x="0" y="0" width="490" height="470" fill="url(#sky)"/>
+      <!-- moon & stars -->
+      <circle cx="350" cy="90" r="26" fill="#ffe7a8"/><circle cx="361" cy="82" r="24" fill="#22305d"/>
+      <g fill="#fff"><circle cx="110" cy="90" r="2"/><circle cx="170" cy="60" r="1.6"/><circle cx="260" cy="70" r="2"/><circle cx="410" cy="150" r="1.6"/><circle cx="80" cy="150" r="1.6"/></g>
+      <!-- wooden roller coaster (lattice) -->
+      <g stroke="#c98a4b" stroke-width="3" fill="none">
+        <path d="M40 300 Q90 150 150 230 Q190 290 230 200 Q260 140 300 210"/>
+        <path d="M40 300 L40 330 M70 230 L70 330 M100 190 L100 330 M130 205 L130 330 M160 245 L160 330 M190 270 L190 330 M220 220 L220 330 M250 168 L250 330 M280 180 L280 330"/>
+        <path d="M40 330 L70 230 L100 330 L130 205 L160 330 L190 270 L220 330 L250 168 L280 330" stroke-width="2" opacity=".75"/>
+      </g>
+      <g fill="#ffd25e"><circle cx="72" cy="214" r="3"/><circle cx="110" cy="178" r="3"/><circle cx="150" cy="226" r="3"/><circle cx="235" cy="190" r="3"/><circle cx="270" cy="160" r="3"/></g>
+      <!-- star flyer tower -->
+      <rect x="402" y="120" width="10" height="210" fill="#c9cbe0"/>
+      <path d="M380 150 L434 150 L428 160 L386 160 Z" fill="#ffd25e"/>
+      <g stroke="#ffe7a8" stroke-width="1.5"><line x1="386" y1="160" x2="372" y2="200"/><line x1="428" y1="160" x2="442" y2="200"/><line x1="407" y1="160" x2="407" y2="205"/></g>
+      <g fill="#ff6b52"><circle cx="372" cy="203" r="5"/><circle cx="442" cy="203" r="5"/><circle cx="407" cy="208" r="5"/></g>
+      <!-- Nimb moorish palace -->
+      <rect x="300" y="250" width="120" height="80" fill="#f6e3c4"/>
+      <path d="M300 250 Q310 222 322 250 Z M398 250 Q410 222 420 250 Z" fill="#f6e3c4"/>
+      <path d="M335 250 Q360 192 385 250 Z" fill="#f6e3c4"/>
+      <circle cx="360" cy="200" r="4" fill="#ffd25e"/><circle cx="311" cy="226" r="3" fill="#ffd25e"/><circle cx="409" cy="226" r="3" fill="#ffd25e"/>
+      <g fill="#ffd25e"><path d="M315 290 q8 -16 16 0 v20 h-16z"/><path d="M345 290 q8 -16 16 0 v20 h-16z"/><path d="M375 290 q8 -16 16 0 v20 h-16z"/><path d="M398 290 q6 -12 12 0 v20 h-12z"/></g>
+      <g fill="#ffd25e"><circle cx="305" cy="252" r="2.2"/><circle cx="320" cy="252" r="2.2"/><circle cx="335" cy="252" r="2.2"/><circle cx="350" cy="252" r="2.2"/><circle cx="365" cy="252" r="2.2"/><circle cx="380" cy="252" r="2.2"/><circle cx="395" cy="252" r="2.2"/><circle cx="410" cy="252" r="2.2"/></g>
+      <!-- pantomime pagoda theatre -->
+      <rect x="180" y="300" width="80" height="44" fill="#d3263c"/>
+      <path d="M168 302 L220 270 L272 302 Z" fill="#14532d"/>
+      <path d="M186 276 L220 252 L254 276 Z" fill="#14532d"/>
+      <rect x="214" y="240" width="12" height="14" fill="#ffd25e"/>
+      <path d="M196 344 v-28 q24 -16 48 0 v28z" fill="#ffd25e"/>
+      <!-- lake -->
+      <rect x="0" y="342" width="490" height="130" fill="#273a6e"/>
+      <g stroke="#ffd25e" stroke-width="3" stroke-linecap="round" opacity=".8">
+        <line x1="60" y1="362" x2="90" y2="362"/><line x1="140" y1="372" x2="170" y2="372"/><line x1="210" y1="360" x2="246" y2="360"/><line x1="320" y1="364" x2="370" y2="364"/><line x1="400" y1="378" x2="430" y2="378"/><line x1="100" y1="392" x2="150" y2="392"/><line x1="260" y1="390" x2="300" y2="390"/>
+      </g>
+      <!-- snowy ground + trees -->
+      <path d="M0 410 Q120 380 245 404 T490 400 L490 480 L0 480 Z" fill="#f3f6ff"/>
+      <g>
+        <path d="M70 410 L95 345 L120 410 Z" fill="#1d6b3b"/><path d="M80 380 L95 330 L110 380 Z" fill="#1d6b3b"/>
+        <path d="M370 408 L398 335 L426 408 Z" fill="#1d6b3b"/><path d="M382 372 L398 318 L414 372 Z" fill="#1d6b3b"/>
+        <g fill="#ffd25e"><circle cx="95" cy="365" r="3"/><circle cx="104" cy="392" r="3"/><circle cx="86" cy="398" r="3"/><circle cx="398" cy="352" r="3"/><circle cx="388" cy="388" r="3"/><circle cx="410" cy="394" r="3"/></g>
+        <path d="M95 320 l4 9 9 1 -7 6 2 9 -8 -5 -8 5 2 -9 -7 -6 9 -1z" fill="#ffd25e"/>
+      </g>
+      <!-- market stalls -->
+      <g>
+        <rect x="170" y="408" width="56" height="38" fill="#b3122e"/><path d="M164 410 L198 388 L232 410 Z" fill="#fff"/>
+        <rect x="244" y="408" width="56" height="38" fill="#14532d"/><path d="M238 410 L272 388 L306 410 Z" fill="#fff"/>
+        <rect x="180" y="420" width="36" height="14" fill="#ffd25e"/><rect x="254" y="420" width="36" height="14" fill="#ffd25e"/>
+      </g>
+      <!-- falling snow -->
+      <g fill="#fff" opacity=".9">
+        <circle cx="60" cy="120" r="3"/><circle cx="130" cy="140" r="2.5"/><circle cx="200" cy="110" r="3"/><circle cx="300" cy="130" r="2.5"/><circle cx="440" cy="240" r="3"/>
+        <circle cx="50" cy="250" r="2.5"/><circle cx="330" cy="200" r="2"/><circle cx="160" cy="300" r="2.5"/><circle cx="460" cy="320" r="2.5"/><circle cx="240" cy="40" r="3"/><circle cx="120" cy="40" r="2.5"/>
+      </g>
+    </g>
+    <circle cx="245" cy="235" r="215" fill="url(#shine)"/>
+    <circle cx="245" cy="235" r="215" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="5"/>
+    <path d="M110 110 Q140 70 190 55" stroke="#fff" stroke-opacity=".7" stroke-width="8" fill="none" stroke-linecap="round"/>
+    <!-- base -->
+    <path d="M95 432 L395 432 L430 530 L60 530 Z" fill="url(#base)"/>
+    <rect x="80" y="424" width="330" height="22" rx="8" fill="#ffd25e"/>
+    <rect x="150" y="470" width="190" height="36" rx="8" fill="#ffe7a8"/>
+    <text x="245" y="495" text-anchor="middle" font-family="Archivo Black" font-size="19" fill="#0f3d22" letter-spacing="2">EST. 1843</text>
+    <rect x="50" y="528" width="390" height="16" rx="6" fill="#0b3019"/>
+  </svg>
+
+  <div class="pnl">
+    <h3>6 THINGS TO FIND INSIDE</h3>
+    <div class="grid">
+      <div class="it"><div class="e">🎢</div><div><strong>Rutschebanen</strong><p>The 1914 wooden roller coaster, still run with a brakeman on board.</p></div></div>
+      <div class="it"><div class="e">🎭</div><div><strong>Pantomime Theatre</strong><p>Chinese-style open-air stage with its famous peacock curtain.</p></div></div>
+      <div class="it"><div class="e">✨</div><div><strong>The lit-up lake</strong><p>Thousands of lights reflected in the water after dark.</p></div></div>
+      <div class="it"><div class="e">🕌</div><div><strong>Nimb palace</strong><p>Moorish-style domes glowing at the heart of the garden.</p></div></div>
+      <div class="it"><div class="e">🍷</div><div><strong>Christmas stalls</strong><p>Gløgg, æbleskiver and Danish crafts between the trees.</p></div></div>
+      <div class="it"><div class="e">🎠</div><div><strong>Star Flyer views</strong><p>Swing high over the garden and Copenhagen's rooftops.</p></div></div>
+    </div>
+  </div>
+
+  <div class="tips">
+    <h3>GOOD TO KNOW</h3>
+    <div class="t"><div class="e">🌆</div><div><strong>Arrive before dusk</strong><p>See the garden by day, then the lights switch on around 4 pm.</p></div></div>
+    <div class="t"><div class="e">🎟️</div><div><strong>Entry vs rides</strong><p>Entry gets you into the gardens; rides need a ride pass or ride tickets.</p></div></div>
+    <div class="t"><div class="e">🧤</div><div><strong>Dress warm</strong><p>Hat, gloves and layers: Danish December evenings are cold.</p></div></div>
+    <div class="t"><div class="e">🚆</div><div><strong>Easy to reach</strong><p>Right opposite Copenhagen Central Station.</p></div></div>
+    <div class="why"><b>WHY BOOK WITH US</b>Ticket on your phone, real people on WhatsApp if plans change.</div>
+  </div>
+
+  <div class="row">
+    <div class="bd">📱 Mobile ticket</div>
+    <div class="bd">⚡ Instant confirmation</div>
+    <div class="cta">BOOK NOW</div>
+  </div>
+  <div class="foot"><span class="wb">thetoptickets.com</span><span>📲 +33 7 51 13 64 73</span><span>✉️ contact@thetoptickets.com</span></div>
+</div>
+</body></html>
