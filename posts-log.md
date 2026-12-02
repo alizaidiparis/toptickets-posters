@@ -83,6 +83,12 @@
 | 2026-12-01 | Z Ocean Tours | story of Celtic Highlights poster | stories/2026-12-01-celtic-highlights-story.jpg | pending approval | - | - |
 | 2026-12-01 | LinkedIn – The Top Tickets | text story post: the evening slot (dusk-timed experiences in December), 3 tips for agents | (text only) | pending approval | - | - |
 | 2026-12-01 | LinkedIn – Z Ocean Tours | B2B poster: your group, many countries, one partner (6 we-handle tiles + 3 steps) | linkedin/2026-12-01-zocean-b2b-group-trips.jpg | pending approval | - | full-bleed cobalt + cream + tangerine / line-art travellers + dotted route / Poppins 800 |
+| 2026-12-02 | The Top Tickets | Prague: Old Town, Charles Bridge & Prague Castle Guided Walking Tour (Astronomical Clock, Týn Church, Charles Bridge, Malá Strana, Nerudova Street, Prague Castle) | toptickets/2026-12-02-prague-old-town-castle-walking-tour.jpg | pending approval | N | deep petrol teal + saffron + cream / metro-map route diagram + line-art skyline / Montserrat 900 |
+| 2026-12-02 | Z Ocean Tours | Central Europe by Train: Berlin + Warsaw + Kraków (Germany + Poland), 8 Days / 7 Nights | zocean/2026-12-02-berlin-warsaw-krakow.jpg | pending approval | N | warm off-white + primary red/yellow/blue + black / Bauhaus geometric shapes / Archivo Black |
+| 2026-12-02 | The Top Tickets | story of Prague walking tour poster | stories/2026-12-02-prague-walking-tour-story.jpg | pending approval | - | - |
+| 2026-12-02 | Z Ocean Tours | story of Berlin + Warsaw + Kraków poster | stories/2026-12-02-berlin-warsaw-krakow-story.jpg | pending approval | - | - |
+| 2026-12-02 | LinkedIn – The Top Tickets | quote card: clients rarely remember the booking, they remember never having to worry about it | linkedin/2026-12-02-toptickets-quote-never-worry.jpg | pending approval | - | soft lavender + ink navy + coral / line-art ticket with check, clock, cup / Lora italic |
+| 2026-12-02 | LinkedIn – Z Ocean Tours | text story post: December enquiries are for spring and summer 2027, how to quote multi-country trips early (3 tips for agents) | (text only) | pending approval | - | - |
 
 ## Hook creatives
 
@@ -92,3 +98,4 @@
 | 2026-11-29 | Z Ocean Tours | my only 2027 resolution | ITALY | waiting for owner's generated image |
 | 2026-11-30 | The Top Tickets | my toxic trait is thinking i can see all of it in one weekend | LONDON | yes (hooks/2026-11-30-toptickets-hook-london.jpg + story) |
 | 2026-12-01 | Z Ocean Tours | send this to the friend who said "next year" last year | EUROPE | waiting for owner's generated image |
+| 2026-12-02 | The Top Tickets | cheaper than therapy | ROME | waiting for owner's generated image |
