@@ -89,6 +89,12 @@
 | 2026-12-02 | Z Ocean Tours | story of Berlin + Warsaw + Kraków poster | stories/2026-12-02-berlin-warsaw-krakow-story.jpg | pending approval | - | - |
 | 2026-12-02 | LinkedIn – The Top Tickets | quote card: clients rarely remember the booking, they remember never having to worry about it | linkedin/2026-12-02-toptickets-quote-never-worry.jpg | pending approval | - | soft lavender + ink navy + coral / line-art ticket with check, clock, cup / Lora italic |
 | 2026-12-02 | LinkedIn – Z Ocean Tours | text story post: December enquiries are for spring and summer 2027, how to quote multi-country trips early (3 tips for agents) | (text only) | pending approval | - | - |
+| 2026-12-03 | The Top Tickets | Seville: Real Alcázar Guided Tour (Patio de las Doncellas, Hall of the Ambassadors, Pedro I's Mudéjar palace, Baths of María de Padilla, gardens) | toptickets/2026-12-03-seville-real-alcazar-guided-tour.jpg | pending approval | O | limewash ivory + terracotta + ultramarine / flat ornamental Moorish arch + star tiles / TeX Gyre Pagella |
+| 2026-12-03 | Z Ocean Tours | Riviera & Cinque Terre: Nice + Monaco & Èze + Cinque Terre + Milan (France, Monaco, Italy), 8 Days / 7 Nights | zocean/2026-12-03-riviera-cinque-terre-milan.jpg | pending approval | O | Riviera azure + candy pink + caramel + lemon / vintage luggage-label stickers on suitcase / TeX Gyre Adventor |
+| 2026-12-03 | The Top Tickets | story of Seville Real Alcázar poster | stories/2026-12-03-seville-alcazar-story.jpg | pending approval | - | - |
+| 2026-12-03 | Z Ocean Tours | story of Riviera & Cinque Terre poster | stories/2026-12-03-riviera-cinque-terre-story.jpg | pending approval | - | - |
+| 2026-12-03 | LinkedIn – The Top Tickets | B2B poster: you sold them Europe, we'll fill their day (4 time-slot experiences + 3 steps) | linkedin/2026-12-03-toptickets-b2b-fill-their-day.jpg | pending approval | - | warm mustard + charcoal + coral / line-art clock / Bitter 900 |
+| 2026-12-03 | LinkedIn – Z Ocean Tours | quote card: your clients shouldn't feel four bookings, they should feel one journey | linkedin/2026-12-03-zocean-quote-one-journey.jpg | pending approval | - | deep forest green + cream + gold / line-art track through landmarks + train / TeX Gyre Bonum italic |
 
 ## Hook creatives
 
@@ -99,3 +105,4 @@
 | 2026-11-30 | The Top Tickets | my toxic trait is thinking i can see all of it in one weekend | LONDON | yes (hooks/2026-11-30-toptickets-hook-london.jpg + story) |
 | 2026-12-01 | Z Ocean Tours | send this to the friend who said "next year" last year | EUROPE | waiting for owner's generated image |
 | 2026-12-02 | The Top Tickets | cheaper than therapy | ROME | waiting for owner's generated image |
+| 2026-12-03 | Z Ocean Tours | my love language is a window seat | SWISS | waiting for owner's generated image |

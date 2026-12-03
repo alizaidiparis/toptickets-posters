@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<!-- LinkedIn · The Top Tickets · B2B poster "mustard day": warm mustard + charcoal ink + small coral accent, line-art clock face, Bitter 900 headline, hour-by-hour "your client's day" timeline of 4 bookable experiences, 3 steps for agents, charcoal footer. 1200x1200. -->
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1200px; height:1200px; overflow:hidden; font-family:'Inter','Noto Color Emoji',sans-serif; }
+  .p { position:relative; width:1200px; height:1200px; background:#f2b632; color:#23211f; overflow:hidden; }
+  .hd { position:absolute; top:44px; left:60px; right:60px; display:flex; align-items:center; }
+  .hd img { height:64px; background:#fff; border-radius:14px; padding:6px; }
+  .hd .nm { margin-left:14px; font-weight:800; font-size:24px; letter-spacing:3px; }
+  .hd .nm span { color:#e8553f; }
+  .hd .tg { margin-left:auto; border:2.5px solid #23211f; border-radius:40px; padding:9px 20px; font-weight:800; font-size:15px; letter-spacing:3px; }
+  h1 { position:absolute; top:150px; left:60px; width:700px; font-family:'Bitter'; font-weight:900; font-size:76px; line-height:1.02; letter-spacing:-1.5px; }
+  h1 em { font-style:italic; font-weight:400; }
+  .sub { position:absolute; top:432px; left:60px; width:660px; font-size:23px; line-height:1.45; color:#3b352c; }
+  .clock { position:absolute; top:130px; right:40px; }
+  .tl { position:absolute; top:580px; left:60px; right:60px; display:flex; gap:16px; }
+  .tl .s { flex:1; background:#fff8e6; border:2.5px solid #23211f; border-radius:18px; padding:20px 18px; height:200px; position:relative; }
+  .tl .tm { font-family:'Bitter'; font-weight:900; font-size:34px; }
+  .tl .e { position:absolute; top:18px; right:18px; font-size:30px; }
+  .tl b { display:block; font-size:19px; margin-top:12px; }
+  .tl p { font-size:16px; line-height:1.35; color:#5a5247; margin-top:6px; }
+  .line { position:absolute; top:808px; left:60px; right:60px; font-size:19px; font-weight:700; text-align:center; color:#23211f; }
+  .steps { position:absolute; top:860px; left:60px; right:60px; background:#23211f; color:#f7ecd2; border-radius:22px; padding:24px 28px; display:flex; gap:24px; height:180px; }
+  .steps div { flex:1; font-size:18px; line-height:1.4; }
+  .steps i { display:block; font-style:normal; font-family:'Bitter'; font-weight:900; font-size:40px; color:#f2b632; line-height:1; margin-bottom:8px; }
+  .steps b { color:#fff; }
+  .foot { position:absolute; bottom:0; left:0; right:0; height:100px; background:#23211f; border-top:3px solid #e8553f; color:#f7ecd2; display:flex; align-items:center; justify-content:center; gap:44px; font-size:22px; font-weight:600; }
+  .foot .w { font-weight:800; color:#f2b632; }
+</style></head><body>
+<div class="p">
+  <div class="hd"><img src="assets/toptickets-logo.png"><div class="nm">THE <span>TOP</span> TICKETS</div><div class="tg">FOR TRAVEL AGENTS</div></div>
+  <h1>You sold them Europe. <em>We'll fill their day.</em></h1>
+  <div class="sub">Museum entries, guided walking tours, day trips and river cruises across Europe, bookable for your clients through one partner, with one WhatsApp line.</div>
+
+  <svg class="clock" width="380" height="420" viewBox="0 0 380 420" fill="none" stroke="#23211f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="190" cy="200" r="150"/>
+    <circle cx="190" cy="200" r="130" stroke-width="2.5" stroke-dasharray="3 14"/>
+    <g stroke-width="6"><path d="M190 62 v22 M190 316 v22 M52 200 h22 M306 200 h22"/></g>
+    <path d="M190 200 L190 112" stroke-width="8"/><path d="M190 200 L258 236" stroke-width="8"/>
+    <circle cx="190" cy="200" r="10" fill="#e8553f" stroke="#e8553f"/>
+    <path d="M150 40 h80 M190 40 v10" stroke-width="6"/>
+    <!-- small icons around -->
+    <g stroke-width="3.5">
+      <path d="M20 370 h70 M28 370 v-30 M44 370 v-30 M60 370 v-30 M76 370 v-30 M20 340 h70 L55 318 Z"/>
+      <path d="M290 372 q20 -12 40 0 t40 0 M296 356 h60 l-8 -16 h-44 z"/>
+    </g>
+  </svg>
+
+  <div class="tl">
+    <div class="s"><div class="tm">09:00</div><div class="e">🏛️</div><b>Museum entry</b><p>timed tickets for the big names, no hunting for slots</p></div>
+    <div class="s"><div class="tm">11:30</div><div class="e">🚶</div><b>Walking tour</b><p>a local guide through the old town</p></div>
+    <div class="s"><div class="tm">14:00</div><div class="e">🏰</div><b>Day trip</b><p>castles, coastlines and villages beyond the city</p></div>
+    <div class="s"><div class="tm">19:00</div><div class="e">🛳️</div><b>River cruise</b><p>the city lit up from the water</p></div>
+  </div>
+  <div class="line">Paris · Rome · Amsterdam · Prague · Vienna · Seville · and many more cities</div>
+
+  <div class="steps">
+    <div><i>01</i><b>Send us</b> the city, dates and number of travellers.</div>
+    <div><i>02</i><b>Get options</b> with agent rates on request.</div>
+    <div><i>03</i><b>Your client gets</b> mobile tickets and WhatsApp help.</div>
+  </div>
+  <div class="foot"><span class="w">thetoptickets.com</span><span>📲 +33 7 51 13 64 73</span><span>✉️ contact@thetoptickets.com</span></div>
+</div>
+</body></html>
