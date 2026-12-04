@@ -95,6 +95,12 @@
 | 2026-12-03 | Z Ocean Tours | story of Riviera & Cinque Terre poster | stories/2026-12-03-riviera-cinque-terre-story.jpg | pending approval | - | - |
 | 2026-12-03 | LinkedIn – The Top Tickets | B2B poster: you sold them Europe, we'll fill their day (4 time-slot experiences + 3 steps) | linkedin/2026-12-03-toptickets-b2b-fill-their-day.jpg | pending approval | - | warm mustard + charcoal + coral / line-art clock / Bitter 900 |
 | 2026-12-03 | LinkedIn – Z Ocean Tours | quote card: your clients shouldn't feel four bookings, they should feel one journey | linkedin/2026-12-03-zocean-quote-one-journey.jpg | pending approval | - | deep forest green + cream + gold / line-art track through landmarks + train / TeX Gyre Bonum italic |
+| 2026-12-04 | The Top Tickets | Pompeii Guided Day Trip from Naples (Forum & Temple of Apollo, House of the Faun, Stabian Baths, Via dell'Abbondanza, Great Theatre, Amphitheatre) | toptickets/2026-12-04-pompeii-day-trip-naples.jpg | pending approval | P | warm ash stone + basalt + Pompeian red + ochre / Roman tessera mosaic + excavation site plan / TeX Gyre Schola |
+| 2026-12-04 | Z Ocean Tours | Nordic Capitals: Copenhagen + Stockholm + Oslo (Denmark, Sweden, Norway), 8 Days / 7 Nights | zocean/2026-12-04-nordic-capitals-copenhagen-stockholm-oslo.jpg | pending approval | P | polar-night midnight + aurora green/violet + snow white / Scandi-minimal flat triptych panels / Gillius ADF Bold |
+| 2026-12-04 | The Top Tickets | story of Pompeii poster | stories/2026-12-04-pompeii-story.jpg | pending approval | - | - |
+| 2026-12-04 | Z Ocean Tours | story of Nordic Capitals poster | stories/2026-12-04-nordic-capitals-story.jpg | pending approval | - | - |
+| 2026-12-04 | LinkedIn – The Top Tickets | text story post: winter is the quiet season for Europe's open-air sites (ruins, castles, gardens), 3 tips for agents | (text only) | pending approval | - | - |
+| 2026-12-04 | LinkedIn – Z Ocean Tours | B2B poster: honeymoon clients asking for Europe? (4 ready routes + we-handle chips + 3 steps) | linkedin/2026-12-04-zocean-b2b-honeymoon.jpg | pending approval | - | peach blush + deep wine + antique gold / line-art linked rings + flight path / Crimson Text |
 
 ## Hook creatives
 
@@ -106,3 +112,4 @@
 | 2026-12-01 | Z Ocean Tours | send this to the friend who said "next year" last year | EUROPE | waiting for owner's generated image |
 | 2026-12-02 | The Top Tickets | cheaper than therapy | ROME | waiting for owner's generated image |
 | 2026-12-03 | Z Ocean Tours | my love language is a window seat | SWISS | waiting for owner's generated image |
+| 2026-12-04 | The Top Tickets | how to apologise to me | VENICE | waiting for owner's generated image |

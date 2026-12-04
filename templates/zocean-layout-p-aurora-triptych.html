@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<!-- Z Ocean Tours · Layout P "Aurora triptych": polar-night midnight + aurora green/violet ribbons + snow white + soft rose, Gillius ADF Bold title, 3 tall frosted city panels (Scandi minimal flat illustrations, one per capital) with nights badges, glowing route line with transfer pills, snow-white day-by-day card beside an aurora-green 8-inclusion grid, note + orange CTA, deep footer. -->
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1080px; height:1350px; overflow:hidden; font-family:'Inter','Noto Color Emoji',sans-serif; }
+  .p { position:relative; width:1080px; height:1350px; overflow:hidden; color:#f3f6ff; background:linear-gradient(#070b22 0%, #0f1a45 45%, #1b2a5e 100%); }
+  .sky { position:absolute; top:0; left:0; }
+  .hd { position:absolute; top:24px; left:40px; right:40px; display:flex; align-items:center; z-index:3; }
+  .tag { background:#fff; border-radius:16px; padding:6px 12px; }
+  .tag img { height:60px; display:block; }
+  .dn { margin-left:auto; border:2px solid #5effc0; color:#5effc0; font-family:'Gillius ADF'; font-weight:700; font-size:25px; letter-spacing:2px; padding:10px 22px; border-radius:40px; background:rgba(94,255,192,.08); }
+  .ttl { position:absolute; top:122px; left:40px; right:40px; }
+  .kick { font-weight:800; font-size:15px; letter-spacing:6px; color:#c7a8ff; }
+  h1 { font-family:'Gillius ADF'; font-weight:700; font-size:92px; line-height:.95; letter-spacing:-1px; margin-top:8px; }
+  h1 span { color:#5effc0; }
+  .cities { margin-top:10px; font-size:20px; color:#cdd6f5; }
+  .cities b { color:#fff; }
+  .tri { position:absolute; top:330px; left:40px; right:40px; display:flex; gap:20px; }
+  .pn { flex:1; height:380px; border-radius:150px 150px 22px 22px; overflow:hidden; position:relative; background:#eaf1ff; }
+  .pn svg { position:absolute; top:0; left:0; }
+  .pn .cap { position:absolute; bottom:0; left:0; right:0; height:92px; background:#fff; color:#0f1a45; text-align:center; padding-top:12px; }
+  .pn .cap b { display:block; font-family:'Gillius ADF'; font-weight:700; font-size:30px; letter-spacing:1px; }
+  .pn .cap span { font-size:14px; color:#4b5680; }
+  .nt { position:absolute; top:22px; left:50%; transform:translateX(-50%); background:#0f1a45; color:#5effc0; font-weight:800; font-size:14px; letter-spacing:2px; padding:6px 14px; border-radius:20px; white-space:nowrap; }
+  .route { position:absolute; top:730px; left:40px; right:40px; height:62px; display:flex; align-items:center; justify-content:center; gap:14px; border-top:2px dashed rgba(94,255,192,.5); border-bottom:2px dashed rgba(94,255,192,.5); }
+  .st { font-family:'Gillius ADF'; font-weight:700; font-size:22px; color:#fff; letter-spacing:1px; }
+  .st small { font-family:'Inter'; font-weight:800; font-size:13px; color:#5effc0; margin-left:6px; }
+  .tr { font-size:14.5px; font-weight:700; color:#0f1a45; background:#c7a8ff; border-radius:20px; padding:6px 12px; }
+  .cards { position:absolute; top:812px; left:40px; right:40px; display:flex; gap:18px; }
+  .c1 { width:530px; height:332px; background:#f3f6ff; color:#0f1a45; border-radius:22px; padding:18px 22px; }
+  .c1 h3, .c2 h3 { font-size:14.5px; letter-spacing:4px; font-weight:800; margin-bottom:11px; }
+  .c1 h3 { color:#7a4fd6; }
+  .d { display:flex; gap:12px; font-size:15.4px; line-height:1.3; margin-bottom:9.5px; color:#3c4670; }
+  .d b { flex:none; width:58px; font-family:'Gillius ADF'; font-size:17px; color:#0f1a45; }
+  .c2 { flex:1; height:332px; background:#5effc0; color:#06261b; border-radius:22px; padding:18px 18px; }
+  .c2 h3 { color:#0f1a45; }
+  .inc { display:grid; grid-template-columns:1fr 1fr; gap:9px; }
+  .inc div { background:rgba(255,255,255,.55); border-radius:12px; padding:8px 9px; font-size:14px; font-weight:600; line-height:1.2; display:flex; gap:7px; align-items:center; height:60px; }
+  .inc span { font-size:20px; }
+  .row { position:absolute; top:1166px; left:40px; right:40px; display:flex; align-items:center; gap:18px; }
+  .note { flex:1; font-size:16px; line-height:1.4; color:#dbe2fb; }
+  .note b { color:#5effc0; }
+  .cta { flex:none; background:#ff6a1a; color:#fff; font-family:'Gillius ADF'; font-weight:700; font-size:23px; letter-spacing:1px; padding:14px 24px; border-radius:16px; box-shadow:0 0 0 4px rgba(255,106,26,.25); text-align:center; line-height:1.12; }
+  .foot { position:absolute; bottom:0; left:0; right:0; height:78px; background:#05081a; color:#dbe2fb; display:flex; align-items:center; justify-content:center; gap:38px; font-size:21px; border-top:3px solid #5effc0; }
+  .foot .w { font-weight:800; color:#ffb000; font-size:23px; }
+</style></head><body>
+<div class="p">
+  <!-- aurora sky -->
+  <svg class="sky" width="1080" height="760">
+    <defs>
+      <filter id="bl"><feGaussianBlur stdDeviation="22"/></filter>
+      <linearGradient id="a1" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5effc0" stop-opacity="0"/><stop offset=".35" stop-color="#5effc0"/><stop offset=".7" stop-color="#7cf0ff"/><stop offset="1" stop-color="#a77bff" stop-opacity=".2"/></linearGradient>
+      <linearGradient id="a2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a77bff" stop-opacity=".1"/><stop offset=".5" stop-color="#c7a8ff"/><stop offset="1" stop-color="#ff8ad8" stop-opacity=".3"/></linearGradient>
+    </defs>
+    <g filter="url(#bl)" opacity=".55">
+      <path d="M-40 120 C 200 40, 380 260, 620 150 S 980 60, 1120 180" stroke="url(#a1)" stroke-width="70" fill="none"/>
+      <path d="M-40 290 C 180 220, 420 330, 700 250 S 1000 230, 1120 300" stroke="url(#a2)" stroke-width="50" fill="none"/>
+    </g>
+    <g fill="#fff"><circle cx="80" cy="110" r="1.6"/><circle cx="240" cy="70" r="1.2"/><circle cx="420" cy="104" r="1.8"/><circle cx="560" cy="60" r="1.2"/><circle cx="700" cy="120" r="1.4"/><circle cx="860" cy="96" r="1.8"/><circle cx="990" cy="150" r="1.2"/><circle cx="930" cy="250" r="1.5"/><circle cx="150" cy="300" r="1.3"/><circle cx="760" cy="290" r="1.2"/></g>
+  </svg>
+
+  <div class="hd"><div class="tag"><img src="assets/zocean-logo.jpg"></div><div class="dn">8 DAYS · 7 NIGHTS</div></div>
+
+  <div class="ttl">
+    <div class="kick">DENMARK · SWEDEN · NORWAY</div>
+    <h1>Nordic <span>Capitals</span></h1>
+    <div class="cities"><b>Copenhagen</b> → <b>Stockholm</b> → <b>Oslo</b> · harbours, palaces &amp; fjord views</div>
+  </div>
+
+  <div class="tri">
+    <!-- COPENHAGEN: Nyhavn -->
+    <div class="pn">
+      <svg width="320" height="290" viewBox="0 0 320 290">
+        <rect width="320" height="290" fill="#cfe0ff"/>
+        <circle cx="236" cy="96" r="26" fill="#fff4d6"/>
+        <g>
+          <path d="M14 238 V120 L40 96 L66 120 V238Z" fill="#e94f4f"/>
+          <path d="M66 238 V108 H112 V238Z" fill="#ffc84a"/><path d="M66 108 L89 86 L112 108Z" fill="#c9372f"/>
+          <path d="M112 238 V128 L138 104 L164 128 V238Z" fill="#3b82d6"/>
+          <path d="M164 238 V112 H206 V238Z" fill="#ff8a3d"/><rect x="164" y="102" width="42" height="12" fill="#7a2f1c"/>
+          <path d="M206 238 V126 L232 100 L258 126 V238Z" fill="#7bc47f"/>
+          <path d="M258 238 V116 H306 V238Z" fill="#f2e2b8"/><path d="M258 116 L282 92 L306 116Z" fill="#4a3a7a"/>
+        </g>
+        <g fill="#fff" opacity=".9">
+          <rect x="24" y="140" width="10" height="14"/><rect x="46" y="140" width="10" height="14"/><rect x="24" y="176" width="10" height="14"/><rect x="46" y="176" width="10" height="14"/>
+          <rect x="76" y="126" width="10" height="14"/><rect x="94" y="126" width="10" height="14"/><rect x="76" y="162" width="10" height="14"/><rect x="94" y="162" width="10" height="14"/>
+          <rect x="122" y="146" width="10" height="14"/><rect x="144" y="146" width="10" height="14"/><rect x="122" y="182" width="10" height="14"/><rect x="144" y="182" width="10" height="14"/>
+          <rect x="174" y="130" width="10" height="14"/><rect x="190" y="130" width="10" height="14"/><rect x="174" y="166" width="10" height="14"/><rect x="190" y="166" width="10" height="14"/>
+          <rect x="216" y="144" width="10" height="14"/><rect x="238" y="144" width="10" height="14"/><rect x="216" y="180" width="10" height="14"/><rect x="238" y="180" width="10" height="14"/>
+          <rect x="268" y="134" width="10" height="14"/><rect x="288" y="134" width="10" height="14"/><rect x="268" y="170" width="10" height="14"/><rect x="288" y="170" width="10" height="14"/>
+        </g>
+        <rect y="238" width="320" height="52" fill="#2f5fb0"/>
+        <path d="M0 252 H320 M0 268 H320" stroke="#7fb0ff" stroke-width="2" stroke-dasharray="18 12"/>
+        <!-- wooden boat with mast -->
+        <path d="M90 250 H210 L196 272 H104Z" fill="#7a3b1e"/><rect x="146" y="176" width="4" height="74" fill="#5a2c16"/><path d="M150 182 L192 240 H150Z" fill="#fff"/>
+      </svg>
+      <div class="nt">2 NIGHTS</div>
+      <div class="cap"><b>COPENHAGEN</b><span>Nyhavn · Tivoli · Rosenborg</span></div>
+    </div>
+    <!-- STOCKHOLM: Gamla Stan + City Hall -->
+    <div class="pn">
+      <svg width="320" height="290" viewBox="0 0 320 290">
+        <rect width="320" height="290" fill="#ffe1ec"/>
+        <circle cx="70" cy="80" r="22" fill="#fff"/>
+        <!-- City Hall tower with three crowns -->
+        <g transform="translate(0 40)">
+        <rect x="222" y="74" width="46" height="164" fill="#b4523a"/>
+        <path d="M218 74 H272 L262 56 H228Z" fill="#2e7d6b"/><rect x="238" y="30" width="14" height="26" fill="#2e7d6b"/>
+        <g fill="#ffc83d"><circle cx="236" cy="24" r="5"/><circle cx="245" cy="18" r="5"/><circle cx="254" cy="24" r="5"/></g>
+        <rect x="236" y="96" width="18" height="26" rx="9" fill="#7a2f20"/>
+        </g>
+        <rect x="180" y="150" width="140" height="88" fill="#c96a4f"/>
+        <!-- Gamla Stan facades -->
+        <path d="M10 238 V140 L34 116 L58 140 V238Z" fill="#f4b33f"/>
+        <path d="M58 238 V128 H100 V238Z" fill="#e05f3a"/><path d="M58 128 Q79 100 100 128Z" fill="#b13d24"/>
+        <path d="M100 238 V150 L124 124 L148 150 V238Z" fill="#f6dc8a"/>
+        <path d="M148 238 V160 H184 V238Z" fill="#9bc8b0"/>
+        <g fill="#fff" opacity=".9"><rect x="22" y="156" width="9" height="13"/><rect x="38" y="156" width="9" height="13"/><rect x="22" y="190" width="9" height="13"/><rect x="38" y="190" width="9" height="13"/><rect x="68" y="146" width="9" height="13"/><rect x="84" y="146" width="9" height="13"/><rect x="68" y="182" width="9" height="13"/><rect x="84" y="182" width="9" height="13"/><rect x="112" y="166" width="9" height="13"/><rect x="128" y="166" width="9" height="13"/><rect x="112" y="200" width="9" height="13"/><rect x="128" y="200" width="9" height="13"/><rect x="158" y="176" width="8" height="12"/><rect x="170" y="176" width="8" height="12"/></g>
+        <rect y="238" width="320" height="52" fill="#3d6fb3"/>
+        <path d="M0 254 H320 M0 270 H320" stroke="#9cc4ff" stroke-width="2" stroke-dasharray="14 14"/>
+        <!-- archipelago ferry -->
+        <path d="M30 256 H130 L120 274 H40Z" fill="#fff"/><rect x="52" y="244" width="56" height="12" fill="#fff"/><rect x="74" y="232" width="12" height="12" fill="#ffc83d"/>
+      </svg>
+      <div class="nt">3 NIGHTS</div>
+      <div class="cap"><b>STOCKHOLM</b><span>Gamla Stan · Vasa · archipelago</span></div>
+    </div>
+    <!-- OSLO: Opera House + fjord -->
+    <div class="pn">
+      <svg width="320" height="290" viewBox="0 0 320 290">
+        <rect width="320" height="290" fill="#d9f5ec"/>
+        <!-- hills -->
+        <path d="M0 170 Q60 120 120 150 Q190 100 260 140 Q300 120 320 132 V240 H0Z" fill="#2f6b5a"/>
+        <path d="M0 200 Q80 170 160 190 Q240 160 320 186 V240 H0Z" fill="#4a8f73"/>
+        <!-- Holmenkollen ski jump -->
+        <path d="M262 136 L300 96 L304 100 L270 140Z" fill="#fff"/>
+        <!-- Opera house: sloping white roof into water -->
+        <path d="M20 238 L120 170 L250 170 L300 238Z" fill="#f7fbff"/>
+        <path d="M120 170 L170 140 L230 140 L250 170Z" fill="#e2ecf5"/>
+        <rect x="170" y="140" width="60" height="30" fill="#c7d6e6"/>
+        <path d="M60 238 L120 196 H220 L250 238Z" fill="#8fb3cf" opacity=".6"/>
+        <path d="M120 196 V238 M150 196 V238 M180 196 V238 M210 196 V238" stroke="#6a8fb0" stroke-width="2"/>
+        <rect y="238" width="320" height="52" fill="#1f5f8f"/>
+        <path d="M10 250 L120 250 M150 262 L300 262 M40 276 L200 276" stroke="#7cd0ff" stroke-width="3" stroke-linecap="round"/>
+        <!-- 'She Lies' glass sculpture -->
+        <path d="M250 254 L262 236 L270 250 L280 240 L288 256Z" fill="#cfefff" stroke="#fff" stroke-width="1.5"/>
+      </svg>
+      <div class="nt">2 NIGHTS</div>
+      <div class="cap"><b>OSLO</b><span>Opera roof · Vigeland · fjord</span></div>
+    </div>
+  </div>
+
+  <div class="route">
+    <div class="st">COPENHAGEN<small>2N</small></div>
+    <div class="tr">🚆 ~5 h train</div>
+    <div class="st">STOCKHOLM<small>3N</small></div>
+    <div class="tr">✈️ 1 h flight</div>
+    <div class="st">OSLO<small>2N</small></div>
+  </div>
+
+  <div class="cards">
+    <div class="c1">
+      <h3>DAY BY DAY</h3>
+      <div class="d"><b>Day 1</b><span>Arrive Copenhagen, evening in colourful Nyhavn</span></div>
+      <div class="d"><b>Day 2</b><span>Canal boat tour, Rosenborg Castle, Tivoli Gardens</span></div>
+      <div class="d"><b>Day 3</b><span>Train over the Øresund Bridge to Stockholm</span></div>
+      <div class="d"><b>Day 4</b><span>Gamla Stan, Royal Palace, Vasa Museum</span></div>
+      <div class="d"><b>Day 5</b><span>Free day: archipelago cruise or Skansen</span></div>
+      <div class="d"><b>Day 6</b><span>Fly to Oslo, walk on the Opera House roof</span></div>
+      <div class="d"><b>Day 7</b><span>Vigeland Park, Akershus Fortress, fjord views</span></div>
+      <div class="d"><b>Day 8</b><span>Departure from Oslo</span></div>
+    </div>
+    <div class="c2">
+      <h3>WHAT'S INCLUDED</h3>
+      <div class="inc">
+        <div><span>🏨</span>7 nights in hotels</div>
+        <div><span>🥐</span>Daily breakfast</div>
+        <div><span>🚐</span>Airport transfers</div>
+        <div><span>🚆</span>Train Copenhagen → Stockholm</div>
+        <div><span>✈️</span>Flight Stockholm → Oslo</div>
+        <div><span>⛴️</span>Copenhagen canal tour</div>
+        <div><span>⚓</span>Vasa Museum ticket</div>
+        <div><span>💬</span>24/7 WhatsApp support</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="row">
+    <div class="note"><b>Perfect for</b> couples, design lovers and first-timers to Scandinavia. <b>Best time:</b> May to September for long light days, or December for Christmas markets.</div>
+    <div class="cta">GET YOUR QUOTE<br>ON WHATSAPP</div>
+  </div>
+  <div class="foot"><span class="w">www.z-oceantours.com</span><span>📲 +33 7 51 13 64 73</span><span>✉️ info@zoceantours.com</span></div>
+</div>
+</body></html>
