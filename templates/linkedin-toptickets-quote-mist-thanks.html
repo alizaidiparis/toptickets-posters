@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<!-- LinkedIn · The Top Tickets quote card: cool mist grey-blue + deep cocoa + coral, line-art ticket tied with a ribbon bow + "thank you!" speech bubble with heart, GFS Baskerville quote, 1200x1200. -->
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1200px; height:1200px; overflow:hidden; font-family:'Inter',sans-serif; }
+  .p { position:relative; width:1200px; height:1200px; background:#dde5ec; color:#3a2622; overflow:hidden; }
+  .lines { position:absolute; inset:0; background-image:repeating-linear-gradient(0deg, rgba(58,38,34,.06) 0 2px, transparent 2px 48px); }
+  .hd { position:absolute; top:60px; left:80px; right:80px; display:flex; align-items:center; }
+  .hd img { height:64px; }
+  .hd .nm { margin-left:14px; font-weight:800; font-size:26px; letter-spacing:4px; }
+  .hd .nm span { color:#ff6b52; }
+  .hd .k { margin-left:auto; font-weight:700; font-size:17px; letter-spacing:4px; color:#6b5a55; border:2px solid #6b5a55; border-radius:30px; padding:8px 18px; }
+  .art { position:absolute; top:160px; left:80px; }
+  .q { position:absolute; left:80px; top:560px; width:1040px; }
+  .q p { font-family:'GFS Baskerville'; font-size:94px; line-height:1.06; letter-spacing:-1px; }
+  .q p span { color:#e5513a; }
+  .ln { position:absolute; left:80px; top:850px; width:120px; height:6px; background:#ff6b52; border-radius:3px; }
+  .sig { position:absolute; left:80px; top:878px; font-size:24px; color:#6b5a55; line-height:1.5; }
+  .sig b { color:#3a2622; }
+  .foot { position:absolute; bottom:0; left:0; right:0; height:96px; background:#3a2622; color:#efe7e2; display:flex; align-items:center; gap:40px; font-size:23px; white-space:nowrap; justify-content:center; }
+  .foot .w { font-weight:800; color:#ff8f7a; font-size:25px; }
+</style></head><body>
+<div class="p">
+  <div class="lines"></div>
+  <div class="hd"><img src="assets/toptickets-logo.png"><div class="nm">THE <span>TOP</span> TICKETS</div><div class="k">FOR TRAVEL AGENTS</div></div>
+
+  <svg class="art" width="1040" height="360" viewBox="0 0 1040 360" fill="none" stroke="#3a2622" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+    <!-- ticket with ribbon -->
+    <g transform="rotate(-6 300 190)">
+      <path d="M60 80 H540 V150 a32 32 0 0 0 0 64 V300 H60 V214 a32 32 0 0 0 0 -64 Z" fill="#f6f2ee"/>
+      <path d="M420 92 V288" stroke-dasharray="10 10"/>
+      <path d="M100 130 H300 M100 170 H260" stroke="#a7958f"/>
+      <!-- ribbon -->
+      <path d="M240 80 V300" stroke="#ff6b52" stroke-width="14"/>
+      <path d="M60 236 H540" stroke="#ff6b52" stroke-width="14"/>
+      <path d="M240 236 C 200 196, 160 206, 172 236 C 160 266, 200 276, 240 236 Z" fill="#ffd6cc" stroke="#e5513a"/>
+      <path d="M240 236 C 280 196, 320 206, 308 236 C 320 266, 280 276, 240 236 Z" fill="#ffd6cc" stroke="#e5513a"/>
+      <circle cx="240" cy="236" r="10" fill="#e5513a" stroke="#e5513a"/>
+      <path d="M232 244 L214 290 M248 244 L266 290" stroke="#e5513a"/>
+      <text x="478" y="200" font-family="Inter" font-weight="800" font-size="26" fill="#3a2622" stroke="none" text-anchor="middle" transform="rotate(90 478 190)">ADMIT ONE</text>
+    </g>
+    <!-- speech bubble -->
+    <g>
+      <path d="M680 60 H980 a30 30 0 0 1 30 30 V200 a30 30 0 0 1 -30 30 H790 L740 280 L752 230 H680 a30 30 0 0 1 -30 -30 V90 a30 30 0 0 1 30 -30 Z" fill="#fff"/>
+      <text x="830" y="140" font-family="GFS Baskerville" font-size="54" fill="#3a2622" stroke="none" text-anchor="middle">thank you!</text>
+      <path d="M830 168 c -10 -14 -34 -8 -30 10 c 3 14 30 28 30 28 c 0 0 27 -14 30 -28 c 4 -18 -20 -24 -30 -10 Z" fill="#ff6b52" stroke="#e5513a" stroke-width="3"/>
+    </g>
+    <!-- sparkles -->
+    <path d="M600 60 v24 M588 72 h24 M1020 300 v20 M1010 310 h20 M620 320 v18 M611 329 h18" stroke="#e5513a" stroke-width="4"/>
+  </svg>
+
+  <div class="q"><p>The best upsell is the one your client <span>thanks you for.</span></p></div>
+  <div class="ln"></div>
+  <div class="sig"><b>Tickets, guided tours &amp; day trips across Europe</b><br>Agent rates available on request</div>
+
+  <div class="foot"><span class="w">thetoptickets.com</span><span>📲 +33 7 51 13 64 73</span><span>✉️ contact@thetoptickets.com</span></div>
+</div>
+</body></html>

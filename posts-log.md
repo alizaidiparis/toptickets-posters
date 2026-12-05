@@ -101,6 +101,12 @@
 | 2026-12-04 | Z Ocean Tours | story of Nordic Capitals poster | stories/2026-12-04-nordic-capitals-story.jpg | pending approval | - | - |
 | 2026-12-04 | LinkedIn – The Top Tickets | text story post: winter is the quiet season for Europe's open-air sites (ruins, castles, gardens), 3 tips for agents | (text only) | pending approval | - | - |
 | 2026-12-04 | LinkedIn – Z Ocean Tours | B2B poster: honeymoon clients asking for Europe? (4 ready routes + we-handle chips + 3 steps) | linkedin/2026-12-04-zocean-b2b-honeymoon.jpg | pending approval | - | peach blush + deep wine + antique gold / line-art linked rings + flight path / Crimson Text |
+| 2026-12-05 | The Top Tickets | Kraków: Wieliczka Salt Mine Guided Tour (Daniłowicz Shaft stairs, Copernicus Chamber, St Kinga's Chapel, underground brine lake, great chambers, miners' lift) | toptickets/2026-12-05-wieliczka-salt-mine-tour.jpg | pending approval | Q | cave umber + lantern amber + salt-crystal mint / cross-section cutaway infographic / Caladea Bold |
+| 2026-12-05 | Z Ocean Tours | Alpine Winter Wonderland: Zurich + Lucerne & Mt Titlis + Innsbruck + Salzburg & Hallstatt (Switzerland + Austria), 8 Days / 7 Nights | zocean/2026-12-05-alpine-winter-wonderland.jpg | pending approval | Q | alpine dawn blush + lavender peaks + cherry red + gold / soft-gradient vector gondola line / TeX Gyre Heros Cn Bold |
+| 2026-12-05 | The Top Tickets | story of Wieliczka Salt Mine poster | stories/2026-12-05-wieliczka-salt-mine-story.jpg | pending approval | - | - |
+| 2026-12-05 | Z Ocean Tours | story of Alpine Winter Wonderland poster | stories/2026-12-05-alpine-winter-wonderland-story.jpg | pending approval | - | - |
+| 2026-12-05 | LinkedIn – The Top Tickets | quote card: the best upsell is the one your client thanks you for | linkedin/2026-12-05-toptickets-quote-thanks-upsell.jpg | pending approval | - | cool mist grey-blue + cocoa + coral / line-art ribboned ticket + thank-you bubble / GFS Baskerville |
+| 2026-12-05 | LinkedIn – Z Ocean Tours | text story post: train or short flight between European cities, how we decide for multi-country trips (3 checks for agents) | (text only) | pending approval | - | - |
 
 ## Hook creatives
 
@@ -113,3 +119,4 @@
 | 2026-12-02 | The Top Tickets | cheaper than therapy | ROME | waiting for owner's generated image |
 | 2026-12-03 | Z Ocean Tours | my love language is a window seat | SWISS | waiting for owner's generated image |
 | 2026-12-04 | The Top Tickets | how to apologise to me | VENICE | waiting for owner's generated image |
+| 2026-12-05 | Z Ocean Tours | if found, return to the alps | ALPS | waiting for owner's generated image |

@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<!-- Z Ocean Tours · Layout Q "Gondola line": alpine dawn blush → snow white + lavender peaks + cherry-red gondolas + gold, TeX Gyre Heros Cn Bold title, soft-gradient mountain scene with a sagging cable car line carrying 4 gondola cabins (one per stop: nights + highlights), train-time pills, white day-by-day card beside a cherry-red 8-inclusion grid, note + orange CTA, deep indigo footer. -->
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1080px; height:1350px; overflow:hidden; font-family:'Inter','Noto Color Emoji',sans-serif; }
+  .p { position:relative; width:1080px; height:1350px; overflow:hidden; color:#2a2760; background:linear-gradient(#fcd9c6 0%, #fbe9e0 30%, #f5f3fb 62%, #ffffff 100%); }
+  .hd { position:absolute; top:24px; left:40px; right:40px; display:flex; align-items:center; gap:14px; z-index:3; }
+  .tag { background:#fff; border-radius:16px; padding:6px 12px; box-shadow:0 6px 18px rgba(80,60,120,.12); }
+  .tag img { height:60px; display:block; }
+  .co { margin-left:auto; font-weight:800; font-size:15px; letter-spacing:4px; color:#6a63b5; }
+  .dn { background:#d9233a; color:#fff; font-family:'TeX Gyre Heros Cn'; font-weight:700; font-size:27px; letter-spacing:1px; padding:10px 22px; border-radius:40px; box-shadow:0 0 0 4px #ffb000; }
+  .ttl { position:absolute; top:118px; left:40px; right:40px; }
+  .kick { font-weight:800; font-size:15px; letter-spacing:6px; color:#d9233a; }
+  h1 { font-family:'TeX Gyre Heros Cn'; font-weight:700; font-size:90px; line-height:.9; letter-spacing:-1px; color:#2a2760; margin-top:6px; white-space:nowrap; }
+  h1 span { color:#d9233a; }
+  .cities { margin-top:8px; font-size:20px; color:#5b5790; }
+  .cities b { color:#2a2760; }
+  .scene { position:absolute; top:262px; left:0; }
+  .cab { position:absolute; width:214px; height:176px; top:432px; }
+  .cab .box { position:absolute; top:0; left:0; right:0; bottom:0; background:#d9233a; border-radius:26px 26px 18px 18px; padding:12px; box-shadow:0 10px 24px rgba(90,30,50,.28); border-top:8px solid #ffb000; }
+  .cab .win { background:#fff; border-radius:14px; height:100%; padding:10px 12px; text-align:center; }
+  .cab b { display:block; font-family:'TeX Gyre Heros Cn'; font-weight:700; font-size:34px; line-height:1; color:#2a2760; }
+  .cab .n { display:inline-block; margin:7px 0 7px; background:#2a2760; color:#ffd23f; font-weight:800; font-size:13px; letter-spacing:2px; padding:4px 11px; border-radius:20px; }
+  .cab p { font-size:15px; line-height:1.3; color:#4a4680; }
+  .tr { position:absolute; top:634px; font-size:15px; font-weight:800; color:#2a2760; background:#fff; border:2px solid #2a2760; border-radius:20px; padding:5px 12px; white-space:nowrap; }
+  .cards { position:absolute; top:800px; left:40px; right:40px; display:flex; gap:18px; }
+  .c1 { width:540px; height:350px; background:#fff; border-radius:22px; padding:18px 22px; box-shadow:0 10px 30px rgba(80,60,120,.12); }
+  .c1 h3, .c2 h3 { font-size:14.5px; letter-spacing:4px; font-weight:800; margin-bottom:11px; }
+  .c1 h3 { color:#d9233a; }
+  .d { display:flex; gap:12px; font-size:16.2px; line-height:1.3; margin-bottom:11px; color:#4a4680; }
+  .d b { flex:none; width:58px; font-family:'TeX Gyre Heros Cn'; font-size:19px; color:#2a2760; }
+  .c2 { flex:1; height:350px; background:#d9233a; color:#fff; border-radius:22px; padding:18px 18px; }
+  .c2 h3 { color:#ffd23f; }
+  .inc { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+  .inc div { background:rgba(255,255,255,.14); border:1.5px solid rgba(255,255,255,.4); border-radius:12px; padding:8px 9px; font-size:14px; font-weight:600; line-height:1.2; display:flex; gap:7px; align-items:center; height:64px; }
+  .inc span { font-size:21px; }
+  .row { position:absolute; top:1168px; left:40px; right:40px; display:flex; align-items:center; gap:18px; }
+  .note { flex:1; font-size:16px; line-height:1.4; color:#4a4680; }
+  .note b { color:#d9233a; }
+  .cta { flex:none; background:#ff6a1a; color:#fff; font-family:'TeX Gyre Heros Cn'; font-weight:700; font-size:26px; letter-spacing:1px; padding:14px 26px; border-radius:16px; box-shadow:0 6px 0 #c94a08; text-align:center; line-height:1.1; }
+  .foot { position:absolute; bottom:0; left:0; right:0; height:78px; background:#2a2760; color:#e6e4fa; display:flex; align-items:center; justify-content:center; gap:38px; font-size:21px; border-top:4px solid #ffb000; }
+  .foot .w { font-weight:800; color:#ffd23f; font-size:23px; }
+</style></head><body>
+<div class="p">
+  <div class="hd"><div class="tag"><img src="assets/zocean-logo.jpg"></div><div class="co">SWITZERLAND + AUSTRIA</div><div class="dn">8 DAYS · 7 NIGHTS</div></div>
+
+  <div class="ttl">
+    <div class="kick">WINTER PACKAGE · BY TRAIN &amp; CABLE CAR</div>
+    <h1>ALPINE WINTER<br><span>WONDERLAND</span></h1>
+    <div class="cities"><b>Zurich</b> → <b>Lucerne &amp; Mt Titlis</b> → <b>Innsbruck</b> → <b>Salzburg &amp; Hallstatt</b></div>
+  </div>
+
+  <svg class="scene" width="1080" height="520" viewBox="0 0 1080 520">
+    <defs>
+      <radialGradient id="sun" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff4d6"/><stop offset=".45" stop-color="#ffd9a8" stop-opacity=".8"/><stop offset="1" stop-color="#ffd9a8" stop-opacity="0"/></radialGradient>
+      <linearGradient id="m1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d8d0ef"/><stop offset="1" stop-color="#efe9f8"/></linearGradient>
+      <linearGradient id="m2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a59ed6"/><stop offset="1" stop-color="#d9d3f0"/></linearGradient>
+      <linearGradient id="m3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6c66b0"/><stop offset="1" stop-color="#a7a1d8"/></linearGradient>
+      <linearGradient id="snow" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eef0fb"/></linearGradient>
+    </defs>
+    <circle cx="820" cy="150" r="150" fill="url(#sun)"/>
+    <circle cx="820" cy="150" r="44" fill="#fff6e2"/>
+    <!-- far range -->
+    <path d="M0 300 L90 200 L170 260 L260 150 L360 250 L450 180 L540 260 L640 170 L740 240 L840 160 L940 230 L1080 180 L1080 520 L0 520 Z" fill="url(#m1)"/>
+    <!-- mid range with snow caps -->
+    <path d="M0 360 L120 240 L230 330 L330 210 L450 330 L560 230 L680 340 L790 220 L900 320 L1000 250 L1080 300 L1080 520 L0 520 Z" fill="url(#m2)"/>
+    <g fill="#fff" opacity=".95">
+      <path d="M120 240 L95 265 L112 262 L122 275 L134 260 L148 266 Z"/>
+      <path d="M330 210 L300 240 L318 236 L330 252 L344 236 L362 242 Z"/>
+      <path d="M560 230 L532 258 L550 254 L562 268 L575 254 L590 260 Z"/>
+      <path d="M790 220 L760 250 L778 246 L790 262 L803 246 L820 252 Z"/>
+      <path d="M1000 250 L978 272 L992 270 L1002 282 L1012 270 L1026 274 Z"/>
+    </g>
+    <!-- near range -->
+    <path d="M0 430 L160 330 L300 420 L440 320 L600 430 L760 340 L900 420 L1080 330 L1080 520 L0 520 Z" fill="url(#m3)"/>
+    <g fill="#fff" opacity=".9">
+      <path d="M160 330 L128 352 L146 350 L160 364 L174 350 L192 352 Z"/>
+      <path d="M440 320 L408 344 L428 341 L442 356 L456 341 L474 344 Z"/>
+      <path d="M760 340 L730 360 L746 358 L760 372 L774 358 L790 360 Z"/>
+    </g>
+    <!-- snow field + pines -->
+    <path d="M0 470 Q 270 440 540 466 T 1080 456 L1080 520 L0 520 Z" fill="url(#snow)"/>
+    <g fill="#3c3a7c">
+      <path d="M40 486 l14-46 14 46z"/><path d="M70 490 l10-34 10 34z"/>
+      <path d="M990 480 l16-52 16 52z"/><path d="M1030 486 l11-36 11 36z"/>
+      <path d="M500 494 l10-30 10 30z"/><path d="M560 492 l12-38 12 38z"/>
+    </g>
+    <!-- chalet -->
+    <g transform="translate(250 446)"><rect x="0" y="14" width="56" height="34" fill="#9b5b3a"/><path d="M-8 18 L28 -8 L64 18 Z" fill="#fff"/><path d="M-6 18 L28 -4 L62 18" fill="none" stroke="#6b3a24" stroke-width="4"/><rect x="10" y="24" width="12" height="10" fill="#ffd23f"/><rect x="34" y="24" width="12" height="10" fill="#ffd23f"/></g>
+    <!-- snowflakes -->
+    <g fill="#fff"><circle cx="60" cy="40" r="3"/><circle cx="210" cy="90" r="2.5"/><circle cx="420" cy="60" r="3"/><circle cx="600" cy="110" r="2"/><circle cx="960" cy="60" r="3"/><circle cx="700" cy="40" r="2.5"/></g>
+    <!-- pylon left -->
+    <path d="M10 520 L26 96 L42 520" fill="none" stroke="#2a2760" stroke-width="6"/>
+    <path d="M14 100 h24" stroke="#2a2760" stroke-width="6"/>
+    <!-- cable -->
+    <path d="M26 98 Q 540 168 1080 92" fill="none" stroke="#2a2760" stroke-width="4"/>
+    <!-- hangers: cable grip + arm down to cabin roof (cabin tops at svg y=170) -->
+    <g stroke="#2a2760" stroke-width="5" fill="#2a2760" stroke-linecap="round">
+      <line x1="147" y1="112" x2="147" y2="170"/><rect x="131" y="105" width="32" height="12" rx="6"/><path d="M125 170 h44" />
+      <line x1="397" y1="129" x2="397" y2="170"/><rect x="381" y="122" width="32" height="12" rx="6"/><path d="M375 170 h44" />
+      <line x1="647" y1="130" x2="647" y2="170"/><rect x="631" y="123" width="32" height="12" rx="6"/><path d="M625 170 h44" />
+      <line x1="897" y1="114" x2="897" y2="170"/><rect x="881" y="107" width="32" height="12" rx="6"/><path d="M875 170 h44" />
+    </g>
+  </svg>
+
+  <div class="cab" style="left:40px"><div class="box"><div class="win"><b>ZURICH</b><span class="n">1 NIGHT</span><p>Old Town lanes &amp; the lake promenade</p></div></div></div>
+  <div class="cab" style="left:290px"><div class="box"><div class="win"><b>LUCERNE</b><span class="n">2 NIGHTS</span><p>Chapel Bridge + Mt Titlis glacier day</p></div></div></div>
+  <div class="cab" style="left:540px"><div class="box"><div class="win"><b>INNSBRUCK</b><span class="n">2 NIGHTS</span><p>Golden Roof + Nordkette cable car</p></div></div></div>
+  <div class="cab" style="left:790px"><div class="box"><div class="win"><b>SALZBURG</b><span class="n">2 NIGHTS</span><p>Mozart's old town + Hallstatt trip</p></div></div></div>
+
+  <div class="tr" style="left:206px">🚆 ~45 min</div>
+  <div class="tr" style="left:458px">🚆 ~4.5 h scenic</div>
+  <div class="tr" style="left:728px">🚆 ~2 h</div>
+
+  <div class="cards">
+    <div class="c1"><h3>DAY BY DAY</h3>
+      <div class="d"><b>DAY 1</b><span>Arrive Zurich, transfer, evening Old Town walk</span></div>
+      <div class="d"><b>DAY 2</b><span>Train to Lucerne: Chapel Bridge, Lion Monument</span></div>
+      <div class="d"><b>DAY 3</b><span>Mt Titlis: revolving cable car, glacier, snow fun</span></div>
+      <div class="d"><b>DAY 4</b><span>Scenic rail over the Arlberg to Innsbruck</span></div>
+      <div class="d"><b>DAY 5</b><span>Nordkette cable car, Golden Roof, Old Town</span></div>
+      <div class="d"><b>DAY 6</b><span>Train to Salzburg: guided walk, Getreidegasse</span></div>
+      <div class="d"><b>DAY 7</b><span>Day trip to Hallstatt, the lakeside village</span></div>
+      <div class="d"><b>DAY 8</b><span>Breakfast &amp; airport transfer</span></div>
+    </div>
+    <div class="c2"><h3>WHAT'S INCLUDED</h3>
+      <div class="inc">
+        <div><span>🏨</span>7 nights hotels + breakfast</div>
+        <div><span>🚆</span>All train tickets between cities</div>
+        <div><span>🚡</span>Mt Titlis cable car excursion</div>
+        <div><span>🚠</span>Innsbruck Nordkette cable car</div>
+        <div><span>🏞️</span>Hallstatt day trip</div>
+        <div><span>🚶</span>Salzburg guided walking tour</div>
+        <div><span>🚐</span>Airport transfers both ways</div>
+        <div><span>💬</span>24/7 WhatsApp support</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="row">
+    <div class="note">Perfect for <b>couples, families &amp; first-time snow lovers</b>. Best time: <b>Dec–Mar</b> for snow, Christmas markets till late Dec.</div>
+    <div class="cta">GET YOUR QUOTE<br>ON WHATSAPP</div>
+  </div>
+
+  <div class="foot"><span class="w">www.z-oceantours.com</span><span>📲 +33 7 51 13 64 73</span><span>✉️ info@zoceantours.com</span></div>
+</div>
+</body></html>
