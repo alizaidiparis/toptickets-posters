@@ -107,6 +107,12 @@
 | 2026-12-05 | Z Ocean Tours | story of Alpine Winter Wonderland poster | stories/2026-12-05-alpine-winter-wonderland-story.jpg | pending approval | - | - |
 | 2026-12-05 | LinkedIn – The Top Tickets | quote card: the best upsell is the one your client thanks you for | linkedin/2026-12-05-toptickets-quote-thanks-upsell.jpg | pending approval | - | cool mist grey-blue + cocoa + coral / line-art ribboned ticket + thank-you bubble / GFS Baskerville |
 | 2026-12-05 | LinkedIn – Z Ocean Tours | text story post: train or short flight between European cities, how we decide for multi-country trips (3 checks for agents) | (text only) | pending approval | - | - |
+| 2026-12-06 | The Top Tickets | Venice: Doge's Palace & St Mark's Basilica Guided Tour (Scala d'Oro, Great Council Hall with Tintoretto's Paradise, Bridge of Sighs, Prisons, basilica gold mosaics, Piazza San Marco) | toptickets/2026-12-06-venice-doges-palace-st-marks-tour.jpg | pending approval | R | Verona pink lozenge + lagoon green + Venetian red + gold / flat architectural elevation / TeX Gyre Termes Bold |
+| 2026-12-06 | Z Ocean Tours | The Tasting Menu: Paris + Bordeaux + San Sebastián + Barcelona (France + Spain), 8 Days / 7 Nights | zocean/2026-12-06-paris-bordeaux-san-sebastian-barcelona.jpg | pending approval | R | slate chalkboard + oak frame + coloured chalk / chalk line-art menu / Roboto Black |
+| 2026-12-06 | The Top Tickets | story of Venice Doge's Palace poster | stories/2026-12-06-venice-doges-palace-story.jpg | pending approval | - | - |
+| 2026-12-06 | Z Ocean Tours | story of Tasting Menu France + Spain poster | stories/2026-12-06-tasting-menu-france-spain-story.jpg | pending approval | - | - |
+| 2026-12-06 | LinkedIn – The Top Tickets | B2B poster: add a guided walk to every city break (footsteps route through 5 cities + 3 why-chips + 3 steps) | linkedin/2026-12-06-toptickets-b2b-guided-walks.jpg | pending approval | - | lime-pistachio + ink + coral / line-art footsteps route / Open Sans 800 |
+| 2026-12-06 | LinkedIn – Z Ocean Tours | quote card: the best trip your client ever took started with someone asking the right questions | linkedin/2026-12-06-zocean-quote-right-questions.jpg | pending approval | - | burnt orange + navy + cream / line-art speech bubble to suitcase + plane / FreeSerif italic |
 
 ## Hook creatives
 
@@ -120,3 +126,4 @@
 | 2026-12-03 | Z Ocean Tours | my love language is a window seat | SWISS | waiting for owner's generated image |
 | 2026-12-04 | The Top Tickets | how to apologise to me | VENICE | waiting for owner's generated image |
 | 2026-12-05 | Z Ocean Tours | if found, return to the alps | ALPS | waiting for owner's generated image |
+| 2026-12-06 | The Top Tickets | dear santa, i've been good (mostly) | VIENNA | waiting for owner's generated image |

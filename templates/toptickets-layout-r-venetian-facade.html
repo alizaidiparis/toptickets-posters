@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<!-- The Top Tickets · Layout R "Venetian facade": Verona-pink lozenge wall (the Doge's Palace diamond pattern) + lagoon green + Venetian red + gold, TeX Gyre Termes Bold headline with TeX Gyre Chorus script accent, flat architectural elevation (two-tier gothic arcade, pink lozenge wall, campanile, winged-lion column, gondolas on a striped lagoon), 6 gothic-arch "route" tiles, 4 fact tiles, cream "Good to know" card beside a lagoon-green "Plan it" card, badges + red CTA, lagoon footer. -->
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1080px; height:1350px; overflow:hidden; font-family:'Inter','Noto Color Emoji',sans-serif; }
+  .p { position:relative; width:1080px; height:1350px; overflow:hidden; color:#0e4a45;
+       background-color:#f5d9cf;
+       background-image:
+         repeating-linear-gradient(45deg, rgba(255,255,255,.55) 0 3px, transparent 3px 46px),
+         repeating-linear-gradient(-45deg, rgba(255,255,255,.55) 0 3px, transparent 3px 46px); }
+  .hd { position:absolute; top:26px; left:40px; right:40px; display:flex; align-items:center; }
+  .tag { display:flex; align-items:center; gap:12px; background:#fffaf3; border-radius:40px; padding:8px 22px 8px 10px; box-shadow:0 4px 14px rgba(120,40,30,.12); }
+  .tag img { height:46px; }
+  .nm { font-weight:800; font-size:23px; letter-spacing:3px; color:#0e4a45; }
+  .nm span { color:#ff6b52; }
+  .pl { margin-left:auto; background:#0e4a45; color:#f3d48a; font-weight:800; font-size:18px; letter-spacing:5px; padding:11px 22px; border-radius:40px; }
+  .ttl { position:absolute; top:104px; left:40px; right:40px; }
+  .kick { font-weight:800; font-size:16px; letter-spacing:6px; color:#b3302b; }
+  h1 { font-family:'TeX Gyre Termes'; font-weight:700; font-size:84px; line-height:.95; color:#0e4a45; margin-top:6px; letter-spacing:-1px; }
+  h2 { font-family:'TeX Gyre Termes'; font-weight:700; font-style:italic; font-size:44px; line-height:1; color:#b3302b; margin-top:4px; }
+  .scr { position:absolute; right:10px; top:-4px; font-family:'TeX Gyre Chorus'; font-size:104px; color:#b8892f; transform:rotate(-8deg); line-height:1; }
+  .sub { position:absolute; right:10px; top:124px; width:420px; font-size:17px; line-height:1.4; color:#5b3a33; text-align:right; }
+  .hero { position:absolute; top:300px; left:40px; width:1000px; height:420px; border-radius:24px; overflow:hidden; box-shadow:0 0 0 5px #fffaf3, 0 0 0 8px #b8892f, 0 16px 30px rgba(110,40,30,.2); }
+  .route { position:absolute; top:740px; left:40px; right:40px; display:flex; gap:10px; }
+  .ar { flex:1; height:140px; background:#fffaf3; border-radius:80px 80px 10px 10px; padding:24px 6px 10px; text-align:center; border:3px solid #0e4a45; position:relative; }
+  .ar em { position:absolute; top:-15px; left:50%; transform:translateX(-50%); width:32px; height:32px; border-radius:50%; background:#b3302b; color:#fff; font-style:normal; font-weight:800; font-size:16px; display:flex; align-items:center; justify-content:center; border:3px solid #fffaf3; }
+  .ar b { display:block; font-family:'TeX Gyre Termes'; font-weight:700; font-size:18.5px; line-height:1.05; color:#0e4a45; }
+  .ar span { display:block; margin-top:6px; font-size:13.5px; line-height:1.25; color:#6a4a42; }
+  .facts { position:absolute; top:900px; left:40px; right:40px; display:flex; gap:12px; }
+  .f { flex:1; background:#0e4a45; border-radius:14px; padding:10px 16px; height:80px; color:#e8f1ec; }
+  .f b { display:block; font-family:'TeX Gyre Termes'; font-weight:700; font-size:32px; color:#f3d48a; line-height:1; }
+  .f span { font-size:14px; }
+  .cards { position:absolute; top:996px; left:40px; right:40px; display:flex; gap:14px; }
+  .c1 { width:560px; height:180px; background:#fffaf3; border-radius:18px; padding:14px 20px; border-left:8px solid #b3302b; }
+  .c1 h3, .c2 h3 { font-size:14px; letter-spacing:4px; font-weight:800; margin-bottom:8px; }
+  .c1 h3 { color:#b3302b; }
+  .t { font-size:15px; line-height:1.28; margin-bottom:7px; color:#4b3832; }
+  .t b { color:#0e4a45; }
+  .c2 { flex:1; height:180px; background:#b8892f; color:#2a1d0c; border-radius:18px; padding:14px 18px; }
+  .c2 h3 { color:#fffaf3; }
+  .q { font-size:16px; line-height:1.25; margin-bottom:8px; }
+  .row { position:absolute; top:1194px; left:40px; right:40px; display:flex; align-items:center; gap:10px; }
+  .bd { background:#fffaf3; border:2px solid #0e4a45; color:#0e4a45; border-radius:30px; padding:10px 16px; font-size:16px; font-weight:700; white-space:nowrap; }
+  .cta { margin-left:auto; background:#b3302b; color:#fff; font-family:'TeX Gyre Termes'; font-weight:700; font-size:32px; letter-spacing:2px; padding:10px 32px; border-radius:40px; box-shadow:0 0 0 3px #fffaf3, 0 0 0 6px #b8892f; }
+  .foot { position:absolute; bottom:0; left:0; right:0; height:76px; background:#0e4a45; color:#e8f1ec; display:flex; align-items:center; justify-content:center; gap:38px; font-size:21px; border-top:4px solid #b8892f; }
+  .foot .wb { font-weight:800; color:#f3d48a; font-size:23px; }
+</style></head><body>
+<div class="p">
+  <div class="hd"><div class="tag"><img src="assets/toptickets-logo.png"><div class="nm">THE <span>TOP</span> TICKETS</div></div><div class="pl">VENICE · ITALY</div></div>
+
+  <div class="ttl">
+    <div class="kick">GUIDED TOUR · PIAZZA SAN MARCO</div>
+    <h1>Doge's Palace</h1>
+    <h2>&amp; St Mark's Basilica</h2>
+    <div class="scr">Venezia</div>
+    <div class="sub">Golden mosaics, Tintoretto's giant <i>Paradise</i> and a walk across the Bridge of Sighs.</div>
+  </div>
+
+  <div class="hero">
+    <svg width="1000" height="420" viewBox="0 0 1000 420">
+      <defs>
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9fd0cf"/><stop offset="1" stop-color="#f8e6c9"/></linearGradient>
+        <pattern id="loz" width="22" height="22" patternUnits="userSpaceOnUse"><rect width="22" height="22" fill="#f2c4b7"/><path d="M11 0 L22 11 L11 22 L0 11Z" fill="#fbe5dc"/><path d="M11 5 L17 11 L11 17 L5 11Z" fill="#e8a898"/></pattern>
+        <pattern id="wave" width="60" height="16" patternUnits="userSpaceOnUse"><rect width="60" height="16" fill="#1f6f69"/><path d="M0 9 Q15 2 30 9 T60 9" stroke="#5fb3a8" stroke-width="3" fill="none"/></pattern>
+      </defs>
+      <rect width="1000" height="420" fill="url(#sky)"/>
+      <circle cx="140" cy="80" r="44" fill="#fff3d6"/>
+      <!-- clouds -->
+      <g fill="#ffffff" opacity=".85"><ellipse cx="360" cy="60" rx="60" ry="16"/><ellipse cx="400" cy="50" rx="40" ry="14"/><ellipse cx="900" cy="90" rx="50" ry="13"/></g>
+      <!-- campanile -->
+      <g transform="translate(0,46)">
+        <rect x="770" y="70" width="64" height="250" fill="#c0563f"/>
+        <g fill="#a8432f"><rect x="780" y="80" width="8" height="200"/><rect x="798" y="80" width="8" height="200"/><rect x="816" y="80" width="8" height="200"/></g>
+        <rect x="764" y="58" width="76" height="18" fill="#f5ead8"/>
+        <rect x="770" y="20" width="64" height="40" fill="#f5ead8"/>
+        <g fill="#0e4a45"><path d="M778 56 v-24 a6 6 0 0 1 12 0 v24z"/><path d="M796 56 v-24 a6 6 0 0 1 12 0 v24z"/><path d="M814 56 v-24 a6 6 0 0 1 12 0 v24z"/></g>
+        <rect x="766" y="14" width="72" height="10" fill="#e9dcc6"/>
+        <path d="M772 14 L802 -40 L832 14Z" fill="#2f7a6e"/>
+        <circle cx="802" cy="-30" r="5" fill="#d9b56a"/>
+      </g>
+      <!-- basilica domes peeking -->
+      <g fill="#7aa79b"><path d="M860 230 a40 40 0 0 1 80 0z"/><path d="M930 240 a34 34 0 0 1 68 0z"/></g>
+      <g fill="#d9b56a"><rect x="897" y="178" width="6" height="16"/><rect x="961" y="194" width="6" height="14"/></g>
+      <rect x="850" y="230" width="150" height="90" fill="#f0e2cc"/>
+      <g fill="#d9b56a"><path d="M862 320 v-50 a20 20 0 0 1 40 0 v50z"/><path d="M914 320 v-56 a24 24 0 0 1 48 0 v56z"/><path d="M974 320 v-50 a20 20 0 0 1 40 0 v50z"/></g>
+      <!-- Doge's Palace: upper wall -->
+      <rect x="60" y="150" width="680" height="96" fill="url(#loz)"/>
+      <!-- crenellations -->
+      <g fill="#fbe5dc">
+        <path d="M60 150 h680 v-6 h-680z"/>
+      </g>
+      <g fill="#f8efe4">
+        <path id="mer" d="M64 144 l8 -16 l8 16z"/>
+      </g>
+      <g fill="#f8efe4">
+        <path d="M64 144l8-16l8 16zM96 144l8-16l8 16zM128 144l8-16l8 16zM160 144l8-16l8 16zM192 144l8-16l8 16zM224 144l8-16l8 16zM256 144l8-16l8 16zM288 144l8-16l8 16zM320 144l8-16l8 16zM352 144l8-16l8 16zM384 144l8-16l8 16zM416 144l8-16l8 16zM448 144l8-16l8 16zM480 144l8-16l8 16zM512 144l8-16l8 16zM544 144l8-16l8 16zM576 144l8-16l8 16zM608 144l8-16l8 16zM640 144l8-16l8 16zM672 144l8-16l8 16zM704 144l8-16l8 16z"/>
+      </g>
+      <!-- big pointed windows -->
+      <g fill="#0e4a45" stroke="#fbf3ea" stroke-width="5">
+        <path d="M120 236 v-50 q20 -30 40 0 v50z"/><path d="M230 236 v-50 q20 -30 40 0 v50z"/>
+        <path d="M380 236 v-62 q20 -34 40 0 v62z"/>
+        <path d="M530 236 v-50 q20 -30 40 0 v50z"/><path d="M640 236 v-50 q20 -30 40 0 v50z"/>
+      </g>
+      <rect x="370" y="176" width="60" height="6" fill="#fbf3ea"/>
+      <!-- loggia (upper arcade) -->
+      <rect x="60" y="246" width="680" height="58" fill="#fbf3ea"/>
+      <g fill="#c98f82">
+        <path d="M68 304 v-30 q12 -22 24 0 v30z"/><path d="M104 304 v-30 q12 -22 24 0 v30z"/><path d="M140 304 v-30 q12 -22 24 0 v30z"/><path d="M176 304 v-30 q12 -22 24 0 v30z"/><path d="M212 304 v-30 q12 -22 24 0 v30z"/><path d="M248 304 v-30 q12 -22 24 0 v30z"/><path d="M284 304 v-30 q12 -22 24 0 v30z"/><path d="M320 304 v-30 q12 -22 24 0 v30z"/><path d="M356 304 v-30 q12 -22 24 0 v30z"/><path d="M392 304 v-30 q12 -22 24 0 v30z"/><path d="M428 304 v-30 q12 -22 24 0 v30z"/><path d="M464 304 v-30 q12 -22 24 0 v30z"/><path d="M500 304 v-30 q12 -22 24 0 v30z"/><path d="M536 304 v-30 q12 -22 24 0 v30z"/><path d="M572 304 v-30 q12 -22 24 0 v30z"/><path d="M608 304 v-30 q12 -22 24 0 v30z"/><path d="M644 304 v-30 q12 -22 24 0 v30z"/><path d="M680 304 v-30 q12 -22 24 0 v30z"/><path d="M712 304 v-30 q10 -20 20 0 v30z"/>
+      </g>
+      <g fill="#fbf3ea"><circle cx="98" cy="262" r="5"/><circle cx="170" cy="262" r="5"/><circle cx="242" cy="262" r="5"/><circle cx="314" cy="262" r="5"/><circle cx="386" cy="262" r="5"/><circle cx="458" cy="262" r="5"/><circle cx="530" cy="262" r="5"/><circle cx="602" cy="262" r="5"/><circle cx="674" cy="262" r="5"/></g>
+      <rect x="60" y="300" width="680" height="6" fill="#e9d6c4"/>
+      <!-- ground arcade -->
+      <rect x="60" y="306" width="680" height="40" fill="#f3e6d6"/>
+      <g fill="#7c5b52"><path d="M72 346 v-22 q16 -24 32 0 v22z"/><path d="M124 346 v-22 q16 -24 32 0 v22z"/><path d="M176 346 v-22 q16 -24 32 0 v22z"/><path d="M228 346 v-22 q16 -24 32 0 v22z"/><path d="M280 346 v-22 q16 -24 32 0 v22z"/><path d="M332 346 v-22 q16 -24 32 0 v22z"/><path d="M384 346 v-22 q16 -24 32 0 v22z"/><path d="M436 346 v-22 q16 -24 32 0 v22z"/><path d="M488 346 v-22 q16 -24 32 0 v22z"/><path d="M540 346 v-22 q16 -24 32 0 v22z"/><path d="M592 346 v-22 q16 -24 32 0 v22z"/><path d="M644 346 v-22 q16 -24 32 0 v22z"/><path d="M696 346 v-22 q16 -24 32 0 v22z"/></g>
+      <!-- winged lion column -->
+      <rect x="20" y="168" width="14" height="178" fill="#e9dcc6"/>
+      <rect x="14" y="160" width="26" height="10" fill="#d9c9ae"/>
+      <path d="M8 160 q6 -24 22 -22 q12 -16 26 -2 q-4 6 -10 6 l-2 18z" fill="#b8892f"/>
+      <path d="M22 140 l-14 -26 l22 14z" fill="#b8892f"/>
+      <!-- quay -->
+      <rect x="0" y="346" width="1000" height="10" fill="#d9c9ae"/>
+      <!-- lagoon -->
+      <rect x="0" y="356" width="1000" height="64" fill="url(#wave)"/>
+      <!-- gondola posts -->
+      <g><rect x="250" y="330" width="7" height="60" fill="#fbf3ea"/><rect x="250" y="336" width="7" height="8" fill="#b3302b"/><rect x="250" y="352" width="7" height="8" fill="#b3302b"/>
+         <rect x="600" y="330" width="7" height="60" fill="#fbf3ea"/><rect x="600" y="336" width="7" height="8" fill="#0e4a45"/><rect x="600" y="352" width="7" height="8" fill="#0e4a45"/></g>
+      <!-- gondolas -->
+      <g fill="#14181a">
+        <path d="M290 380 q120 22 250 -6 q12 -4 18 -18 q4 14 -6 22 q-140 34 -270 8z"/>
+        <path d="M552 356 l12 -6 l-2 10 l6 -2 l-3 9z"/>
+        <path d="M640 396 q110 20 220 -4 q10 -4 16 -16 q4 12 -6 20 q-120 30 -236 6z"/>
+      </g>
+      <!-- gondoliers -->
+      <g><rect x="320" y="340" width="10" height="34" fill="#fbf3ea"/><g fill="#b3302b"><rect x="320" y="344" width="10" height="4"/><rect x="320" y="352" width="10" height="4"/><rect x="320" y="360" width="10" height="4"/></g><circle cx="325" cy="334" r="7" fill="#e8b89a"/><ellipse cx="325" cy="328" rx="11" ry="3" fill="#e7c96a"/><line x1="330" y1="350" x2="372" y2="392" stroke="#5a3a20" stroke-width="4"/></g>
+      <g><rect x="670" y="356" width="10" height="34" fill="#fbf3ea"/><g fill="#0e4a45"><rect x="670" y="360" width="10" height="4"/><rect x="670" y="368" width="10" height="4"/><rect x="670" y="376" width="10" height="4"/></g><circle cx="675" cy="350" r="7" fill="#e8b89a"/><ellipse cx="675" cy="344" rx="11" ry="3" fill="#e7c96a"/><line x1="680" y1="366" x2="720" y2="408" stroke="#5a3a20" stroke-width="4"/></g>
+      <!-- birds -->
+      <g stroke="#0e4a45" stroke-width="3" fill="none" stroke-linecap="round"><path d="M520 70 q8 -8 16 0 q8 -8 16 0"/><path d="M570 95 q6 -6 12 0 q6 -6 12 0"/></g>
+    </svg>
+  </div>
+
+  <div class="route">
+    <div class="ar"><em>1</em><b>Scala d'Oro</b><span>the gilded Golden Staircase</span></div>
+    <div class="ar"><em>2</em><b>Great Council Hall</b><span>Tintoretto's vast <i>Paradise</i></span></div>
+    <div class="ar"><em>3</em><b>Bridge of Sighs</b><span>the last view of Venice for prisoners</span></div>
+    <div class="ar"><em>4</em><b>The Prisons</b><span>stone cells across the canal</span></div>
+    <div class="ar"><em>5</em><b>St Mark's Basilica</b><span>domes lined in gold mosaic</span></div>
+    <div class="ar"><em>6</em><b>Piazza San Marco</b><span>campanile, clock tower &amp; cafés</span></div>
+  </div>
+
+  <div class="facts">
+    <div class="f"><b>8,000 m²</b><span>of gold mosaics in St Mark's</span></div>
+    <div class="f"><b>53 m</b><span>long Hall of the Great Council</span></div>
+    <div class="f"><b>1600</b><span>Bridge of Sighs begun</span></div>
+    <div class="f"><b>98.6 m</b><span>St Mark's Campanile</span></div>
+  </div>
+
+  <div class="cards">
+    <div class="c1"><h3>GOOD TO KNOW</h3>
+      <div class="t">🌊 <b>Acqua alta:</b> winter high tides can wet the piazza, pack waterproof shoes.</div>
+      <div class="t">👗 <b>Basilica dress code:</b> shoulders and knees covered, no big backpacks.</div>
+      <div class="t">⏰ <b>Go early:</b> first slots are calmest, before the day-trip crowds.</div>
+    </div>
+    <div class="c2"><h3>PLAN IT</h3>
+      <div class="q">🕰️ <b>Allow ~3 hours</b> for both sights</div>
+      <div class="q">❄️ <b>Winter:</b> quieter halls, misty lagoon views</div>
+      <div class="q">☕ <b>After:</b> a hot chocolate under the arcades</div>
+      <div class="q">🚤 <b>Vaporetto:</b> San Zaccaria stop is steps away</div>
+    </div>
+  </div>
+
+  <div class="row">
+    <div class="bd">⚡ Instant confirmation</div>
+    <div class="bd">📱 Mobile ticket</div>
+    <div class="cta">BOOK NOW</div>
+  </div>
+
+  <div class="foot"><span class="wb">thetoptickets.com</span><span>📲 +33 7 51 13 64 73</span><span>✉️ contact@thetoptickets.com</span></div>
+</div>
+</body></html>
