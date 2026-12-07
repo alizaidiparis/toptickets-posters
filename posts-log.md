@@ -113,6 +113,12 @@
 | 2026-12-06 | Z Ocean Tours | story of Tasting Menu France + Spain poster | stories/2026-12-06-tasting-menu-france-spain-story.jpg | pending approval | - | - |
 | 2026-12-06 | LinkedIn – The Top Tickets | B2B poster: add a guided walk to every city break (footsteps route through 5 cities + 3 why-chips + 3 steps) | linkedin/2026-12-06-toptickets-b2b-guided-walks.jpg | pending approval | - | lime-pistachio + ink + coral / line-art footsteps route / Open Sans 800 |
 | 2026-12-06 | LinkedIn – Z Ocean Tours | quote card: the best trip your client ever took started with someone asking the right questions | linkedin/2026-12-06-zocean-quote-right-questions.jpg | pending approval | - | burnt orange + navy + cream / line-art speech bubble to suitcase + plane / FreeSerif italic |
+| 2026-12-07 | The Top Tickets | Mont-Saint-Michel Day Trip from Paris (bay crossing, Grande Rue, Abbey & cloister, ramparts, tides) | toptickets/2026-12-07-mont-saint-michel-day-trip.jpg | pending approval | S | seafoam mist + slate ink + mustard + sand / halftone duotone tide split / DejaVu Serif Condensed Bold |
+| 2026-12-07 | Z Ocean Tours | Lake Geneva & Mont Blanc: Geneva + Montreux + Chamonix + Annecy (Switzerland + France), 7 Days / 6 Nights | zocean/2026-12-07-lake-geneva-mont-blanc.jpg | pending approval | S | Swiss red + black + amber + glacier turquoise / railway-signage pictograms + split-flap board / Liberation Sans Narrow Bold |
+| 2026-12-07 | The Top Tickets | story of Mont-Saint-Michel poster | stories/2026-12-07-mont-saint-michel-story.jpg | pending approval | - | - |
+| 2026-12-07 | Z Ocean Tours | story of Lake Geneva & Mont Blanc poster | stories/2026-12-07-lake-geneva-mont-blanc-story.jpg | pending approval | - | - |
+| 2026-12-07 | LinkedIn – The Top Tickets | text story post: school-holiday family groups, picking the right tour format for mixed ages (3 tips for agents) | (text only) | pending approval | - | - |
+| 2026-12-07 | LinkedIn – Z Ocean Tours | B2B poster: first trip to Europe? hand us the brief (4 first-timer routes + 5 chips + 3 steps) | linkedin/2026-12-07-zocean-b2b-first-timers.jpg | pending approval | - | pale butter + deep teal + tomato / line-art globe with pins / Fira Sans ExtraBold |
 
 ## Hook creatives
 
@@ -127,3 +133,4 @@
 | 2026-12-04 | The Top Tickets | how to apologise to me | VENICE | waiting for owner's generated image |
 | 2026-12-05 | Z Ocean Tours | if found, return to the alps | ALPS | waiting for owner's generated image |
 | 2026-12-06 | The Top Tickets | dear santa, i've been good (mostly) | VIENNA | waiting for owner's generated image |
+| 2026-12-07 | Z Ocean Tours | pov: hr just approved my leave | GREECE | waiting for owner's generated image |

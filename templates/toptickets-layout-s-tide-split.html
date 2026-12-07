@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<!-- The Top Tickets · Layout S "Tide split": Normandy sea-mist seafoam + slate ink + mustard + sand, DejaVu Serif Condensed Bold headline, halftone/stipple duotone hero split down the middle (HIGH TIDE sea on the left, LOW TIDE sand flats with walkers on the right, one island silhouette across both), "your day" route drawn along a tide wave with 6 stops, 4 big-number fact tiles, white "Good to know" card beside a mustard "Plan it" card, badges + coral CTA, slate-ink footer. -->
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1080px; height:1350px; overflow:hidden; font-family:'Liberation Sans','Noto Color Emoji',sans-serif; }
+  .p { position:relative; width:1080px; height:1350px; overflow:hidden; color:#1d2b33;
+       background:#dfe7e2;
+       background-image: repeating-linear-gradient(0deg, rgba(79,113,128,.07) 0 2px, transparent 2px 26px); }
+  .hd { position:absolute; top:26px; left:40px; right:40px; display:flex; align-items:center; }
+  .tag { display:flex; align-items:center; gap:12px; background:#fff; border-radius:12px; padding:8px 20px 8px 10px; border:2px solid #1d2b33; }
+  .tag img { height:44px; }
+  .nm { font-weight:700; font-size:22px; letter-spacing:3px; color:#1d2b33; }
+  .nm span { color:#ff6b52; }
+  .pl { margin-left:auto; border:2px solid #1d2b33; color:#1d2b33; font-weight:700; font-size:17px; letter-spacing:5px; padding:10px 20px; border-radius:12px; background:#d9a21f; }
+  .ttl { position:absolute; top:104px; left:40px; width:720px; }
+  .kick { font-weight:700; font-size:16px; letter-spacing:5px; color:#4f7180; }
+  h1 { font-family:'DejaVu Serif Condensed','DejaVu Serif'; font-stretch:condensed; font-weight:700; font-size:74px; line-height:.98; letter-spacing:-2.5px; white-space:nowrap; margin-top:8px; color:#1d2b33; }
+  h2 { font-family:'DejaVu Serif Condensed','DejaVu Serif'; font-stretch:condensed; font-style:italic; font-weight:400; font-size:31px; color:#b37f0c; margin-top:6px; }
+  .sub { position:absolute; top:116px; right:40px; width:280px; font-size:16px; line-height:1.42; color:#33464f; border-left:4px solid #d9a21f; padding-left:16px; }
+  .sub b { color:#1d2b33; }
+  .hero { position:absolute; top:290px; left:40px; width:1000px; height:430px; border-radius:6px; overflow:hidden; border:3px solid #1d2b33; box-shadow:10px 10px 0 #4f7180; }
+  .lbl { position:absolute; top:16px; font-weight:700; font-size:15px; letter-spacing:4px; padding:8px 14px; border-radius:6px; }
+  .route { position:absolute; top:742px; left:40px; width:1000px; height:178px; }
+  .stops { position:absolute; top:104px; left:0; right:0; display:flex; }
+  .st { flex:1; text-align:center; padding:0 6px; }
+  .st b { display:block; font-family:'DejaVu Serif Condensed','DejaVu Serif'; font-stretch:condensed; font-weight:700; font-size:18px; line-height:1.1; }
+  .st span { display:block; font-size:13.5px; line-height:1.28; color:#41555e; margin-top:4px; }
+  .rt { position:absolute; top:0; left:0; font-weight:700; font-size:14px; letter-spacing:4px; color:#4f7180; }
+  .facts { position:absolute; top:932px; left:40px; right:40px; display:flex; gap:12px; }
+  .f { flex:1; background:#1d2b33; color:#dfe7e2; border-radius:6px; padding:10px 16px; height:78px; border-bottom:6px solid #d9a21f; }
+  .f b { display:block; font-family:'DejaVu Serif Condensed','DejaVu Serif'; font-stretch:condensed; font-weight:700; font-size:30px; color:#f2c45a; line-height:1.05; }
+  .f span { font-size:14px; }
+  .cards { position:absolute; top:1024px; left:40px; right:40px; display:flex; gap:14px; }
+  .c1 { width:580px; height:164px; background:#fff; border:2px solid #1d2b33; border-radius:6px; padding:12px 18px; }
+  .c1 h3, .c2 h3 { font-size:14px; letter-spacing:4px; font-weight:700; margin-bottom:7px; }
+  .c1 h3 { color:#4f7180; }
+  .t { font-size:14.5px; line-height:1.27; margin-bottom:6px; color:#33464f; }
+  .t b { color:#1d2b33; }
+  .c2 { flex:1; height:164px; background:#d9a21f; border:2px solid #1d2b33; border-radius:6px; padding:12px 16px; color:#1d2b33; }
+  .q { font-size:14.5px; line-height:1.27; margin-bottom:6px; }
+  .row { position:absolute; top:1204px; left:40px; right:40px; display:flex; align-items:center; gap:10px; }
+  .bd { background:#fff; border:2px solid #1d2b33; border-radius:6px; padding:9px 14px; font-size:16px; font-weight:700; white-space:nowrap; }
+  .cta { margin-left:auto; background:#ff6b52; color:#fff; font-weight:700; font-size:27px; letter-spacing:3px; padding:10px 30px; border-radius:6px; border:2px solid #1d2b33; box-shadow:5px 5px 0 #1d2b33; }
+  .foot { position:absolute; bottom:0; left:0; right:0; height:70px; background:#1d2b33; color:#dfe7e2; display:flex; align-items:center; justify-content:center; gap:38px; font-size:21px; border-top:5px solid #d9a21f; }
+  .foot .wb { font-weight:700; color:#f2c45a; font-size:23px; }
+</style></head><body>
+<div class="p">
+  <div class="hd"><div class="tag"><img src="assets/toptickets-logo.png"><div class="nm">THE <span>TOP</span> TICKETS</div></div><div class="pl">NORMANDY · FRANCE</div></div>
+
+  <div class="ttl">
+    <div class="kick">DAY TRIP FROM PARIS</div>
+    <h1>Mont-Saint-Michel</h1>
+    <h2>the island the tide races around</h2>
+  </div>
+  <div class="sub">A medieval abbey on a granite rock in a bay with <b>some of the biggest tides in Europe</b>. Climb the Grande Rue, walk the ramparts and watch the sea come in.</div>
+
+  <div class="hero">
+    <svg width="1000" height="430" viewBox="0 0 1000 430">
+      <defs>
+        <pattern id="dotsk" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#c9d8d6"/><circle cx="5" cy="5" r="1.6" fill="#9db6b9"/></pattern>
+        <pattern id="dotsk2" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#f1e2bd"/><circle cx="5" cy="5" r="1.6" fill="#e3c98d"/></pattern>
+        <pattern id="mt" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#3c5966"/><circle cx="4" cy="4" r="2.2" fill="#1d2b33"/></pattern>
+        <pattern id="mtl" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#6f8d97"/><circle cx="4" cy="4" r="2" fill="#4f7180"/></pattern>
+        <pattern id="sea" width="44" height="14" patternUnits="userSpaceOnUse"><rect width="44" height="14" fill="#4f7180"/><path d="M0 8 Q11 2 22 8 T44 8" stroke="#86a6b0" stroke-width="2.4" fill="none"/></pattern>
+        <pattern id="sand" width="60" height="12" patternUnits="userSpaceOnUse"><rect width="60" height="12" fill="#e0c48a"/><path d="M0 7 Q15 4 30 7 T60 7" stroke="#c9a564" stroke-width="1.6" fill="none"/></pattern>
+        <clipPath id="L"><rect width="500" height="430"/></clipPath>
+        <clipPath id="R"><rect x="500" width="500" height="430"/></clipPath>
+      </defs>
+      <!-- skies -->
+      <rect width="500" height="430" fill="url(#dotsk)"/>
+      <rect x="500" width="500" height="430" fill="url(#dotsk2)"/>
+      <circle cx="120" cy="90" r="40" fill="#eef3f0"/>
+      <circle cx="880" cy="86" r="46" fill="#f2c45a"/>
+      <!-- gulls -->
+      <g stroke="#1d2b33" stroke-width="3" fill="none" stroke-linecap="round"><path d="M230 70 q10 -10 20 0 q10 -10 20 0"/><path d="M300 110 q7 -7 14 0 q7 -7 14 0"/><path d="M700 60 q8 -8 16 0 q8 -8 16 0"/></g>
+      <!-- LEFT high tide: sea -->
+      <g clip-path="url(#L)"><rect y="318" width="1000" height="112" fill="url(#sea)"/><rect y="312" width="1000" height="8" fill="#86a6b0"/></g>
+      <!-- RIGHT low tide: sand flats + channels -->
+      <g clip-path="url(#R)">
+        <rect y="330" width="1000" height="100" fill="url(#sand)"/>
+        <path d="M560 430 C600 400 640 380 720 372 S880 360 1000 352 L1000 362 C880 372 760 384 724 388 S620 410 590 430Z" fill="#86a6b0" opacity=".8"/>
+        <path d="M620 360 C700 352 820 346 1000 340" stroke="#c9a564" stroke-width="2" fill="none"/>
+        <!-- walkers -->
+        <g fill="#1d2b33">
+          <g transform="translate(760 392)"><circle cx="0" cy="-30" r="5"/><path d="M-4 -24 h8 l2 14 -3 0 2 14 -4 0 -1 -12 -1 12 -4 0 1 -14 -3 0z"/></g>
+          <g transform="translate(790 396)"><circle cx="0" cy="-30" r="5"/><path d="M-4 -24 h8 l2 14 -3 0 2 14 -4 0 -1 -12 -1 12 -4 0 1 -14 -3 0z"/></g>
+          <g transform="translate(830 390) scale(.8)"><circle cx="0" cy="-30" r="5"/><path d="M-4 -24 h8 l2 14 -3 0 2 14 -4 0 -1 -12 -1 12 -4 0 1 -14 -3 0z"/></g>
+          <g transform="translate(905 378) scale(.65)"><circle cx="0" cy="-30" r="5"/><path d="M-4 -24 h8 l2 14 -3 0 2 14 -4 0 -1 -12 -1 12 -4 0 1 -14 -3 0z"/></g>
+        </g>
+      </g>
+      <!-- the mount: rock -->
+      <path d="M330 330 C360 300 380 290 400 262 C420 236 440 226 456 200 L470 176 L530 176 L548 206 C566 230 590 246 606 272 C622 296 646 312 676 330 Z" fill="url(#mt)"/>
+      <!-- ramparts and towers -->
+      <path d="M346 330 L346 300 L640 300 L660 330Z" fill="url(#mtl)" stroke="#1d2b33" stroke-width="3"/>
+      <g fill="#1d2b33"><rect x="352" y="282" width="26" height="48"/><rect x="430" y="286" width="22" height="44"/><rect x="592" y="284" width="24" height="46"/><path d="M350 284 L365 268 L380 284Z"/><path d="M590 286 L604 270 L618 286Z"/></g>
+      <g fill="#dfe7e2"><rect x="360" y="296" width="8" height="12"/><rect x="598" y="298" width="8" height="12"/></g>
+      <!-- houses climbing the Grande Rue -->
+      <g fill="#6f8d97" stroke="#1d2b33" stroke-width="2.5">
+        <path d="M390 300 v-28 l14 -12 l14 12 v28z"/><path d="M420 300 v-40 l12 -12 l12 12 v40z"/><path d="M548 300 v-36 l13 -12 l13 12 v36z"/><path d="M576 300 v-24 l12 -10 l12 10 v24z"/>
+        <path d="M444 262 v-30 l12 -10 l12 10 v30z"/>
+      </g>
+      <g fill="#f2c45a"><rect x="400" y="282" width="6" height="8"/><rect x="428" y="270" width="6" height="8"/><rect x="556" y="276" width="6" height="8"/><rect x="452" y="240" width="6" height="8"/></g>
+      <!-- abbey: Merveille block, church, spire -->
+      <rect x="456" y="150" width="110" height="64" fill="#3c5966" stroke="#1d2b33" stroke-width="3"/>
+      <g fill="#1d2b33"><rect x="468" y="164" width="10" height="34" rx="5"/><rect x="488" y="164" width="10" height="34" rx="5"/><rect x="508" y="164" width="10" height="34" rx="5"/><rect x="528" y="164" width="10" height="34" rx="5"/><rect x="548" y="164" width="10" height="34" rx="5"/></g>
+      <path d="M470 150 L470 120 L540 120 L540 150Z" fill="#6f8d97" stroke="#1d2b33" stroke-width="3"/>
+      <path d="M466 122 L505 96 L544 122Z" fill="#1d2b33"/>
+      <rect x="494" y="64" width="22" height="40" fill="#3c5966" stroke="#1d2b33" stroke-width="3"/>
+      <path d="M492 66 L505 6 L518 66Z" fill="#1d2b33"/>
+      <path d="M505 6 l0 -10" stroke="#d9a21f" stroke-width="4"/><circle cx="505" cy="-2" r="5" fill="#d9a21f"/>
+      <!-- reflection on high-tide side -->
+      <g clip-path="url(#L)" opacity=".35"><path d="M346 330 L660 330 L620 380 L380 380Z" fill="#1d2b33"/></g>
+      <!-- divider -->
+      <line x1="500" y1="0" x2="500" y2="430" stroke="#1d2b33" stroke-width="3" stroke-dasharray="10 8"/>
+    </svg>
+    <div class="lbl" style="left:18px;background:#1d2b33;color:#dfe7e2;">🌊 HIGH TIDE</div>
+    <div class="lbl" style="right:18px;background:#fff;color:#1d2b33;border:2px solid #1d2b33;">🏖️ LOW TIDE</div>
+  </div>
+
+  <div class="route">
+    <div class="rt">YOUR DAY, STOP BY STOP</div>
+    <svg width="1000" height="80" viewBox="0 0 1000 80" style="position:absolute;top:18px;left:0">
+      <path d="M0 40 C40 10 80 10 116 40 S200 70 250 40 S340 10 383 40 S470 70 516 40 S600 10 650 40 S740 70 783 40 S870 10 916 40 S980 70 1000 50" stroke="#4f7180" stroke-width="6" fill="none" stroke-linecap="round"/>
+      <g font-family="DejaVu Serif Condensed" font-weight="700" font-size="22" text-anchor="middle">
+        <circle cx="83" cy="27" r="20" fill="#1d2b33"/><text x="83" y="35" fill="#f2c45a">1</text>
+        <circle cx="250" cy="40" r="20" fill="#1d2b33"/><text x="250" y="48" fill="#f2c45a">2</text>
+        <circle cx="416" cy="52" r="20" fill="#1d2b33"/><text x="416" y="60" fill="#f2c45a">3</text>
+        <circle cx="583" cy="25" r="20" fill="#1d2b33"/><text x="583" y="33" fill="#f2c45a">4</text>
+        <circle cx="750" cy="56" r="20" fill="#1d2b33"/><text x="750" y="64" fill="#f2c45a">5</text>
+        <circle cx="916" cy="40" r="20" fill="#ff6b52"/><text x="916" y="48" fill="#fff">6</text>
+      </g>
+    </svg>
+    <div class="stops">
+      <div class="st"><b>Leave Paris</b><span>Coach west across Normandy farmland</span></div>
+      <div class="st"><b>The bay</b><span>Shuttle or walk over the bridge-causeway</span></div>
+      <div class="st"><b>Grande Rue</b><span>Medieval lane of shops, crêperies, old inns</span></div>
+      <div class="st"><b>The Abbey</b><span>Gothic church, Merveille and cloister</span></div>
+      <div class="st"><b>Ramparts</b><span>Walk the walls with views over the sands</span></div>
+      <div class="st"><b>Watch the tide</b><span>See the bay fill or empty before heading back</span></div>
+    </div>
+  </div>
+
+  <div class="facts">
+    <div class="f"><b>up to 14 m</b><span>tidal range in the bay</span></div>
+    <div class="f"><b>708 AD</b><span>first sanctuary on the rock</span></div>
+    <div class="f"><b>1979</b><span>UNESCO World Heritage</span></div>
+    <div class="f"><b>~360 km</b><span>from Paris by road</span></div>
+  </div>
+
+  <div class="cards">
+    <div class="c1"><h3>GOOD TO KNOW</h3>
+      <div class="t">👟 <b>Lots of steps:</b> the climb to the abbey is steep, wear comfy shoes.</div>
+      <div class="t">🧥 <b>Winter wind:</b> the bay is breezy, bring a warm layer and a hat.</div>
+      <div class="t">🎟️ <b>Abbey entry:</b> check what your chosen option includes before you go.</div>
+      <div class="t">🌊 <b>Tide days:</b> ask us about the big spring tides, the bay is at its most dramatic.</div>
+    </div>
+    <div class="c2"><h3>PLAN IT</h3>
+      <div class="q">🕖 A full day: early start, back in Paris in the evening.</div>
+      <div class="q">❄️ Winter = fewer crowds on the Grande Rue.</div>
+      <div class="q">📸 Best photo: from the causeway as you arrive.</div>
+    </div>
+  </div>
+
+  <div class="row">
+    <div class="bd">⚡ Instant confirmation</div>
+    <div class="bd">🔄 Free cancellation</div>
+    <div class="bd">💬 WhatsApp support</div>
+    <div class="cta">BOOK NOW</div>
+  </div>
+
+  <div class="foot"><span class="wb">thetoptickets.com</span><span>📲 +33 7 51 13 64 73</span><span>✉️ contact@thetoptickets.com</span></div>
+</div>
+</body></html>
