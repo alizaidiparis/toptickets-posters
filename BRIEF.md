@@ -24,6 +24,18 @@ Every morning, make one poster for each brand below and show both to the owner f
 - Brand look (keep): logo, blue #0a4fd6 + orange #ff6a1a/#ffb000 + yellow #ffd23f, contact details. Layout A (`templates/zocean-template.html`, the Paris + Switzerland poster): The owner liked it because it shows a specific package, duration and an inclusions list. It has a white logo header, a hero illustration with a big package title and a days/nights ribbon, a white "WHAT'S INCLUDED" card with 8 emoji-icon inclusions, a "Perfect for..." line, an orange "GET YOUR QUOTE ON WHATSAPP" button and a blue contact strip.
 - The owner said a plain "Europe holiday" poster was boring. Always feature a specific multi-country package with inclusions.
 
+## NEW STYLE RULE (owner feedback 2026-12-08, overrides every layout/illustration rule below AND the daily task prompt's "new SVG illustration" step)
+Owner: "I don't like these animated images, also they don't attract any like or comment." He chose **text / meme posts** as the new style.
+- NO SVG illustrations, cartoons, line-art, paper-cut, isometric or any drawn/animated-looking art on Instagram, Facebook or LinkedIn images. Layouts A–T below are retired for feed posts (keep only as history).
+- Every feed image is a text-first creative built in HTML (typography + colour + emoji at most), 1080x1350 for Instagram, 1200x1200 for LinkedIn. Logo + contact strip stay.
+- Formats to rotate (different one per brand per day, log it in the Layout column as e.g. "meme: notes-app"):
+  - relatable travel meme cards: notes-app screenshot, tweet/thread-style card, chat/WhatsApp-bubble screenshot, "pov:" card, "nobody: / me:" card, red flag vs green flag, expectation vs reality in words, "rate my itinerary", "things I'd never do again in <city>", "unpopular opinion".
+  - bold typographic tip/list posts: "5 mistakes everyone makes at <attraction>", "save this before you go to <city>", "this or that" (comment your pick), myth vs fact.
+- Every post must invite engagement: a question, "comment X", "tag the friend who…", "save this for later". Humour must be relatable and never offensive.
+- Still sell: Top Tickets names the specific attraction/tour being promoted; Z Ocean names a specific multi-country package with duration, and the caption still lists the day-by-day route + 8 inclusions (please-verify rules unchanged).
+- Never use the phrase "skip the line".
+- The daily hook creative (AI 3D-objects image the owner generates) continues as before.
+
 ## Design variety and information (owner feedback 2026-11-19: "design or information exact same ban rahe ho, different design, different layout aur more information chahiye, formality mat karo")
 - NEVER use the same layout as the previous post of that brand (check the Layout column in posts-log.md). Brand colours, logo and contact strip stay; the composition must clearly change.
 - 2026-11-19: owner saw the layout B samples (samples/ folder) and approved: "ye wale theek lag rahe, more informative hai, aise hi alag alag daily daalne hai". This informative, varied style is now the standard; the daily task prompt's old "same layout and style" wording is superseded by this section.

@@ -119,13 +119,13 @@
 | 2026-12-07 | Z Ocean Tours | story of Lake Geneva & Mont Blanc poster | stories/2026-12-07-lake-geneva-mont-blanc-story.jpg | pending approval | - | - |
 | 2026-12-07 | LinkedIn – The Top Tickets | text story post: school-holiday family groups, picking the right tour format for mixed ages (3 tips for agents) | (text only) | pending approval | - | - |
 | 2026-12-07 | LinkedIn – Z Ocean Tours | B2B poster: first trip to Europe? hand us the brief (4 first-timer routes + 5 chips + 3 steps) | linkedin/2026-12-07-zocean-b2b-first-timers.jpg | pending approval | - | pale butter + deep teal + tomato / line-art globe with pins / Fira Sans ExtraBold |
-| 2026-12-08 | The Top Tickets | Berlin: Wall, Gate & Cold War Guided Walking Tour (Brandenburg Gate, Reichstag, Holocaust Memorial, original Wall section, Checkpoint Charlie, Gendarmenmarkt) | toptickets/2026-12-08-berlin-wall-cold-war-walking-tour.jpg | pending approval | T | raw concrete grey + black + acid lime + signal pink / street-art stencil on wall slabs / Noto Sans CJK JP Black |
-| 2026-12-08 | Z Ocean Tours | Andalusia: Seville + Córdoba (day trip) + Granada + Málaga (Southern Spain), 8 Days / 7 Nights | zocean/2026-12-08-andalusia-seville-cordoba-granada-malaga.jpg | pending approval | T | sun-baked marigold + deep wine + azulejo teal + cream / open Spanish fan with line-art landmarks / Liberation Serif Bold Italic |
-| 2026-12-08 | The Top Tickets | story of Berlin walking tour poster | stories/2026-12-08-berlin-walking-tour-story.jpg | pending approval | - | - |
-| 2026-12-08 | Z Ocean Tours | story of Andalusia poster | stories/2026-12-08-andalusia-story.jpg | pending approval | - | - |
-| 2026-12-08 | LinkedIn – The Top Tickets | quote card: the best part of a trip is the part your client never had to organise | linkedin/2026-12-08-toptickets-quote-never-organise.jpg | pending approval | - | midnight plum + butter yellow + coral / line-art pin, dotted route, ticket, cup / Latin Modern Roman Slanted |
-| 2026-12-08 | LinkedIn – Z Ocean Tours | text story post: never put the long transfer on arrival day, buffer-day lesson for multi-country trips (3 tips for agents) | (text only) | pending approval | - | - |
-| 2026-12-08 | Facebook – Z Ocean Tours | Andalusia poster + story (same as Instagram) | zocean/2026-12-08-andalusia-seville-cordoba-granada-malaga.jpg | pending approval | T | - |
+| 2026-12-08 | The Top Tickets | Berlin: Wall, Gate & Cold War Guided Walking Tour (Brandenburg Gate, Reichstag, Holocaust Memorial, original Wall section, Checkpoint Charlie, Gendarmenmarkt) | toptickets/2026-12-08-berlin-wall-cold-war-walking-tour.jpg | skipped (owner: no animated images) | T | raw concrete grey + black + acid lime + signal pink / street-art stencil on wall slabs / Noto Sans CJK JP Black |
+| 2026-12-08 | Z Ocean Tours | Andalusia: Seville + Córdoba (day trip) + Granada + Málaga (Southern Spain), 8 Days / 7 Nights | zocean/2026-12-08-andalusia-seville-cordoba-granada-malaga.jpg | skipped (owner: no animated images) | T | sun-baked marigold + deep wine + azulejo teal + cream / open Spanish fan with line-art landmarks / Liberation Serif Bold Italic |
+| 2026-12-08 | The Top Tickets | story of Berlin walking tour poster | stories/2026-12-08-berlin-walking-tour-story.jpg | skipped (owner: nothing today) | - | - |
+| 2026-12-08 | Z Ocean Tours | story of Andalusia poster | stories/2026-12-08-andalusia-story.jpg | skipped (owner: nothing today) | - | - |
+| 2026-12-08 | LinkedIn – The Top Tickets | quote card: the best part of a trip is the part your client never had to organise | linkedin/2026-12-08-toptickets-quote-never-organise.jpg | skipped (owner: nothing today) | - | midnight plum + butter yellow + coral / line-art pin, dotted route, ticket, cup / Latin Modern Roman Slanted |
+| 2026-12-08 | LinkedIn – Z Ocean Tours | text story post: never put the long transfer on arrival day, buffer-day lesson for multi-country trips (3 tips for agents) | (text only) | skipped (owner: nothing today) | - | - |
+| 2026-12-08 | Facebook – Z Ocean Tours | Andalusia poster + story (same as Instagram) | zocean/2026-12-08-andalusia-seville-cordoba-granada-malaga.jpg | skipped (owner: nothing today) | T | - |
 
 ## Hook creatives
 
@@ -141,4 +141,4 @@
 | 2026-12-05 | Z Ocean Tours | if found, return to the alps | ALPS | waiting for owner's generated image |
 | 2026-12-06 | The Top Tickets | dear santa, i've been good (mostly) | VIENNA | waiting for owner's generated image |
 | 2026-12-07 | Z Ocean Tours | pov: hr just approved my leave | GREECE | waiting for owner's generated image |
-| 2026-12-08 | The Top Tickets | a city a month keeps the burnout away | LISBON | waiting for owner's generated image |
+| 2026-12-08 | The Top Tickets | a city a month keeps the burnout away | LISBON | skipped today (owner: nothing today), unused |
