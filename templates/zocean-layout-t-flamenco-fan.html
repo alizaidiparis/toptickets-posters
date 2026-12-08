@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<!-- Z Ocean Tours · Layout T "Flamenco fan": sun-baked marigold + deep wine + azulejo teal + cream, Liberation Serif Bold Italic headline, giant open Spanish hand fan (abanico) as a half-circle with 4 polka-dot pleat panels, one line-art landmark per city (Giralda, Mezquita arches, Alhambra, Málaga sun & palm) with nights, wine route strip with train/coach pills, cream day-by-day card beside a teal 8-inclusion grid, note + orange CTA, wine footer with tile-pattern rule. -->
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1080px; height:1350px; overflow:hidden; font-family:'Inter','Noto Color Emoji',sans-serif; }
+  .p { position:relative; width:1080px; height:1350px; overflow:hidden; background:radial-gradient(circle at 540px 640px,#ffc94a 0,#f2a81d 55%,#e48d12 100%); color:#3a0a1d; }
+  .bg { position:absolute; inset:0; }
+  .hd { position:absolute; top:26px; left:40px; right:40px; display:flex; align-items:center; }
+  .hd img { height:68px; background:#fff4dd; border-radius:10px; padding:5px 10px; }
+  .cty { margin-left:auto; background:#5e0f2e; color:#ffd23f; padding:10px 18px; border-radius:30px; font-weight:800; font-size:16px; letter-spacing:3px; }
+  h1 { position:absolute; top:112px; left:38px; font-family:'Liberation Serif'; font-weight:700; font-style:italic; font-size:104px; line-height:.9; color:#5e0f2e; letter-spacing:-2px; }
+  .tl { position:absolute; top:212px; left:44px; font-weight:800; font-size:17px; letter-spacing:3px; color:#3a0a1d; }
+  .dn { position:absolute; top:118px; right:40px; width:196px; height:118px; background:#fff4dd; border:4px solid #5e0f2e; border-radius:16px; text-align:center; padding-top:10px; }
+  .dn b { display:block; font-family:'Liberation Serif'; font-style:italic; font-size:58px; line-height:.9; color:#5e0f2e; }
+  .dn span { display:block; font-weight:800; font-size:15px; letter-spacing:2px; margin-top:6px; color:#1f7a78; }
+  .fl { position:absolute; width:180px; text-align:center; color:#fff4dd; }
+  .fl b { display:block; font-family:'Liberation Serif'; font-style:italic; font-weight:700; font-size:25px; line-height:1; }
+  .fl span { display:block; font-size:12.5px; letter-spacing:3px; font-weight:800; color:#ffd23f; margin-top:3px; }
+  .hub { position:absolute; top:580px; left:420px; width:240px; text-align:center; font-family:'Liberation Serif'; font-style:italic; font-weight:700; font-size:22px; color:#5e0f2e; line-height:1.05; }
+  .hub span { display:block; font-family:'Inter'; font-style:normal; font-size:12px; letter-spacing:3px; color:#1f7a78; font-weight:800; margin-bottom:2px; }
+  .route { position:absolute; top:664px; left:40px; right:40px; height:62px; background:#5e0f2e; border-radius:31px; display:flex; align-items:center; justify-content:space-between; padding:0 24px; color:#fff4dd; font-weight:800; font-size:18px; }
+  .route i { font-style:normal; background:#1f7a78; color:#fff; font-size:13.5px; font-weight:700; padding:6px 10px; border-radius:20px; }
+  .cards { position:absolute; top:746px; left:40px; right:40px; display:flex; gap:14px; }
+  .dd { width:540px; height:410px; background:#fff4dd; border-radius:16px; padding:16px 20px; }
+  .dd h3, .inc h3 { font-size:14px; letter-spacing:4px; font-weight:800; margin-bottom:10px; }
+  .dd h3 { color:#5e0f2e; }
+  .d { display:flex; gap:10px; font-size:16.5px; line-height:1.3; margin-bottom:13px; }
+  .d b { flex:0 0 44px; height:24px; line-height:24px; text-align:center; border-radius:12px; background:#5e0f2e; color:#ffd23f; font-size:14px; }
+  .inc { flex:1; height:410px; background:#1f7a78; border-radius:16px; padding:16px 16px; color:#063230; }
+  .inc h3 { color:#ffd23f; }
+  .ig { display:grid; grid-template-columns:1fr 1fr; gap:9px; }
+  .ii { background:#fff4dd; border-radius:12px; padding:8px 10px; height:80px; display:flex; align-items:center; gap:8px; font-weight:700; font-size:14.5px; line-height:1.2; }
+  .ii em { font-style:normal; font-size:26px; }
+  .note { position:absolute; top:1172px; left:40px; width:560px; font-size:15.5px; line-height:1.4; color:#3a0a1d; }
+  .note b { color:#5e0f2e; }
+  .cta { position:absolute; top:1176px; right:40px; background:#ff6a1a; color:#fff; font-weight:800; font-size:19px; padding:16px 20px; border-radius:30px; border:3px solid #5e0f2e; box-shadow:5px 5px 0 #5e0f2e; }
+  .foot { position:absolute; bottom:0; left:0; right:0; height:78px; background:#5e0f2e; color:#fff4dd; display:flex; align-items:center; justify-content:center; gap:40px; font-size:21px; border-top:8px solid #1f7a78; }
+  .foot b { color:#ffd23f; font-size:23px; }
+</style></head><body>
+<div class="p">
+  <svg class="bg" width="1080" height="1350"><line x1="540" y1="640" x2="152.0" y2="640.0" stroke="#3a2412" stroke-width="7" stroke-linecap="round"/>
+<line x1="540" y1="640" x2="181.5" y2="491.5" stroke="#3a2412" stroke-width="7" stroke-linecap="round"/>
+<line x1="540" y1="640" x2="265.6" y2="365.6" stroke="#3a2412" stroke-width="7" stroke-linecap="round"/>
+<line x1="540" y1="640" x2="391.5" y2="281.5" stroke="#3a2412" stroke-width="7" stroke-linecap="round"/>
+<line x1="540" y1="640" x2="540.0" y2="252.0" stroke="#3a2412" stroke-width="7" stroke-linecap="round"/>
+<line x1="540" y1="640" x2="688.5" y2="281.5" stroke="#3a2412" stroke-width="7" stroke-linecap="round"/>
+<line x1="540" y1="640" x2="814.4" y2="365.6" stroke="#3a2412" stroke-width="7" stroke-linecap="round"/>
+<line x1="540" y1="640" x2="898.5" y2="491.5" stroke="#3a2412" stroke-width="7" stroke-linecap="round"/>
+<line x1="540" y1="640" x2="928.0" y2="640.0" stroke="#3a2412" stroke-width="7" stroke-linecap="round"/>
+<path d="M430.0 640.0 L160.0 640.0 A380 380 0 0 1 188.9 494.6 A380 380 0 0 1 271.3 371.3 L462.2 562.2 A110 110 0 0 0 430.0 640.0 Z" fill="#5e0f2e" stroke="#fff4dd" stroke-width="4"/>
+<circle cx="165.2" cy="590.7" r="14" fill="#5e0f2e" stroke="#fff4dd" stroke-width="4"/>
+<circle cx="190.8" cy="495.3" r="14" fill="#5e0f2e" stroke="#fff4dd" stroke-width="4"/>
+<circle cx="240.1" cy="409.9" r="14" fill="#5e0f2e" stroke="#fff4dd" stroke-width="4"/>
+
+<circle cx="407.6" cy="613.7" r="4" fill="#ffd23f" opacity=".55"/>
+<circle cx="411.1" cy="553.9" r="4" fill="#ffd23f" opacity=".55"/>
+<circle cx="368.4" cy="605.9" r="4" fill="#ffd23f" opacity=".55"/>
+<circle cx="377.9" cy="531.7" r="4" fill="#ffd23f" opacity=".55"/>
+
+
+<g transform="translate(267.5 527.1)" fill="none" stroke="#fff4dd" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M-14 46 V-20 H14 V46"/><path d="M-10 -20 V-36 H10 V-20"/><path d="M-6 -36 V-48 H6 V-36"/><path d="M0 -48 V-60"/><path d="M-6 -60 h12"/><path d="M-6 0 v12 m12 -12 v12 M-6 26 v10 m12 -10 v10"/><path d="M-30 46 H30"/></g>
+<path d="M462.2 562.2 L271.3 371.3 A380 380 0 0 1 394.6 288.9 A380 380 0 0 1 540.0 260.0 L540.0 530.0 A110 110 0 0 0 462.2 562.2 Z" fill="#1f7a78" stroke="#fff4dd" stroke-width="4"/>
+<circle cx="309.9" cy="340.1" r="14" fill="#1f7a78" stroke="#fff4dd" stroke-width="4"/>
+<circle cx="395.3" cy="290.8" r="14" fill="#1f7a78" stroke="#fff4dd" stroke-width="4"/>
+<circle cx="490.7" cy="265.2" r="14" fill="#1f7a78" stroke="#fff4dd" stroke-width="4"/>
+
+<circle cx="465.0" cy="527.8" r="4" fill="#ffd23f" opacity=".55"/>
+<circle cx="509.8" cy="488.0" r="4" fill="#ffd23f" opacity=".55"/>
+<circle cx="442.8" cy="494.5" r="4" fill="#ffd23f" opacity=".55"/>
+<circle cx="502.0" cy="448.7" r="4" fill="#ffd23f" opacity=".55"/>
+
+
+<g transform="translate(427.1 367.5)" fill="none" stroke="#fff4dd" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M-44 40 V0 a14 14 0 0 1 28 0 V40"/><path d="M-14 40 V0 a14 14 0 0 1 28 0 V40"/><path d="M16 40 V0 a14 14 0 0 1 28 0 V40"/><path d="M-44 -8 H44" stroke-dasharray="6 6"/><path d="M-50 40 H50"/></g>
+<path d="M540.0 530.0 L540.0 260.0 A380 380 0 0 1 685.4 288.9 A380 380 0 0 1 808.7 371.3 L617.8 562.2 A110 110 0 0 0 540.0 530.0 Z" fill="#5e0f2e" stroke="#fff4dd" stroke-width="4"/>
+<circle cx="589.3" cy="265.2" r="14" fill="#5e0f2e" stroke="#fff4dd" stroke-width="4"/>
+<circle cx="684.7" cy="290.8" r="14" fill="#5e0f2e" stroke="#fff4dd" stroke-width="4"/>
+<circle cx="770.1" cy="340.1" r="14" fill="#5e0f2e" stroke="#fff4dd" stroke-width="4"/>
+
+<circle cx="566.3" cy="507.6" r="4" fill="#ffd23f" opacity=".55"/>
+<circle cx="626.1" cy="511.1" r="4" fill="#ffd23f" opacity=".55"/>
+<circle cx="574.1" cy="468.4" r="4" fill="#ffd23f" opacity=".55"/>
+<circle cx="648.3" cy="477.9" r="4" fill="#ffd23f" opacity=".55"/>
+
+
+<g transform="translate(652.9 367.5)" fill="none" stroke="#fff4dd" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M-48 40 V-8 H-24 V-24 H-4 V-8 H22 V-30 H44 V40"/><path d="M-24 -24 v-6 m10 6 v-6 m8 6 v-6 M22 -30 v-6 m11 6 v-6 m11 6 v-6"/><path d="M-12 40 V22 a8 8 0 0 1 16 0 V40"/><path d="M-56 40 H54"/></g>
+<path d="M617.8 562.2 L808.7 371.3 A380 380 0 0 1 891.1 494.6 A380 380 0 0 1 920.0 640.0 L650.0 640.0 A110 110 0 0 0 617.8 562.2 Z" fill="#1f7a78" stroke="#fff4dd" stroke-width="4"/>
+<circle cx="839.9" cy="409.9" r="14" fill="#1f7a78" stroke="#fff4dd" stroke-width="4"/>
+<circle cx="889.2" cy="495.3" r="14" fill="#1f7a78" stroke="#fff4dd" stroke-width="4"/>
+<circle cx="914.8" cy="590.7" r="14" fill="#1f7a78" stroke="#fff4dd" stroke-width="4"/>
+
+<circle cx="652.2" cy="565.0" r="4" fill="#ffd23f" opacity=".55"/>
+<circle cx="692.0" cy="609.8" r="4" fill="#ffd23f" opacity=".55"/>
+<circle cx="685.5" cy="542.8" r="4" fill="#ffd23f" opacity=".55"/>
+<circle cx="731.3" cy="602.0" r="4" fill="#ffd23f" opacity=".55"/>
+
+
+<g transform="translate(812.5 527.1)" fill="none" stroke="#fff4dd" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="-24" r="14"/><path d="M18 -48 v-6 M40 -24 h6 M-4 -24 h-6"/><path d="M-30 40 Q-26 0 -18 -20"/><path d="M-18 -20 q-20 -6 -30 6 M-18 -20 q-4 -18 -20 -22 M-18 -20 q14 -14 28 -6"/><path d="M-54 30 q12 -8 24 0 t24 0 t24 0 t24 0 t12 0"/></g>
+<path d="M430 640 A110 110 0 0 1 650 640 Z" fill="#fff4dd" stroke="#fff4dd" stroke-width="4"/><rect x="150" y="636" width="780" height="8" rx="4" fill="#3a2412"/></svg>
+  <div class="hd"><img src="assets/zocean-logo.jpg"><div class="cty">SOUTHERN SPAIN</div></div>
+  <h1>Andalusia</h1>
+  <div class="tl">SEVILLE · CÓRDOBA · GRANADA · MÁLAGA</div>
+  <div class="dn"><b>8 days</b><span>7 NIGHTS</span></div>
+  <div class="fl" style="left:177px;top:583px"><b>SEVILLE</b><span>3 NIGHTS</span></div>
+<div class="fl" style="left:337px;top:423px"><b>CÓRDOBA</b><span>DAY TRIP</span></div>
+<div class="fl" style="left:563px;top:423px"><b>GRANADA</b><span>2 NIGHTS</span></div>
+<div class="fl" style="left:723px;top:583px"><b>MÁLAGA</b><span>2 NIGHTS</span></div>
+
+  <div class="hub">4 cities,<br>one sunny trip</div>
+  <div class="route"><span>✈ Seville</span><i>🚄 ⇄ Córdoba ~45 min</i><i>🚆 ~3 h</i><span>Granada</span><i>🚌 ~1h45</i><span>Málaga ✈</span></div>
+  <div class="cards">
+    <div class="dd"><h3>DAY BY DAY</h3>
+      <div class="d"><b>D1</b><div>Land in Seville, evening stroll in the Santa Cruz quarter</div></div>
+      <div class="d"><b>D2</b><div>Cathedral &amp; Giralda tower, then the Real Alcázar</div></div>
+      <div class="d"><b>D3</b><div>High-speed train to Córdoba: Mezquita &amp; Jewish quarter; flamenco night</div></div>
+      <div class="d"><b>D4</b><div>Plaza de España, then onward to Granada (~3 h)</div></div>
+      <div class="d"><b>D5</b><div>Alhambra &amp; Generalife guided visit, sunset at San Nicolás</div></div>
+      <div class="d"><b>D6</b><div>Albaicín &amp; Sacromonte caves, coach to Málaga</div></div>
+      <div class="d"><b>D7</b><div>Alcazaba, old town &amp; Malagueta beach promenade</div></div>
+      <div class="d"><b>D8</b><div>Breakfast and transfer to Málaga airport</div></div>
+    </div>
+    <div class="inc"><h3>WHAT'S INCLUDED</h3>
+      <div class="ig">
+        <div class="ii"><em>🏨</em>7 nights hotels + breakfast</div>
+        <div class="ii"><em>🚐</em>Airport arrival &amp; departure transfers</div>
+        <div class="ii"><em>🚄</em>Córdoba day trip by AVE train</div>
+        <div class="ii"><em>🚌</em>Seville → Granada → Málaga transfers</div>
+        <div class="ii"><em>🏰</em>Alhambra guided visit</div>
+        <div class="ii"><em>🎟️</em>Alcázar &amp; Cathedral tickets</div>
+        <div class="ii"><em>💃</em>Flamenco show in Seville</div>
+        <div class="ii"><em>💬</em>24/7 WhatsApp support</div>
+      </div>
+    </div>
+  </div>
+  <div class="note">👫 <b>Perfect for</b> couples, families and history lovers.<br>☀️ <b>Best time:</b> Mar–May &amp; Oct–Nov; mild, sunny winters too.</div>
+  <div class="cta">GET YOUR QUOTE ON WHATSAPP</div>
+  <div class="foot"><b>www.z-oceantours.com</b><span>📲 +33 7 51 13 64 73</span><span>✉️ info@zoceantours.com</span></div>
+</div>
+</body></html>

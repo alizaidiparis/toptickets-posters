@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<!-- The Top Tickets · Layout T "Stencil wall": raw concrete grey + jet black + acid lime + a touch of signal pink, Noto Sans CJK JP Black (Latin) headline, street-art stencil/spray hero painted on segmented concrete wall slabs (Brandenburg Gate, TV Tower, Reichstag dome, Trabant) with spray drips, numbered stops on black gaffer-tape strips, 4 lime big-number fact tiles, black "Good to know" card beside a lime "Plan it" card, outlined badges + coral CTA, black footer with lime rule. -->
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1080px; height:1350px; overflow:hidden; font-family:'Inter','Noto Color Emoji',sans-serif; }
+  .p { position:relative; width:1080px; height:1350px; overflow:hidden; background:#bdbab3; color:#111; }
+  .grain { position:absolute; inset:0; }
+  .hd { position:absolute; top:26px; left:40px; right:40px; display:flex; align-items:center; }
+  .tag { display:flex; align-items:center; gap:10px; background:#fff; padding:6px 16px 6px 8px; border-radius:8px; box-shadow:5px 5px 0 #111; }
+  .tag img { height:58px; }
+  .tag .nm { font-weight:900; font-size:20px; letter-spacing:2px; color:#14213a; }
+  .tag .nm span { color:#ff6b52; }
+  .pl { margin-left:auto; background:#111; color:#d7ff3a; font-weight:800; font-size:17px; letter-spacing:4px; padding:10px 16px; transform:rotate(-2deg); }
+  .kick { position:absolute; top:122px; left:40px; font-weight:800; font-size:18px; letter-spacing:5px; color:#111; background:#d7ff3a; padding:6px 12px; }
+  h1 { position:absolute; top:156px; left:34px; font-family:'Noto Sans CJK JP'; font-weight:900; font-size:150px; line-height:1; letter-spacing:-6px; color:#111; }
+  .sub { position:absolute; top:330px; left:42px; width:600px; font-family:'Noto Sans CJK JP'; font-weight:900; font-size:34px; line-height:1.08; letter-spacing:-1px; }
+  .sub span { color:#e8336d; }
+  .hero { position:absolute; top:440px; left:0; width:1080px; height:310px; }
+  .stops { position:absolute; top:116px; right:40px; width:360px; }
+  .st { display:flex; align-items:center; gap:10px; background:#111; color:#fff; margin-bottom:7px; padding:5px 12px; font-weight:700; font-size:16.5px; line-height:1.15; }
+  .st:nth-child(odd) { transform:rotate(-1.2deg); } .st:nth-child(even) { transform:rotate(.8deg); }
+  .st b { flex:0 0 26px; height:26px; border-radius:50%; background:#d7ff3a; color:#111; text-align:center; line-height:26px; font-size:17px; font-weight:900; }
+  .st i { display:block; font-style:normal; font-weight:400; font-size:13px; color:#c9c9c9; }
+  .stops h4 { font-weight:900; font-size:15px; letter-spacing:4px; margin-bottom:8px; }
+  .facts { position:absolute; top:770px; left:40px; right:40px; display:flex; gap:14px; }
+  .f { flex:1; background:#d7ff3a; border:3px solid #111; padding:10px 14px; box-shadow:6px 6px 0 #111; }
+  .f b { display:block; font-family:'Noto Sans CJK JP'; font-weight:900; font-size:42px; line-height:1.05; letter-spacing:-1px; }
+  .f span { font-size:14.5px; font-weight:600; line-height:1.2; }
+  .cards { position:absolute; top:922px; left:40px; right:40px; display:flex; gap:16px; }
+  .gk { width:560px; height:238px; background:#111; color:#eee; padding:16px 20px; }
+  .gk h3, .pi h3 { font-weight:900; font-size:15px; letter-spacing:4px; margin-bottom:10px; }
+  .gk h3 { color:#d7ff3a; }
+  .gk p { font-size:15.5px; line-height:1.32; margin-bottom:8px; padding-left:20px; position:relative; }
+  .gk p:before { content:'▸'; position:absolute; left:0; color:#e8336d; }
+  .pi { flex:1; height:238px; background:#fff; border:3px solid #111; padding:14px 18px; }
+  .pi .r { display:flex; gap:10px; font-size:16.5px; line-height:1.25; margin-bottom:14px; }
+  .pi .r em { font-style:normal; font-size:20px; }
+  .row { position:absolute; top:1186px; left:40px; right:40px; display:flex; align-items:center; gap:12px; }
+  .bd { border:3px solid #111; background:#bdbab3; padding:10px 14px; font-weight:800; font-size:16px; }
+  .cta { margin-left:auto; background:#ff6b52; color:#fff; font-weight:900; font-size:21px; letter-spacing:2px; padding:15px 26px; border:3px solid #111; box-shadow:6px 6px 0 #111; }
+  .foot { position:absolute; bottom:0; left:0; right:0; height:74px; background:#111; color:#e6e6e6; display:flex; align-items:center; justify-content:center; gap:38px; font-size:21px; border-top:6px solid #d7ff3a; }
+  .foot .wb { font-weight:800; color:#d7ff3a; font-size:23px; }
+</style></head><body>
+<div class="p">
+  <svg class="grain" width="1080" height="1350"><filter id="n"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="4"/><feColorMatrix values="0 0 0 0 .2  0 0 0 0 .2  0 0 0 0 .2  0 0 0 .22 0"/></filter><rect width="1080" height="1350" filter="url(#n)"/></svg>
+  <div class="hd"><div class="tag"><img src="assets/toptickets-logo.png"><div class="nm">THE <span>TOP</span> TICKETS</div></div><div class="pl">BERLIN · GERMANY</div></div>
+
+  <div class="kick">GUIDED WALKING TOUR</div>
+  <h1>BERLIN</h1>
+  <div class="sub">Wall, Gate &amp; <span>Cold War</span><br>stories on foot</div>
+
+  <div class="stops"><h4>STOP BY STOP</h4>
+    <div class="st"><b>1</b><div>Brandenburg Gate &amp; Pariser Platz</div></div>
+    <div class="st"><b>2</b><div>Reichstag &amp; glass dome</div></div>
+    <div class="st"><b>3</b><div>Holocaust Memorial (2,711 stelae)</div></div>
+    <div class="st"><b>4</b><div>Original Berlin Wall section</div></div>
+    <div class="st"><b>5</b><div>Checkpoint Charlie</div></div>
+    <div class="st"><b>6</b><div>Gendarmenmarkt</div></div>
+  </div>
+
+  <svg class="hero" viewBox="0 20 1080 310">
+    <!-- wall slabs -->
+    <g>
+      <rect x="0" y="40" width="1080" height="290" fill="#d9d6cf"/>
+      <g stroke="#a19d95" stroke-width="4">
+        <line x1="180" y1="40" x2="180" y2="330"/><line x1="360" y1="40" x2="360" y2="330"/><line x1="540" y1="40" x2="540" y2="330"/><line x1="720" y1="40" x2="720" y2="330"/><line x1="900" y1="40" x2="900" y2="330"/>
+      </g>
+      <rect x="0" y="22" width="1080" height="30" rx="15" fill="#cfccc4" stroke="#a19d95" stroke-width="3"/>
+    </g>
+    <!-- spray lime blob -->
+    <path d="M60 300 C40 200 120 120 250 130 C360 138 420 90 520 110 C640 132 700 210 820 180 C940 150 1040 200 1050 300 Z" fill="#d7ff3a" opacity=".85"/>
+    <!-- TV tower -->
+    <g fill="#111">
+      <rect x="905" y="70" width="8" height="40"/>
+      <rect x="899" y="108" width="20" height="200"/>
+      <circle cx="909" cy="140" r="26"/>
+      <rect x="896" y="168" width="26" height="8"/>
+    </g>
+    <!-- Brandenburg gate stencil -->
+    <g fill="#111">
+      <rect x="250" y="150" width="270" height="22"/>
+      <rect x="262" y="132" width="246" height="20"/>
+      <rect x="350" y="112" width="70" height="22"/>
+      <path d="M362 112 l10 -22 h26 l10 22 z"/>
+      <circle cx="372" cy="86" r="6"/><circle cx="398" cy="86" r="6"/>
+      <g>
+        <rect x="262" y="172" width="18" height="128"/><rect x="300" y="172" width="18" height="128"/><rect x="338" y="172" width="18" height="128"/>
+        <rect x="414" y="172" width="18" height="128"/><rect x="452" y="172" width="18" height="128"/><rect x="490" y="172" width="18" height="128"/>
+      </g>
+      <rect x="244" y="298" width="282" height="12"/>
+    </g>
+    <!-- Reichstag dome -->
+    <g fill="none" stroke="#111" stroke-width="7">
+      <path d="M600 300 V210 H800 V300"/>
+      <path d="M640 210 Q700 120 760 210"/>
+      <path d="M670 210 Q700 150 730 210"/><path d="M700 140 V210"/>
+      <path d="M620 300 V240 M650 300 V240 M680 300 V240 M720 300 V240 M750 300 V240 M780 300 V240"/>
+    </g>
+    <!-- Trabant -->
+    <g>
+      <path d="M60 300 v-26 q0-10 12-12 l26-4 l20-24 h60 l22 26 l26 4 q10 2 10 12 v24 z" fill="#e8336d"/>
+      <path d="M104 262 l14 -18 h22 v18 z M146 262 v-18 h24 l14 18 z" fill="#bdbab3"/>
+      <circle cx="96" cy="302" r="15" fill="#111"/><circle cx="196" cy="302" r="15" fill="#111"/>
+      <circle cx="96" cy="302" r="6" fill="#d9d6cf"/><circle cx="196" cy="302" r="6" fill="#d9d6cf"/>
+    </g>
+    <!-- drips -->
+    <g fill="#111">
+      <rect x="276" y="300" width="4" height="22" rx="2"/><rect x="420" y="300" width="4" height="16" rx="2"/><rect x="504" y="300" width="4" height="26" rx="2"/>
+      <rect x="640" y="300" width="4" height="20" rx="2"/><rect x="908" y="300" width="4" height="24" rx="2"/>
+    </g>
+    <g fill="#e8336d"><circle cx="980" cy="110" r="4"/><circle cx="992" cy="96" r="3"/><circle cx="1004" cy="118" r="5"/><circle cx="560" cy="86" r="4"/><circle cx="572" cy="74" r="3"/></g>
+    <text x="960" y="250" font-family="Noto Sans CJK JP" font-weight="900" font-size="34" fill="#e8336d" transform="rotate(-8 960 250)">1989</text>
+  </svg>
+
+  <div class="facts">
+    <div class="f"><b>28 yrs</b><span>the Wall divided the city, 1961–1989</span></div>
+    <div class="f"><b>155 km</b><span>of Wall once ringed West Berlin</span></div>
+    <div class="f"><b>1791</b><span>Brandenburg Gate completed</span></div>
+    <div class="f"><b>368 m</b><span>TV Tower on the skyline</span></div>
+  </div>
+
+  <div class="cards">
+    <div class="gk"><h3>GOOD TO KNOW</h3>
+      <p>December walks: layer up, gloves on, and start early, it gets dark around 4 pm.</p>
+      <p>The Reichstag dome is free but needs a separate online registration in advance.</p>
+      <p>Your guide connects the stops into one story: empire, division and reunification.</p>
+      <p>After the tour, Museum Island and the Christmas markets are minutes away.</p>
+    </div>
+    <div class="pi"><h3>PLAN IT</h3>
+      <div class="r"><em>⏱️</em><div>Around 3 hours, flat and easy on foot</div></div>
+      <div class="r"><em>📍</em><div>Meets in Mitte, central Berlin</div></div>
+      <div class="r"><em>🗣️</em><div>Live guide in English</div></div>
+      <div class="r"><em>👟</em><div>Comfy shoes + a warm drink stop</div></div>
+    </div>
+  </div>
+
+  <div class="row"><div class="bd">⚡ Instant confirmation</div><div class="bd">↩ Free cancellation</div><div class="cta">BOOK NOW</div></div>
+
+  <div class="foot"><span class="wb">thetoptickets.com</span><span>📲 +33 7 51 13 64 73</span><span>✉️ contact@thetoptickets.com</span></div>
+</div>
+</body></html>
