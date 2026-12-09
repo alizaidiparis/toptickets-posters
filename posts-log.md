@@ -126,6 +126,13 @@
 | 2026-12-08 | LinkedIn – The Top Tickets | quote card: the best part of a trip is the part your client never had to organise | linkedin/2026-12-08-toptickets-quote-never-organise.jpg | skipped (owner: nothing today) | - | midnight plum + butter yellow + coral / line-art pin, dotted route, ticket, cup / Latin Modern Roman Slanted |
 | 2026-12-08 | LinkedIn – Z Ocean Tours | text story post: never put the long transfer on arrival day, buffer-day lesson for multi-country trips (3 tips for agents) | (text only) | skipped (owner: nothing today) | - | - |
 | 2026-12-08 | Facebook – Z Ocean Tours | Andalusia poster + story (same as Instagram) | zocean/2026-12-08-andalusia-seville-cordoba-granada-malaga.jpg | skipped (owner: nothing today) | T | - |
+| 2026-12-09 | The Top Tickets | Barcelona: Sagrada Família Entry Ticket ("5 mistakes everyone makes at the Sagrada Família" list) | toptickets/2026-12-09-sagrada-familia-5-mistakes.jpg | pending approval | list: 5 mistakes | warm paper cream + black + coral + highlighter yellow / text-only typographic list / Archivo Black |
+| 2026-12-09 | Z Ocean Tours | Helsinki + Lapland (Rovaniemi) + Tallinn (Finland + Estonia), 8 Days / 7 Nights | zocean/2026-12-09-helsinki-lapland-tallinn.jpg | pending approval | meme: group-chat | ice blue → butter gradient + WhatsApp chat UI + blue/orange / text-only chat screenshot / Poppins 800 |
+| 2026-12-09 | The Top Tickets | story of Sagrada Família list | stories/2026-12-09-sagrada-familia-story.jpg | pending approval | - | - |
+| 2026-12-09 | Z Ocean Tours | story of Helsinki + Lapland + Tallinn chat | stories/2026-12-09-helsinki-lapland-tallinn-story.jpg | pending approval | - | - |
+| 2026-12-09 | LinkedIn – The Top Tickets | B2B poster: Christmas to New Year, the slots go first (5 product chips + 3 steps) | linkedin/2026-12-09-toptickets-b2b-peak-slots.jpg | pending approval | - | white + black + coral / text-only typographic / Archivo Black |
+| 2026-12-09 | LinkedIn – Z Ocean Tours | quote card: the northern lights don't run on a timetable, a good winter itinerary leaves them room | linkedin/2026-12-09-zocean-quote-northern-lights.jpg | pending approval | - | midnight navy + soft aurora glow + mint + amber / text-only quote / Inter Display 800/300 |
+| 2026-12-09 | Facebook – Z Ocean Tours | Helsinki + Lapland + Tallinn chat poster + story (same as Instagram) | zocean/2026-12-09-helsinki-lapland-tallinn.jpg | pending approval | meme: group-chat | - |
 
 ## Hook creatives
 
@@ -142,3 +149,4 @@
 | 2026-12-06 | The Top Tickets | dear santa, i've been good (mostly) | VIENNA | waiting for owner's generated image |
 | 2026-12-07 | Z Ocean Tours | pov: hr just approved my leave | GREECE | waiting for owner's generated image |
 | 2026-12-08 | The Top Tickets | a city a month keeps the burnout away | LISBON | skipped today (owner: nothing today), unused |
+| 2026-12-09 | Z Ocean Tours | sorry i can't, i'll be in | LAPLAND | waiting for owner's generated image |
