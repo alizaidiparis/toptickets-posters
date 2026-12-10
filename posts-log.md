@@ -134,6 +134,13 @@
 | 2026-12-09 | LinkedIn – Z Ocean Tours | quote card: the northern lights don't run on a timetable, a good winter itinerary leaves them room | linkedin/2026-12-09-zocean-quote-northern-lights.jpg | yes | - | midnight navy + soft aurora glow + mint + amber / text-only quote / Inter Display 800/300 |
 | 2026-12-09 | Facebook – Z Ocean Tours | Helsinki + Lapland + Tallinn chat poster + story (same as Instagram) | zocean/2026-12-09-helsinki-lapland-tallinn.jpg | yes | meme: group-chat | - |
 | 2026-12-09 | Facebook – Z Ocean Tours | story of Helsinki + Lapland + Tallinn chat | stories/2026-12-09-helsinki-lapland-tallinn-story.jpg | yes | - | - |
+| 2026-12-10 | The Top Tickets | Paris: Louvre Museum Entry Ticket ("red flags vs green flags at the Louvre": timed entry, closed Tuesdays, Winged Victory, Venus de Milo, Napoleon III apartments, Carrousel entrance) | toptickets/2026-12-10-louvre-red-green-flags.jpg | pending approval | meme: red flag vs green flag | ink charcoal + flag red + mint green / text-only two-column flags / Montserrat 900 |
+| 2026-12-10 | Z Ocean Tours | Europe Grand Tour: Paris + Interlaken (Swiss Alps) + Venice + Rome (France, Switzerland, Italy), 10 Days / 9 Nights | zocean/2026-12-10-paris-swiss-venice-rome.jpg | pending approval | meme: notes-app rate my itinerary | sage green + white notes app + yellow + cobalt / text-only notes screenshot / DM Sans 800 |
+| 2026-12-10 | The Top Tickets | story of Louvre red/green flags | stories/2026-12-10-louvre-story.jpg | pending approval | - | - |
+| 2026-12-10 | Z Ocean Tours | story of Paris + Swiss Alps + Venice + Rome notes | stories/2026-12-10-paris-swiss-venice-rome-story.jpg | pending approval | - | - |
+| 2026-12-10 | LinkedIn – The Top Tickets | text story post: the "free day" in a client's itinerary, pre-book one experience per free day (3 tips for agents) | (text only) | pending approval | - | - |
+| 2026-12-10 | LinkedIn – Z Ocean Tours | B2B poster: you send the brief, we send back the whole trip (brief → what you get + 3 steps) | linkedin/2026-12-10-zocean-b2b-brief-to-trip.jpg | pending approval | - | pale mint + deep ink + cobalt + orange / text-only typographic / Fira Sans Black |
+| 2026-12-10 | Facebook – Z Ocean Tours | Paris + Swiss Alps + Venice + Rome notes poster + story (same as Instagram) | zocean/2026-12-10-paris-swiss-venice-rome.jpg | pending approval | meme: notes-app rate my itinerary | - |
 
 ## Hook creatives
 
@@ -151,3 +158,4 @@
 | 2026-12-07 | Z Ocean Tours | pov: hr just approved my leave | GREECE | waiting for owner's generated image |
 | 2026-12-08 | The Top Tickets | a city a month keeps the burnout away | LISBON | skipped today (owner: nothing today), unused |
 | 2026-12-09 | Z Ocean Tours | sorry i can't, i'll be in | LAPLAND | waiting for owner's generated image |
+| 2026-12-10 | The Top Tickets | the only plans i never cancel | PRAGUE | waiting for owner's generated image |
