@@ -141,13 +141,16 @@
 | 2026-12-10 | LinkedIn – The Top Tickets | text story post: the "free day" in a client's itinerary, pre-book one experience per free day (3 tips for agents) | (text only) | pending approval | - | - |
 | 2026-12-10 | LinkedIn – Z Ocean Tours | B2B poster: you send the brief, we send back the whole trip (brief → what you get + 3 steps) | linkedin/2026-12-10-zocean-b2b-brief-to-trip.jpg | pending approval | - | pale mint + deep ink + cobalt + orange / text-only typographic / Fira Sans Black |
 | 2026-12-10 | Facebook – Z Ocean Tours | Paris + Swiss Alps + Venice + Rome notes poster + story (same as Instagram) | zocean/2026-12-10-paris-swiss-venice-rome.jpg | pending approval | meme: notes-app rate my itinerary | - |
-| 2026-12-11 | The Top Tickets | Florence: Uffizi Gallery Entry Ticket ("things nobody tells you before the Uffizi" thread: closed Mondays, timed entry, Birth of Venus & Primavera, Annunciation, Doni Tondo, Medusa, Ponte Vecchio view) | toptickets/2026-12-11-uffizi-thread.jpg | pending approval | meme: tweet-thread | Tuscan terracotta gradient + white tweet card + navy/peach / text-only tweet screenshot / Inter Black |
-| 2026-12-11 | Z Ocean Tours | Italy & Greece: Rome + Amalfi Coast + Athens + Santorini, 9 Days / 8 Nights | zocean/2026-12-11-rome-amalfi-athens-santorini.jpg | pending approval | meme: this or that | butter cream + lemon yellow + powder blue + navy hard shadows / text-only this-or-that grid / Bitter 900 |
-| 2026-12-11 | The Top Tickets | story of Uffizi thread | stories/2026-12-11-uffizi-story.jpg | pending approval | - | - |
-| 2026-12-11 | Z Ocean Tours | story of Italy or Greece this-or-that | stories/2026-12-11-rome-amalfi-athens-santorini-story.jpg | pending approval | - | - |
-| 2026-12-11 | LinkedIn – The Top Tickets | quote card: clients forget the hotel lobby, they never forget the guide who made the city make sense | linkedin/2026-12-11-toptickets-quote-guide-city-sense.jpg | pending approval | - | deep teal + butter cream + coral / text-only framed quote / Crimson Text italic |
-| 2026-12-11 | LinkedIn – Z Ocean Tours | text story post: the first question we ask isn't "where?", it's "which passport?" (visa timing for multi-country trips, 3 tips for agents) | (text only) | pending approval | - | - |
-| 2026-12-11 | Facebook – Z Ocean Tours | Italy or Greece this-or-that poster + story (same as Instagram) | zocean/2026-12-11-rome-amalfi-athens-santorini.jpg | pending approval | meme: this or that | - |
+| 2026-12-11 | The Top Tickets | Florence: Uffizi Gallery Entry Ticket ("things nobody tells you before the Uffizi" thread: closed Mondays, timed entry, Birth of Venus & Primavera, Annunciation, Doni Tondo, Medusa, Ponte Vecchio view) | toptickets/2026-12-11-uffizi-thread.jpg | yes | meme: tweet-thread | Tuscan terracotta gradient + white tweet card + navy/peach / text-only tweet screenshot / Inter Black |
+| 2026-12-11 | Z Ocean Tours | Italy & Greece: Rome + Amalfi Coast + Athens + Santorini, 9 Days / 8 Nights | zocean/2026-12-11-rome-amalfi-athens-santorini.jpg | yes | meme: this or that | butter cream + lemon yellow + powder blue + navy hard shadows / text-only this-or-that grid / Bitter 900 |
+| 2026-12-11 | The Top Tickets | story of Uffizi thread | stories/2026-12-11-uffizi-story.jpg | yes | - | - |
+| 2026-12-11 | Z Ocean Tours | story of Italy or Greece this-or-that | stories/2026-12-11-rome-amalfi-athens-santorini-story.jpg | yes | - | - |
+| 2026-12-11 | LinkedIn – The Top Tickets | quote card: clients forget the hotel lobby, they never forget the guide who made the city make sense | linkedin/2026-12-11-toptickets-quote-guide-city-sense.jpg | yes | - | deep teal + butter cream + coral / text-only framed quote / Crimson Text italic |
+| 2026-12-11 | LinkedIn – Z Ocean Tours | text story post: the first question we ask isn't "where?", it's "which passport?" (visa timing for multi-country trips, 3 tips for agents) | (text only) | yes | - | - |
+| 2026-12-11 | Facebook – Z Ocean Tours | Italy or Greece this-or-that poster + story (same as Instagram) | zocean/2026-12-11-rome-amalfi-athens-santorini.jpg | yes | meme: this or that | - |
+| 2026-12-11 | Facebook – Z Ocean Tours | story of Italy or Greece this-or-that | stories/2026-12-11-rome-amalfi-athens-santorini-story.jpg | yes | - | - |
+| 2026-12-11 | Z Ocean Tours | hook creative: currently accepting sponsors for (AMALFI), owner's AI image + Z Ocean logo strip | hooks/2026-12-11-zocean-hook-amalfi.jpg | yes | hook | - |
+| 2026-12-11 | Z Ocean Tours | story of AMALFI hook | stories/2026-12-11-zocean-hook-amalfi-story.jpg | yes | - | - |
 
 ## Hook creatives
 
@@ -166,4 +169,4 @@
 | 2026-12-08 | The Top Tickets | a city a month keeps the burnout away | LISBON | skipped today (owner: nothing today), unused |
 | 2026-12-09 | Z Ocean Tours | sorry i can't, i'll be in | LAPLAND | waiting for owner's generated image |
 | 2026-12-10 | The Top Tickets | the only plans i never cancel | PRAGUE | waiting for owner's generated image |
-| 2026-12-11 | Z Ocean Tours | currently accepting sponsors for | AMALFI | waiting for owner's generated image |
+| 2026-12-11 | Z Ocean Tours | currently accepting sponsors for | AMALFI | yes (hooks/2026-12-11-zocean-hook-amalfi.jpg + story) |
