@@ -151,6 +151,13 @@
 | 2026-12-11 | Facebook – Z Ocean Tours | story of Italy or Greece this-or-that | stories/2026-12-11-rome-amalfi-athens-santorini-story.jpg | yes | - | - |
 | 2026-12-11 | Z Ocean Tours | hook creative: currently accepting sponsors for (AMALFI), owner's AI image + Z Ocean logo strip | hooks/2026-12-11-zocean-hook-amalfi.jpg | yes | hook | - |
 | 2026-12-11 | Z Ocean Tours | story of AMALFI hook | stories/2026-12-11-zocean-hook-amalfi-story.jpg | yes | - | - |
+| 2026-12-14 | The Top Tickets | London: Tower of London Entry Ticket ("myth vs fact": castle complex, real Crown Jewels used at coronations, ravens legend, Yeoman Warders, plan 3+ hours) | toptickets/2026-12-14-tower-of-london-myth-vs-fact.jpg | pending approval | meme: myth vs fact | royal purple + gold + white cards / text-only myth-fact list / Anton |
+| 2026-12-14 | Z Ocean Tours | Balkan Gems: Dubrovnik + Kotor + Mostar (Croatia, Montenegro, Bosnia & Herzegovina), 8 Days / 7 Nights | zocean/2026-12-14-balkan-gems-dubrovnik-kotor-mostar.jpg | pending approval | meme: unpopular opinion | hot pink + black + yellow neo-brutal / text-only opinion card / Fira Sans Black |
+| 2026-12-14 | The Top Tickets | story of Tower of London myth vs fact | stories/2026-12-14-tower-of-london-story.jpg | pending approval | - | - |
+| 2026-12-14 | Z Ocean Tours | story of Balkan Gems unpopular opinion | stories/2026-12-14-balkan-gems-story.jpg | pending approval | - | - |
+| 2026-12-14 | LinkedIn – The Top Tickets | B2B poster: don't send a quote with empty days in it (quote A vs B + 4 chips + 3 steps) | linkedin/2026-12-14-toptickets-b2b-quote-stage.jpg | pending approval | - | warm sand + oxblood + coral / text-only typographic / Bitter 900 |
+| 2026-12-14 | LinkedIn – Z Ocean Tours | quote card: crossing a border takes minutes, making three countries feel like one holiday is the real work | linkedin/2026-12-14-zocean-quote-one-holiday.jpg | pending approval | - | olive green + cream + apricot / text-only framed quote / Lora italic |
+| 2026-12-14 | Facebook – Z Ocean Tours | Balkan Gems poster + story (same as Instagram) | zocean/2026-12-14-balkan-gems-dubrovnik-kotor-mostar.jpg | pending approval | meme: unpopular opinion | - |
 
 ## Hook creatives
 
@@ -170,3 +177,4 @@
 | 2026-12-09 | Z Ocean Tours | sorry i can't, i'll be in | LAPLAND | waiting for owner's generated image |
 | 2026-12-10 | The Top Tickets | the only plans i never cancel | PRAGUE | waiting for owner's generated image |
 | 2026-12-11 | Z Ocean Tours | currently accepting sponsors for | AMALFI | yes (hooks/2026-12-11-zocean-hook-amalfi.jpg + story) |
+| 2026-12-14 | The Top Tickets | real ones gift | TICKETS | waiting for owner's generated image |
