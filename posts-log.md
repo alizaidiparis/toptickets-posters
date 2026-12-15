@@ -158,13 +158,14 @@
 | 2026-12-14 | LinkedIn – The Top Tickets | B2B poster: don't send a quote with empty days in it (quote A vs B + 4 chips + 3 steps) | linkedin/2026-12-14-toptickets-b2b-quote-stage.jpg | pending approval | - | warm sand + oxblood + coral / text-only typographic / Bitter 900 |
 | 2026-12-14 | LinkedIn – Z Ocean Tours | quote card: crossing a border takes minutes, making three countries feel like one holiday is the real work | linkedin/2026-12-14-zocean-quote-one-holiday.jpg | pending approval | - | olive green + cream + apricot / text-only framed quote / Lora italic |
 | 2026-12-14 | Facebook – Z Ocean Tours | Balkan Gems poster + story (same as Instagram) | zocean/2026-12-14-balkan-gems-dubrovnik-kotor-mostar.jpg | pending approval | meme: unpopular opinion | - |
-| 2026-12-15 | The Top Tickets | Paris: Palace of Versailles Entry Ticket ("things I'd never do again at Versailles": closed Mondays, timed entry, long walk to Marie-Antoinette's Estate, don't skip the gardens, RER C ~40 min, plan a full day) | toptickets/2026-12-15-versailles-never-again.jpg | pending approval | meme: things I'd never do again (sticky notes) | forest green + pastel sticky notes + blush + sand / text-only taped notes / Gelasio Bold + Comic Relief |
-| 2026-12-15 | Z Ocean Tours | Fairytale Alsace & Bavaria: Strasbourg (+ Colmar) + Rothenburg ob der Tauber + Munich (+ Neuschwanstein) (France + Germany), 8 Days / 7 Nights | zocean/2026-12-15-alsace-bavaria-fairytale.jpg | pending approval | meme: 2am search history | periwinkle → blush gradient + white search UI + navy + orange / text-only search screenshot / Montserrat 900 |
-| 2026-12-15 | The Top Tickets | story of Versailles never-again notes | stories/2026-12-15-versailles-story.jpg | pending approval | - | - |
-| 2026-12-15 | Z Ocean Tours | story of Alsace & Bavaria search history | stories/2026-12-15-alsace-bavaria-story.jpg | pending approval | - | - |
-| 2026-12-15 | LinkedIn – The Top Tickets | text story post: the "can we still get in?" message, why winter-holiday city breaks need tickets booked with the hotel (3 tips for agents) | (text only) | pending approval | - | - |
-| 2026-12-15 | LinkedIn – Z Ocean Tours | B2B poster: your client sees one trip, we handle every border (client sees vs we handle + 3 steps) | linkedin/2026-12-15-zocean-b2b-every-border.jpg | pending approval | - | warm stone + ink black + cobalt + orange / text-only typographic split / Anton |
-| 2026-12-15 | Facebook – Z Ocean Tours | Alsace & Bavaria search-history poster + story (same as Instagram) | zocean/2026-12-15-alsace-bavaria-fairytale.jpg | pending approval | meme: 2am search history | - |
+| 2026-12-15 | The Top Tickets | Paris: Palace of Versailles Entry Ticket ("things I'd never do again at Versailles": closed Mondays, timed entry, long walk to Marie-Antoinette's Estate, don't skip the gardens, RER C ~40 min, plan a full day) | toptickets/2026-12-15-versailles-never-again.jpg | yes | meme: things I'd never do again (sticky notes) | forest green + pastel sticky notes + blush + sand / text-only taped notes / Gelasio Bold + Comic Relief |
+| 2026-12-15 | Z Ocean Tours | Fairytale Alsace & Bavaria: Strasbourg (+ Colmar) + Rothenburg ob der Tauber + Munich (+ Neuschwanstein) (France + Germany), 8 Days / 7 Nights | zocean/2026-12-15-alsace-bavaria-fairytale.jpg | yes | meme: 2am search history | periwinkle → blush gradient + white search UI + navy + orange / text-only search screenshot / Montserrat 900 |
+| 2026-12-15 | The Top Tickets | story of Versailles never-again notes | stories/2026-12-15-versailles-story.jpg | yes | - | - |
+| 2026-12-15 | Z Ocean Tours | story of Alsace & Bavaria search history | stories/2026-12-15-alsace-bavaria-story.jpg | yes | - | - |
+| 2026-12-15 | LinkedIn – The Top Tickets | text story post: the "can we still get in?" message, why winter-holiday city breaks need tickets booked with the hotel (3 tips for agents) | (text only) | yes | - | - |
+| 2026-12-15 | LinkedIn – Z Ocean Tours | B2B poster: your client sees one trip, we handle every border (client sees vs we handle + 3 steps) | linkedin/2026-12-15-zocean-b2b-every-border.jpg | yes | - | warm stone + ink black + cobalt + orange / text-only typographic split / Anton |
+| 2026-12-15 | Facebook – Z Ocean Tours | Alsace & Bavaria search-history poster + story (same as Instagram) | zocean/2026-12-15-alsace-bavaria-fairytale.jpg | yes | meme: 2am search history | - |
+| 2026-12-15 | Facebook – Z Ocean Tours | story of Alsace & Bavaria search history | stories/2026-12-15-alsace-bavaria-story.jpg | yes | - | - |
 
 ## Hook creatives
 
@@ -185,4 +186,6 @@
 | 2026-12-10 | The Top Tickets | the only plans i never cancel | PRAGUE | waiting for owner's generated image |
 | 2026-12-11 | Z Ocean Tours | currently accepting sponsors for | AMALFI | yes (hooks/2026-12-11-zocean-hook-amalfi.jpg + story) |
 | 2026-12-14 | The Top Tickets | real ones gift | TICKETS | waiting for owner's generated image |
-| 2026-12-15 | Z Ocean Tours | manifesting a 2027 that looks like | BAVARIA | waiting for owner's generated image |
+| 2026-12-15 | Z Ocean Tours | manifesting a 2027 that looks like | BAVARIA | not posted (owner stopped the daily task on 15 Dec) |
+
+_2026-12-15: owner asked to stop the daily posts after today; the scheduled task is turned off._
